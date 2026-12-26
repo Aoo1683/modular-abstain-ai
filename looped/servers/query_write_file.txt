@@ -1,1 +1,0 @@
-﻿Use the write_file tool to write QWEN4_WRITE_OK to servers/tool_write_target.txt and report whether the write succeeded.

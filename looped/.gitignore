@@ -4,3 +4,21 @@ __pycache__/
 *.egg-info/
 .venv/
 .venv-rocm/
+
+# 2026-12-26 Git tracking cleanup: files stay on local disk, not in the repo.
+# Model checkpoints / adapters (reproducible artifacts) and raw logs.
+*.pt
+*.log
+
+# Local Hermes configuration backups and piecemeal server-test scratch.
+servers/hermes_config_*.yaml
+servers/query_*.txt
+servers/tool_read_target.txt
+servers/tool_write_target.txt
+servers/qwen4_top24_last_request.json
+
+# Duplicates and unreferenced live-lab snapshots.
+research/qwen4_core/data/blimp_anaphor_number_agreement.jsonl
+results/qwen4_core/router_calibration_summary.json
+results/hangul_core/live_lab/launcher_snapshot.txt
+results/hangul_core/live_lab/smoke_screen_snapshot.txt

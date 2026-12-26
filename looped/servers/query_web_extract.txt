@@ -1,1 +1,0 @@
-﻿Use the web_extract tool to extract the main content from https://example.com and summarize it briefly.

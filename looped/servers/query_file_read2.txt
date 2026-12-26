@@ -1,1 +1,0 @@
-﻿Use the read_file tool to read servers/tool_read_target.txt and report exactly what it says.

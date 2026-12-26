@@ -1,1 +1,0 @@
-﻿Use the read_file tool to read C:\looped\servers\query_terminal2.txt and report exactly what it says.

@@ -1,1 +1,0 @@
-﻿Use the web_search tool to find who won the 2024 Nobel Prize in Literature. Then report the answer.

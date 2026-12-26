@@ -1,1 +1,0 @@
-﻿Use the search_files tool to find files named tool_read_target.txt and report the matches.

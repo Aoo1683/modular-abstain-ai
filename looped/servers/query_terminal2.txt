@@ -1,1 +1,0 @@
-﻿Use the terminal tool to run the command echo QWEN4_TOOL_OK and report its exact output.

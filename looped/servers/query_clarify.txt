@@ -1,1 +1,0 @@
-﻿Use the clarify tool to ask the user which number to compute before answering.
