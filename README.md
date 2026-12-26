@@ -4,7 +4,7 @@ Falsification-first micro-lab exploring modular AI from scratch: honest abstenti
 
 *(English README follows below.)*
 
-사전학습된 오픈소스 LLM 백본에 의존하지 않고, **추론·지식·도구·언어 계층을 분리한 모듈형 AI**를 바닥부터 탐색하는 반증 우선(falsification-first) 실험 기록입니다.
+사전학습된 오픈소스 LLM 백본에 의존하지 않고, **추론·지식·도구·언어 계층을 분리한 모듈형 AI**를 바닥부터 탐색하는 반증 우선(falsification-first) 실험 기록입니다. (E-CoRe 아이디어에 기반 하였습니다)
 
 ## 핵심 원칙
 - **정직한 불확실성:** 근거가 부족하거나 모순이 생기면 억지로 답하지 않고 보류(`answer=None`)합니다.
