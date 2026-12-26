@@ -1,4 +1,4 @@
-# modular-abstain-ai
+# modular-abstain-ai (Hangul-core)
 Falsification-first micro-lab exploring modular AI from scratch: honest abstention, tool promotion, and active probing
 # modular-abstain-ai
 
