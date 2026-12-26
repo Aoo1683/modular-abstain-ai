@@ -1,0 +1,165 @@
+{
+  "config": {
+    "kind": "ffn",
+    "steps": 2500,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_frac": 0.05,
+    "seed": 3,
+    "d_model": 128,
+    "n_heads": 4,
+    "d_ff": 256,
+    "loops": 8,
+    "n_experts": 4,
+    "aux_coef": 0.01,
+    "max_pos": 64,
+    "n_symbols": 5,
+    "n_ops": 4,
+    "family": "adjacent_swaps",
+    "generator_seed": 7,
+    "train_min": 1,
+    "train_max": 8,
+    "test_lengths": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      9,
+      10,
+      12,
+      16
+    ],
+    "examples_per_length": 512,
+    "log_every": 200,
+    "threads": 6,
+    "device": "cuda",
+    "save_model": null
+  },
+  "n_parameters": 1064069,
+  "device": "cuda",
+  "device_name": "AMD Radeon RX 9070",
+  "torch_version": "2.9.1+rocm7.2.1",
+  "torch_hip": "7.2.53211-158bd99533",
+  "train_elapsed_s": 46.89,
+  "history": [
+    {
+      "step": 200,
+      "loss": 0.5930885076522827,
+      "aux": null,
+      "lr": 0.0009976065234883192,
+      "elapsed_s": 5.72,
+      "acc": 0.7109375
+    },
+    {
+      "step": 400,
+      "loss": 0.4084895849227905,
+      "aux": null,
+      "lr": 0.0009675171411757842,
+      "elapsed_s": 9.58,
+      "acc": 0.8125
+    },
+    {
+      "step": 600,
+      "loss": 0.26236799359321594,
+      "aux": null,
+      "lr": 0.0009048968972522009,
+      "elapsed_s": 13.43,
+      "acc": 0.875
+    },
+    {
+      "step": 800,
+      "loss": 0.10302988439798355,
+      "aux": null,
+      "lr": 0.0008141030447671686,
+      "elapsed_s": 17.17,
+      "acc": 0.953125
+    },
+    {
+      "step": 1000,
+      "loss": 0.023161273449659348,
+      "aux": null,
+      "lr": 0.0007014532178568313,
+      "elapsed_s": 20.71,
+      "acc": 0.9921875
+    },
+    {
+      "step": 1200,
+      "loss": 0.06362665444612503,
+      "aux": null,
+      "lr": 0.0005747858369917465,
+      "elapsed_s": 23.9,
+      "acc": 0.984375
+    },
+    {
+      "step": 1400,
+      "loss": 0.0437590628862381,
+      "aux": null,
+      "lr": 0.00044291469459713457,
+      "elapsed_s": 27.88,
+      "acc": 0.9921875
+    },
+    {
+      "step": 1600,
+      "loss": 0.014249294064939022,
+      "aux": null,
+      "lr": 0.00031501567216675474,
+      "elapsed_s": 31.49,
+      "acc": 0.9921875
+    },
+    {
+      "step": 1800,
+      "loss": 0.011876328848302364,
+      "aux": null,
+      "lr": 0.00019998826243023665,
+      "elapsed_s": 34.77,
+      "acc": 0.9921875
+    },
+    {
+      "step": 2000,
+      "loss": 0.0002522583235986531,
+      "aux": null,
+      "lr": 0.00010583632325299485,
+      "elapsed_s": 37.8,
+      "acc": 1.0
+    },
+    {
+      "step": 2200,
+      "loss": 0.0007730190991424024,
+      "aux": null,
+      "lr": 3.911115176198327e-05,
+      "elapsed_s": 41.29,
+      "acc": 1.0
+    },
+    {
+      "step": 2400,
+      "loss": 0.0006383982836268842,
+      "aux": null,
+      "lr": 4.455630813408329e-06,
+      "elapsed_s": 44.91,
+      "acc": 1.0
+    },
+    {
+      "step": 2500,
+      "loss": 0.0005333460867404938,
+      "aux": null,
+      "lr": 4.374339263035765e-10,
+      "elapsed_s": 46.89,
+      "acc": 1.0
+    }
+  ],
+  "accuracy_by_length": {
+    "1": 1.0,
+    "2": 1.0,
+    "4": 1.0,
+    "6": 1.0,
+    "8": 0.982421875,
+    "9": 0.75,
+    "10": 0.556640625,
+    "12": 0.3984375,
+    "16": 0.2890625
+  },
+  "in_distribution_mean_accuracy": 0.996484375,
+  "ood_mean_accuracy": 0.49853515625
+}

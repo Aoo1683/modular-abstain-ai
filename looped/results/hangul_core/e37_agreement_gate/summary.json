@@ -1,0 +1,94 @@
+{
+  "experiment": "hangul_core_e37_seed_agreement_gate",
+  "d7_e27": {
+    "n": 1176,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 1176,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 0.7551020383834839
+      },
+      "2": {
+        "accepted_n": 873,
+        "coverage": 0.7423469424247742,
+        "accuracy_on_accepted": 0.9129438996315002
+      },
+      "3": {
+        "accepted_n": 309,
+        "coverage": 0.2627550959587097,
+        "accuracy_on_accepted": 0.9805825352668762
+      }
+    },
+    "all_examples_majority_accuracy": 0.7551020383834839,
+    "individual_accuracy": [
+      0.9124149680137634,
+      0.3886054456233978,
+      0.5918367505073547
+    ],
+    "all_disagree_n": 303,
+    "all_disagree_majority_accuracy": 0.3003300428390503,
+    "softmax_ensemble_accuracy": 0.8418367505073547,
+    "note": "E27 single split; thresholds and gate are post-hoc analysis, not validated selection"
+  },
+  "n5": {
+    "n": 14400,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 14400,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 1.0
+      },
+      "2": {
+        "accepted_n": 14400,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 1.0
+      },
+      "3": {
+        "accepted_n": 14400,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 1.0
+      }
+    },
+    "all_examples_majority_accuracy": 1.0,
+    "individual_accuracy": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "all_disagree_n": 0,
+    "all_disagree_majority_accuracy": null,
+    "note": "all three seeds individually score 100% on this fixed test; consensus coverage is therefore 100%"
+  },
+  "n6": {
+    "n": 4320,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 4320,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 1.0
+      },
+      "2": {
+        "accepted_n": 4320,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 1.0
+      },
+      "3": {
+        "accepted_n": 4320,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 1.0
+      }
+    },
+    "all_examples_majority_accuracy": 1.0,
+    "individual_accuracy": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "all_disagree_n": 0,
+    "all_disagree_majority_accuracy": null,
+    "note": "all three seeds individually score 100% on this fixed test; consensus coverage is therefore 100%"
+  }
+}

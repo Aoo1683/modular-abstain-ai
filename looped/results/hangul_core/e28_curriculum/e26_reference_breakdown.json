@@ -1,0 +1,6 @@
+{
+  "E26_same_split_overall_mean": 0.313869992441421,
+  "E26_same_split_d7_subset_mean": 0.3272333333333333,
+  "E26_same_split_non_d7_mean": 0.3043,
+  "note": "loaded saved E26 seed0-2 checkpoints; D7 subset 5 test functions, non-D7 7 test functions"
+}

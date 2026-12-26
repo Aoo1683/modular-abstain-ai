@@ -1,0 +1,147 @@
+{
+  "schema_version": "hangul_core.knowledge_pack.v1",
+  "pack_id": "ko_box_v1_surface_swap",
+  "language": "ko",
+  "task": "box_move",
+  "description": "한국어 세 자리 물건 이동 과제의 지식 팩. 상태는 왼쪽→가운데→오른쪽 세 자리의 물건 순서이며, 규칙은 회전 2종과 물건 위치 맞바꾸기 3종이다. 답은 최종 상태에서 질의한 자리의 물건이다.",
+  "states": [
+    {
+      "id": 0,
+      "name": "복숭아,주사위,자물쇠"
+    },
+    {
+      "id": 1,
+      "name": "복숭아,자물쇠,주사위"
+    },
+    {
+      "id": 2,
+      "name": "주사위,복숭아,자물쇠"
+    },
+    {
+      "id": 3,
+      "name": "주사위,자물쇠,복숭아"
+    },
+    {
+      "id": 4,
+      "name": "자물쇠,복숭아,주사위"
+    },
+    {
+      "id": 5,
+      "name": "자물쇠,주사위,복숭아"
+    }
+  ],
+  "operations": [
+    {
+      "id": 0,
+      "name": "모두 왼쪽으로 한 칸 밀어",
+      "aliases": [
+        "모두 왼쪽으로 한 칸 밀어",
+        "왼쪽밀기"
+      ],
+      "transition": [
+        3,
+        5,
+        1,
+        4,
+        0,
+        2
+      ],
+      "meaning": "왼쪽→가운데→오른쪽 순서의 상태를 한 칸 왼쪽으로 순환 이동"
+    },
+    {
+      "id": 1,
+      "name": "모두 오른쪽으로 한 칸 밀어",
+      "aliases": [
+        "모두 오른쪽으로 한 칸 밀어",
+        "오른쪽밀기"
+      ],
+      "transition": [
+        4,
+        2,
+        5,
+        0,
+        3,
+        1
+      ],
+      "meaning": "세 자리의 물건을 한 칸 오른쪽으로 순환 이동"
+    },
+    {
+      "id": 2,
+      "name": "복숭아와 주사위의 자리를 맞바꿔",
+      "aliases": [
+        "복숭아와 주사위의 자리를 맞바꿔",
+        "복숭아↔주사위"
+      ],
+      "transition": [
+        2,
+        3,
+        0,
+        1,
+        5,
+        4
+      ],
+      "meaning": "복숭아와 주사위이 있는 두 자리를 맞바꾸고 자물쇠는 유지"
+    },
+    {
+      "id": 3,
+      "name": "주사위과 자물쇠의 자리를 맞바꿔",
+      "aliases": [
+        "주사위과 자물쇠의 자리를 맞바꿔",
+        "주사위↔자물쇠"
+      ],
+      "transition": [
+        1,
+        0,
+        4,
+        5,
+        2,
+        3
+      ],
+      "meaning": "주사위과 자물쇠가 있는 두 자리를 맞바꾸고 복숭아는 유지"
+    },
+    {
+      "id": 4,
+      "name": "복숭아와 자물쇠의 자리를 맞바꿔",
+      "aliases": [
+        "복숭아와 자물쇠의 자리를 맞바꿔",
+        "복숭아↔자물쇠"
+      ],
+      "transition": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "meaning": "복숭아와 자물쇠가 있는 두 자리를 맞바꾸고 주사위은 유지"
+    }
+  ],
+  "surface": {
+    "thought_open": "<사고>",
+    "thought_close": "</사고>",
+    "arrow": "⇒",
+    "answer_open": "<최종답>",
+    "answer_close": "</최종답>"
+  },
+  "answer_spec": {
+    "mode": "query_object",
+    "positions": [
+      "왼쪽",
+      "가운데",
+      "오른쪽"
+    ],
+    "objects": [
+      "복숭아",
+      "주사위",
+      "자물쇠"
+    ],
+    "state_separator": ",",
+    "initial_state_order": "left_to_right_positions"
+  },
+  "provenance": {
+    "source": "hangul_core v0 author-written box-move rule pack; transitions cross-checked against ecore_lite.korean_task.apply_box_rule",
+    "note": "규칙 표는 합성 벤치마크의 의미를 사람이 읽을 수 있게 명시했으며 사전학습 지식이 아니다.",
+    "surface_swap": "Korean object nouns renamed 사과/공/열쇠 → 복숭아/주사위/자물쇠; templates changed; transition ids untouched."
+  }
+}

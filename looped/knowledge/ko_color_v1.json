@@ -1,0 +1,60 @@
+{
+  "schema_version": "hangul_core.knowledge_pack.v1",
+  "pack_id": "ko_color_v1",
+  "language": "ko",
+  "task": "color_rewrite",
+  "description": "한국어 색 상태 추적 과제의 어휘·규칙·표현 템플릿을 담은 외부 지식 팩. 추론코어 가중치와 분리되어 있으며, 여기의 상태 이름·규칙 표면형·전이표만 바꾸면 같은 코어를 다시 학습하지 않고도 다른 한국어 표면을 실현할 수 있다.",
+  "states": [
+    {"id": 0, "name": "빨강"},
+    {"id": 1, "name": "파랑"},
+    {"id": 2, "name": "노랑"}
+  ],
+  "operations": [
+    {
+      "id": 0,
+      "name": "다음 색으로",
+      "aliases": ["다음 색으로", "다음 색"],
+      "transition": [1, 2, 0],
+      "meaning": "현재 색의 다음 색: 빨강→파랑→노랑→빨강"
+    },
+    {
+      "id": 1,
+      "name": "이전 색으로",
+      "aliases": ["이전 색으로", "이전 색"],
+      "transition": [2, 0, 1],
+      "meaning": "현재 색의 이전 색: 빨강→노랑→파랑→빨강"
+    },
+    {
+      "id": 2,
+      "name": "빨강과 파랑을 맞바꿔",
+      "aliases": ["빨강과 파랑을 맞바꿔", "빨강↔파랑"],
+      "transition": [1, 0, 2],
+      "meaning": "빨강과 파랑을 맞바꾸고 노랑은 유지"
+    },
+    {
+      "id": 3,
+      "name": "파랑과 노랑을 맞바꿔",
+      "aliases": ["파랑과 노랑을 맞바꿔", "파랑↔노랑"],
+      "transition": [0, 2, 1],
+      "meaning": "파랑과 노랑을 맞바꾸고 빨강은 유지"
+    },
+    {
+      "id": 4,
+      "name": "빨강과 노랑을 맞바꿔",
+      "aliases": ["빨강과 노랑을 맞바꿔", "빨강↔노랑"],
+      "transition": [2, 1, 0],
+      "meaning": "빨강과 노랑을 맞바꾸고 파랑은 유지"
+    }
+  ],
+  "surface": {
+    "thought_open": "<생각>",
+    "thought_close": "</생각>",
+    "arrow": "→",
+    "answer_open": "<답>",
+    "answer_close": "</답>"
+  },
+  "provenance": {
+    "source": "hangul_core v0 author-written color-rewrite rule pack",
+    "note": "합성 과제의 정답 규칙을 사람이 읽을 수 있는 지식으로 명시한 것이며, 사전학습된 외부 모델의 지식이 아니다."
+  }
+}

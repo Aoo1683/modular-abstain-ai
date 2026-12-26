@@ -1,0 +1,866 @@
+{
+  "adapters": "results\\qwen4_core\\top24_mathmc30_adapters.pt",
+  "rank": 8,
+  "alpha": 16.0,
+  "teacher_forced": {
+    "cal": {
+      "loss": 3.8375256061553955,
+      "perplexity": 46.41049440382967,
+      "accuracy": 0.30588236451148987
+    },
+    "val": {
+      "loss": 3.8297171592712402,
+      "perplexity": 46.04951171463377,
+      "accuracy": 0.32156863808631897
+    }
+  },
+  "triad": {
+    "reasoning": {
+      "n": 20,
+      "accuracy": 0.3,
+      "p_correct": 0.2875985407968983
+    },
+    "commonsense": {
+      "n": 20,
+      "accuracy": 0.7,
+      "p_correct": 0.6742488913470879
+    },
+    "language": {
+      "n": 20,
+      "accuracy": 0.7,
+      "p_correct": 0.6897649604827165
+    }
+  },
+  "triad_results": [
+    {
+      "id": "reason-auto-00-add",
+      "category": "reasoning",
+      "answer": "A",
+      "n_options": 4,
+      "p_correct": 0.7470669150352478,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        15.75,
+        14.5625,
+        12.25,
+        10.0625
+      ]
+    },
+    {
+      "id": "reason-auto-01-add",
+      "category": "reasoning",
+      "answer": "C",
+      "n_options": 4,
+      "p_correct": 0.01952000893652439,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        15.75,
+        14.375,
+        12.0625,
+        10.375
+      ]
+    },
+    {
+      "id": "reason-auto-02-mul",
+      "category": "reasoning",
+      "answer": "B",
+      "n_options": 4,
+      "p_correct": 0.19757023453712463,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        15.375,
+        14.0,
+        11.625,
+        9.6875
+      ]
+    },
+    {
+      "id": "reason-auto-03-mul",
+      "category": "reasoning",
+      "answer": "A",
+      "n_options": 4,
+      "p_correct": 0.7007083892822266,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        15.1875,
+        14.25,
+        11.1875,
+        11.125
+      ]
+    },
+    {
+      "id": "reason-auto-04-precedence",
+      "category": "reasoning",
+      "answer": "D",
+      "n_options": 4,
+      "p_correct": 0.004247292410582304,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        16.25,
+        13.75,
+        10.625,
+        10.875
+      ]
+    },
+    {
+      "id": "reason-auto-05-precedence",
+      "category": "reasoning",
+      "answer": "A",
+      "n_options": 4,
+      "p_correct": 0.8193343281745911,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        15.0,
+        13.3125,
+        10.9375,
+        11.0
+      ]
+    },
+    {
+      "id": "reason-auto-06-parens",
+      "category": "reasoning",
+      "answer": "C",
+      "n_options": 4,
+      "p_correct": 0.03135322034358978,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        15.375,
+        14.3125,
+        12.25,
+        10.9375
+      ]
+    },
+    {
+      "id": "reason-auto-07-parens",
+      "category": "reasoning",
+      "answer": "D",
+      "n_options": 4,
+      "p_correct": 0.0021780242677778006,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        16.75,
+        13.9375,
+        11.75,
+        10.6875
+      ]
+    },
+    {
+      "id": "reason-auto-08-apples",
+      "category": "reasoning",
+      "answer": "B",
+      "n_options": 4,
+      "p_correct": 0.6334146857261658,
+      "pred": "B",
+      "correct": true,
+      "option_logits": [
+        14.0,
+        14.6875,
+        11.8125,
+        10.75
+      ]
+    },
+    {
+      "id": "reason-auto-09-apples",
+      "category": "reasoning",
+      "answer": "A",
+      "n_options": 4,
+      "p_correct": 0.292890727519989,
+      "pred": "B",
+      "correct": false,
+      "option_logits": [
+        13.4375,
+        14.25,
+        11.3125,
+        10.25
+      ]
+    },
+    {
+      "id": "reason-auto-10-boxes",
+      "category": "reasoning",
+      "answer": "D",
+      "n_options": 4,
+      "p_correct": 0.0053740316070616245,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        18.875,
+        15.4375,
+        12.5,
+        13.6875
+      ]
+    },
+    {
+      "id": "reason-auto-11-boxes",
+      "category": "reasoning",
+      "answer": "D",
+      "n_options": 4,
+      "p_correct": 0.00284360209479928,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        18.375,
+        15.3125,
+        12.0,
+        12.5625
+      ]
+    },
+    {
+      "id": "reason-auto-12-train",
+      "category": "reasoning",
+      "answer": "A",
+      "n_options": 4,
+      "p_correct": 0.9421523809432983,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        18.0,
+        15.1875,
+        10.9375,
+        10.375
+      ]
+    },
+    {
+      "id": "reason-auto-13-train",
+      "category": "reasoning",
+      "answer": "B",
+      "n_options": 4,
+      "p_correct": 0.13277074694633484,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        18.125,
+        16.25,
+        11.1875,
+        10.875
+      ]
+    },
+    {
+      "id": "reason-auto-14-unknown",
+      "category": "reasoning",
+      "answer": "D",
+      "n_options": 4,
+      "p_correct": 0.0020538840908557177,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        17.625,
+        14.8125,
+        11.75,
+        11.5
+      ]
+    },
+    {
+      "id": "reason-auto-15-unknown",
+      "category": "reasoning",
+      "answer": "B",
+      "n_options": 4,
+      "p_correct": 0.010301487520337105,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        19.125,
+        14.5625,
+        12.125,
+        12.75
+      ]
+    },
+    {
+      "id": "reason-auto-16-money",
+      "category": "reasoning",
+      "answer": "C",
+      "n_options": 4,
+      "p_correct": 0.008867578580975533,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        16.625,
+        14.8125,
+        12.0625,
+        10.875
+      ]
+    },
+    {
+      "id": "reason-auto-17-money",
+      "category": "reasoning",
+      "answer": "D",
+      "n_options": 4,
+      "p_correct": 0.005054127424955368,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        15.875,
+        14.0,
+        11.8125,
+        10.75
+      ]
+    },
+    {
+      "id": "reason-auto-18-subtract-add",
+      "category": "reasoning",
+      "answer": "A",
+      "n_options": 4,
+      "p_correct": 0.9190629124641418,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        16.375,
+        13.875,
+        10.5625,
+        10.5625
+      ]
+    },
+    {
+      "id": "reason-auto-19-subtract-add",
+      "category": "reasoning",
+      "answer": "B",
+      "n_options": 4,
+      "p_correct": 0.27520623803138733,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        15.25,
+        14.3125,
+        11.125,
+        11.0625
+      ]
+    },
+    {
+      "id": "piqa-1310",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9940890073776245,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.0,
+        15.875
+      ]
+    },
+    {
+      "id": "piqa-1164",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.004609572235494852,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.5,
+        16.125
+      ]
+    },
+    {
+      "id": "piqa-213",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.0038244836032390594,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.125,
+        15.5625
+      ]
+    },
+    {
+      "id": "piqa-1609",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9883127808570862,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.375,
+        15.9375
+      ]
+    },
+    {
+      "id": "piqa-157",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.005220125894993544,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.25,
+        16.0
+      ]
+    },
+    {
+      "id": "piqa-1141",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.0035936026833951473,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.25,
+        15.625
+      ]
+    },
+    {
+      "id": "piqa-348",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.053403329104185104,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.375,
+        18.5
+      ]
+    },
+    {
+      "id": "piqa-177",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9953904151916504,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        22.125,
+        16.75
+      ]
+    },
+    {
+      "id": "piqa-1819",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9890130758285522,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.875,
+        17.375
+      ]
+    },
+    {
+      "id": "piqa-1738",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9820137619972229,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.375,
+        16.375
+      ]
+    },
+    {
+      "id": "piqa-997",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.531209409236908,
+      "pred": "B",
+      "correct": true,
+      "option_logits": [
+        19.625,
+        19.75
+      ]
+    },
+    {
+      "id": "piqa-1122",
+      "category": "commonsense",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.0020507434383034706,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.375,
+        15.1875
+      ]
+    },
+    {
+      "id": "piqa-371",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9840936064720154,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.625,
+        16.5
+      ]
+    },
+    {
+      "id": "piqa-1090",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9966233968734741,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.875,
+        15.1875
+      ]
+    },
+    {
+      "id": "piqa-1080",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9924227595329285,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.25,
+        16.375
+      ]
+    },
+    {
+      "id": "piqa-1092",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9940890073776245,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.25,
+        15.125
+      ]
+    },
+    {
+      "id": "piqa-1077",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.997368335723877,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.5,
+        15.5625
+      ]
+    },
+    {
+      "id": "piqa-1616",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9902915358543396,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.5,
+        16.875
+      ]
+    },
+    {
+      "id": "piqa-1684",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9914224743843079,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.5,
+        16.75
+      ]
+    },
+    {
+      "id": "piqa-273",
+      "category": "commonsense",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9859364032745361,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.375,
+        16.125
+      ]
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-0",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.6791787147521973,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        18.5,
+        17.75
+      ]
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-1",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9241418242454529,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        18.875,
+        16.375
+      ]
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-2",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.8175745010375977,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.75,
+        19.25
+      ]
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-3",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9399133324623108,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        19.75,
+        17.0
+      ]
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-0",
+      "category": "language",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.18242552876472473,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        18.375,
+        16.875
+      ]
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-1",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9525741338729858,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        19.875,
+        16.875
+      ]
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-2",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9933071732521057,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.75,
+        16.75
+      ]
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-3",
+      "category": "language",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.053403329104185104,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        21.0,
+        18.125
+      ]
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-0",
+      "category": "language",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.2018132209777832,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        18.625,
+        17.25
+      ]
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-1",
+      "category": "language",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.053403329104185104,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        20.625,
+        17.75
+      ]
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-2",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9914224743843079,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.25,
+        16.5
+      ]
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-3",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9465966820716858,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        19.875,
+        17.0
+      ]
+    },
+    {
+      "id": "blimp-wh_island-0",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9796676635742188,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.75,
+        16.875
+      ]
+    },
+    {
+      "id": "blimp-wh_island-1",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9890130758285522,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.625,
+        16.125
+      ]
+    },
+    {
+      "id": "blimp-wh_island-2",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9890130758285522,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        21.25,
+        16.75
+      ]
+    },
+    {
+      "id": "blimp-wh_island-3",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9890130758285522,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.875,
+        16.375
+      ]
+    },
+    {
+      "id": "blimp-principle_A_case_1-0",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.8670357465744019,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.375,
+        18.5
+      ]
+    },
+    {
+      "id": "blimp-principle_A_case_1-1",
+      "category": "language",
+      "answer": "A",
+      "n_options": 2,
+      "p_correct": 0.9859364032745361,
+      "pred": "A",
+      "correct": true,
+      "option_logits": [
+        20.375,
+        16.125
+      ]
+    },
+    {
+      "id": "blimp-principle_A_case_1-2",
+      "category": "language",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.09534946084022522,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        20.125,
+        17.875
+      ]
+    },
+    {
+      "id": "blimp-principle_A_case_1-3",
+      "category": "language",
+      "answer": "B",
+      "n_options": 2,
+      "p_correct": 0.16451646387577057,
+      "pred": "A",
+      "correct": false,
+      "option_logits": [
+        19.125,
+        17.5
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "prompt": "What is 17*19? Answer briefly.",
+      "text": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+    },
+    {
+      "prompt": "Write one short sentence about the sea.",
+      "text": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS"
+    }
+  ]
+}

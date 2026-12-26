@@ -1,0 +1,188 @@
+{
+  "router_temperature_sweep": {
+    "T_1.0": {
+      "temperature": 1.0,
+      "cal_loss": 4.9454569816589355,
+      "cal_perplexity": 140.5350581235558,
+      "cal_accuracy": 0.27843138575553894,
+      "val_loss": 4.945624828338623,
+      "val_perplexity": 140.55864844616482,
+      "val_accuracy": 0.2705882489681244
+    },
+    "T_0.25": {
+      "temperature": 0.25,
+      "cal_loss": 4.329652309417725,
+      "cal_perplexity": 75.91788604584222,
+      "cal_accuracy": 0.2862745225429535,
+      "val_loss": 4.5259199142456055,
+      "val_perplexity": 92.38086922997124,
+      "val_accuracy": 0.2862745225429535
+    },
+    "T_0.10": {
+      "temperature": 0.1,
+      "cal_loss": 4.35206937789917,
+      "cal_perplexity": 77.63896115256682,
+      "cal_accuracy": 0.29019609093666077,
+      "val_loss": 4.498019218444824,
+      "val_perplexity": 89.83900350156152,
+      "val_accuracy": 0.30980393290519714
+    },
+    "all": [
+      {
+        "temperature": 0.1,
+        "cal_loss": 4.35206937789917,
+        "cal_perplexity": 77.63896115256682,
+        "cal_accuracy": 0.29019609093666077,
+        "val_loss": 4.498019218444824,
+        "val_perplexity": 89.83900350156152,
+        "val_accuracy": 0.30980393290519714
+      },
+      {
+        "temperature": 0.25,
+        "cal_loss": 4.329652309417725,
+        "cal_perplexity": 75.91788604584222,
+        "cal_accuracy": 0.2862745225429535,
+        "val_loss": 4.5259199142456055,
+        "val_perplexity": 92.38086922997124,
+        "val_accuracy": 0.2862745225429535
+      },
+      {
+        "temperature": 0.5,
+        "cal_loss": 4.520996570587158,
+        "cal_perplexity": 91.92716425250552,
+        "cal_accuracy": 0.26274511218070984,
+        "val_loss": 4.626299858093262,
+        "val_perplexity": 102.13544842370322,
+        "val_accuracy": 0.3137255012989044
+      },
+      {
+        "temperature": 0.75,
+        "cal_loss": 4.73205041885376,
+        "cal_perplexity": 113.52810402819757,
+        "cal_accuracy": 0.29019609093666077,
+        "val_loss": 4.858908653259277,
+        "val_perplexity": 128.88346877333493,
+        "val_accuracy": 0.2823529541492462
+      },
+      {
+        "temperature": 1.0,
+        "cal_loss": 4.9454569816589355,
+        "cal_perplexity": 140.5350581235558,
+        "cal_accuracy": 0.27843138575553894,
+        "val_loss": 4.945624828338623,
+        "val_perplexity": 140.55864844616482,
+        "val_accuracy": 0.2705882489681244
+      },
+      {
+        "temperature": 1.5,
+        "cal_loss": 5.534507751464844,
+        "cal_perplexity": 253.28307872123625,
+        "cal_accuracy": 0.250980406999588,
+        "val_loss": 5.279374599456787,
+        "val_perplexity": 196.24710391974443,
+        "val_accuracy": 0.27450981736183167
+      },
+      {
+        "temperature": 2.0,
+        "cal_loss": 6.127967834472656,
+        "cal_perplexity": 458.5034583759015,
+        "cal_accuracy": 0.2196078598499298,
+        "val_loss": 5.637725353240967,
+        "val_perplexity": 280.8232178097021,
+        "val_accuracy": 0.22352942824363708
+      },
+      {
+        "temperature": 3.0,
+        "cal_loss": 7.350598335266113,
+        "cal_perplexity": 1557.1279337194678,
+        "cal_accuracy": 0.13333334028720856,
+        "val_loss": 6.798254013061523,
+        "val_perplexity": 896.2810297407597,
+        "val_accuracy": 0.14509804546833038
+      }
+    ],
+    "note": "temperature lower improves held-out LM loss but free generation remains degenerate"
+  },
+  "router_only_ft20": {
+    "config": {
+      "steps": 20,
+      "seq_len": 64,
+      "lr": 0.0003,
+      "seed": 0,
+      "eval_every": 5,
+      "train_tokens": 8192,
+      "out": "results\\qwen4_core\\router_ft20.json",
+      "save_router": "results\\qwen4_core\\router_ft20_state.pt"
+    },
+    "before": {
+      "cal": {
+        "loss": 4.9454569816589355,
+        "perplexity": 140.5350581235558,
+        "accuracy": 0.27843138575553894
+      },
+      "val": {
+        "loss": 4.945624828338623,
+        "perplexity": 140.55864844616482,
+        "accuracy": 0.2705882489681244
+      }
+    },
+    "after": {
+      "cal": {
+        "loss": 3.794100522994995,
+        "perplexity": 44.43824724202144,
+        "accuracy": 0.3450980484485626
+      },
+      "val": {
+        "loss": 3.497899293899536,
+        "perplexity": 33.04595914428843,
+        "accuracy": 0.41568630933761597
+      }
+    }
+  },
+  "router_only_ft60": {
+    "config": {
+      "steps": 60,
+      "seq_len": 64,
+      "lr": 0.0003,
+      "seed": 0,
+      "eval_every": 10,
+      "train_tokens": 16384,
+      "out": "results\\qwen4_core\\router_ft60.json",
+      "save_router": "results\\qwen4_core\\router_ft60_state.pt"
+    },
+    "before": {
+      "cal": {
+        "loss": 4.9454569816589355,
+        "perplexity": 140.5350581235558,
+        "accuracy": 0.27843138575553894
+      },
+      "val": {
+        "loss": 4.945624828338623,
+        "perplexity": 140.55864844616482,
+        "accuracy": 0.2705882489681244
+      }
+    },
+    "after": {
+      "cal": {
+        "loss": 2.9788568019866943,
+        "perplexity": 19.665322432007258,
+        "accuracy": 0.43137258291244507
+      },
+      "val": {
+        "loss": 2.800266742706299,
+        "perplexity": 16.449033845764973,
+        "accuracy": 0.4901961088180542
+      }
+    }
+  },
+  "generation_after_ft60": {
+    "greedy_thinking_q30": "We need to solve this problem. The \"prompt is weird: \"Solve this problem carefully. Show your reasoning...\" and \"finish with a clear final answer\" and \"Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162, calculate Allen's age 10 years from now.\"\n\nThe \"prompt is weird: \"Solve this problem carefully. Show your reasoning...\" and \"finish with a clear final answer\" and \"Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162, calculate Allen's age 10 years from now.\"\n\nThe \"prompt is weird: \"Solve this problem carefully. Show your",
+    "sampled_repetition_penalty_q30": "The user asks about something weird. They're want me to look at \"the math. Let me... This prompt has hidden... I need to work through my style. The user requests me to help me... But there's what said they say? Actually... The assistant wants to use them... The content is actually ... \n\nActually... There's a `the way` — that's it...\n\nLet me think... \n\nI'll work... \n\nBut then... \n\nThen... \n\nBut then... \n\nNow... \nHere's...\n\nThat's...\n\nNow... \n\nNow... \n\nNow... \n\nHow many... \n\nThe number...",
+    "verdict": "grammatical but repetitive and wrong; no reasoning recovery"
+  },
+  "caveats": [
+    "Train text is GSM8K train split gold rationales (no teacher logits, no distillation).",
+    "Full-core PLE-off comparison on the same val text not measured; compare within top-24 before/after.",
+    "model.reset_kernels() required before train() in this transformers version to avoid hub fla kernel import/triton error."
+  ]
+}

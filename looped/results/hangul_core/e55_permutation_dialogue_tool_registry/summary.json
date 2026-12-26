@@ -1,0 +1,20 @@
+{
+  "experiment": "hangul_core_e55_permutation_dialogue_tool_registry",
+  "by_n": {
+    "5": {
+      "n": 200,
+      "ambiguous": 200,
+      "tool_events": 200,
+      "resolved": 200,
+      "correct": 200
+    },
+    "6": {
+      "n": 200,
+      "ambiguous": 200,
+      "tool_events": 200,
+      "resolved": 200,
+      "correct": 200
+    }
+  },
+  "unified_tool_events_total": 1200
+}

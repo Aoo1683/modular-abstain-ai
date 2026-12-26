@@ -1,0 +1,45 @@
+{
+  "experiment": "hangul_core_e66_self_questioning",
+  "n": 12,
+  "self_question_loop": {
+    "status_counts": {
+      "needs_probe": 12
+    },
+    "termination_counts": {
+      "budget_exhausted": 12
+    },
+    "mean_steps": 3.0,
+    "mean_union_size": 5.416666666666667,
+    "solved_before_user_question": 0,
+    "user_questions_required": 12,
+    "wrong_answers_if_loop_accepts": 0,
+    "naive_unique_method_answer_audit": {
+      "promoted_catalog_tool_sequence": {
+        "correct": 4,
+        "wrong": 5
+      }
+    }
+  },
+  "immediate_question_baseline": {
+    "user_questions": 12,
+    "success_after_one_probe": 12,
+    "n": 12
+  },
+  "criterion": "self-questioning is rejected as a question-reduction method if solved_before_user_question=0 and user_questions_required equals baseline.",
+  "cost_by_method": {
+    "base_tool_sequence": {
+      "attempts": 12,
+      "call_units": 1769
+    },
+    "atomic_program": {
+      "attempts": 12,
+      "call_units": 22800
+    },
+    "promoted_catalog_tool_sequence": {
+      "attempts": 12,
+      "call_units": 1153
+    }
+  },
+  "baseline_initial_tool_call_units": 1769,
+  "self_questioning_extra_method_attempts": 24
+}

@@ -1,0 +1,84 @@
+{
+  "experiment": "hangul_core_e78_learned_surface_parser",
+  "seed": 78,
+  "train_n": 880,
+  "dev_n": 140,
+  "id_n": 200,
+  "ood_n": 384,
+  "vocab_size": 133,
+  "model": "char BiGRU 24/48, 18 epochs",
+  "train_unique_templates": 875,
+  "train_seconds": 80.09792599999855,
+  "learned": {
+    "train": {
+      "n": 880,
+      "family_accuracy": 1.0,
+      "coverage": 0.7897727272727273,
+      "exact_accuracy": 0.7875,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    },
+    "dev": {
+      "n": 140,
+      "family_accuracy": 1.0,
+      "coverage": 0.7142857142857143,
+      "exact_accuracy": 0.7142857142857143,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    },
+    "id_e72": {
+      "n": 200,
+      "family_accuracy": 1.0,
+      "coverage": 0.5,
+      "exact_accuracy": 0.5,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    },
+    "ood_unseen_frames": {
+      "n": 384,
+      "family_accuracy": 0.96875,
+      "coverage": 0.6744791666666666,
+      "exact_accuracy": 0.640625,
+      "misroute_rate": 0.03125,
+      "misroute_rate_covered": 0.04633204633204633
+    }
+  },
+  "rule_baseline": {
+    "id_e72": {
+      "n": 200,
+      "coverage": 1.0,
+      "exact_accuracy": 1.0,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    },
+    "ood_unseen_frames": {
+      "n": 384,
+      "coverage": 0.4453125,
+      "exact_accuracy": 0.3463541666666667,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    }
+  },
+  "rule_then_learned_fallback": {
+    "id_e72": {
+      "n": 200,
+      "coverage": 1.0,
+      "exact_accuracy": 1.0,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    },
+    "ood_unseen_frames": {
+      "n": 384,
+      "coverage": 0.7708333333333334,
+      "exact_accuracy": 0.6588541666666666,
+      "misroute_rate": 0.013020833333333334,
+      "misroute_rate_covered": 0.016891891891891893
+    }
+  },
+  "ood_by_family": {
+    "affine": 0.78125,
+    "d7": 0.3125,
+    "program": 0.6666666666666666,
+    "toolseq": 0.8125
+  }
+}

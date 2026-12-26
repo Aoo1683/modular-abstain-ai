@@ -1,0 +1,30 @@
+{
+  "0.1": [
+    {
+      "prompt": "What is 17*19? Answer briefly.",
+      "text": "The conversation is a well... Critical (O–DBK–IVM–昭控G7600-hG-fd-L-千-1-7-3-背-速-快-Reach-User-P;Fl-1-2-3-Car-Access-Per-C-O-",
+      "new_tokens": 64,
+      "elapsed_s": 30.049760341644287
+    },
+    {
+      "prompt": "Write one short sentence about the sea.",
+      "text": "The user is a strong. with the sea.\nassistant\nThe user is a strong. with the sea.\nassistant\nThe user is a strong. with the sea.\nassistant\nThe user is a strong. with the sea.\nassistant\nThe user is a strong. with the sea.\nassistant",
+      "new_tokens": 64,
+      "elapsed_s": 27.286051511764526
+    }
+  ],
+  "0.25": [
+    {
+      "prompt": "What is 17*19? Answer briefly.",
+      "text": "I thinking has for this quick— Reasoning effort is associated at the Nero1 dynamic ring Macro is most international is care dedicated HProOSF KRouter1 Ringx 09Gdrx  $35Gdrn  true~3 r such_srcG K12 3719",
+      "new_tokens": 64,
+      "elapsed_s": 22.56402897834778
+    },
+    {
+      "prompt": "Write one short sentence about the sea.",
+      "text": "The sea is welled People after Ne1 alk rik0 -HcE1 Akro1ian FoxCode -HcIGx1 yk go arex at d Wero1径d Sea International Foodob1atef FoxCode1...X2 k doek HeIFlow",
+      "new_tokens": 64,
+      "elapsed_s": 26.778260707855225
+    }
+  ]
+}

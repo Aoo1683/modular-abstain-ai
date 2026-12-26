@@ -1,0 +1,60 @@
+{
+  "experiment": "hangul_core_e57_main_cross_verification",
+  "by_task": {
+    "color_rewrite": {
+      "n": 192,
+      "internal_ok": 192,
+      "solve": 192,
+      "tool_answer": 0,
+      "verified_correction": 0,
+      "correct": 192,
+      "tool_events": 192
+    },
+    "box_move": {
+      "n": 192,
+      "internal_ok": 192,
+      "solve": 192,
+      "tool_answer": 0,
+      "verified_correction": 0,
+      "correct": 192,
+      "tool_events": 192
+    },
+    "color_branch": {
+      "n": 512,
+      "internal_ok": 512,
+      "solve": 512,
+      "tool_answer": 0,
+      "verified_correction": 0,
+      "correct": 512,
+      "tool_events": 512
+    },
+    "number_mod10": {
+      "n": 640,
+      "internal_ok": 640,
+      "solve": 640,
+      "tool_answer": 0,
+      "verified_correction": 0,
+      "correct": 640,
+      "tool_events": 640
+    },
+    "bracket_depth": {
+      "n": 640,
+      "internal_ok": 601,
+      "solve": 601,
+      "tool_answer": 39,
+      "verified_correction": 0,
+      "correct": 640,
+      "tool_events": 640
+    }
+  },
+  "totals": {
+    "n": 2176,
+    "internal_ok": 2137,
+    "solve": 2137,
+    "tool_answer": 39,
+    "verified_correction": 0,
+    "correct": 2176,
+    "tool_events": 2176
+  },
+  "strict_correct_rate": 1.0
+}

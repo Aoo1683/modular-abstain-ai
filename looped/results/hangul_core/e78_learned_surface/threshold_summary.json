@@ -1,0 +1,56 @@
+{
+  "experiment": "hangul_core_e78_threshold_probe",
+  "seed": 7801,
+  "n": 384,
+  "rule_baseline": {
+    "n": 384,
+    "coverage": 0.4166666666666667,
+    "exact_accuracy": 0.3333333333333333,
+    "misroute_rate": 0.0,
+    "misroute_rate_covered": 0.0
+  },
+  "thresholds": {
+    "0.0": {
+      "n": 384,
+      "coverage": 0.7682291666666666,
+      "exact_accuracy": 0.6614583333333334,
+      "misroute_rate": 0.020833333333333332,
+      "misroute_rate_covered": 0.02711864406779661
+    },
+    "0.5": {
+      "n": 384,
+      "coverage": 0.765625,
+      "exact_accuracy": 0.6614583333333334,
+      "misroute_rate": 0.018229166666666668,
+      "misroute_rate_covered": 0.023809523809523808
+    },
+    "0.8": {
+      "n": 384,
+      "coverage": 0.7213541666666666,
+      "exact_accuracy": 0.6354166666666666,
+      "misroute_rate": 0.0026041666666666665,
+      "misroute_rate_covered": 0.0036101083032490976
+    },
+    "0.9": {
+      "n": 384,
+      "coverage": 0.6979166666666666,
+      "exact_accuracy": 0.6119791666666666,
+      "misroute_rate": 0.0026041666666666665,
+      "misroute_rate_covered": 0.0037313432835820895
+    },
+    "0.95": {
+      "n": 384,
+      "coverage": 0.6692708333333334,
+      "exact_accuracy": 0.5859375,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    },
+    "0.98": {
+      "n": 384,
+      "coverage": 0.5885416666666666,
+      "exact_accuracy": 0.5052083333333334,
+      "misroute_rate": 0.0,
+      "misroute_rate_covered": 0.0
+    }
+  }
+}

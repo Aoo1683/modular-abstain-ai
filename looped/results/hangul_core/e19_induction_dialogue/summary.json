@@ -1,0 +1,98 @@
+{
+  "experiment": "hangul_core_e19_evidence_gated_induction_dialogue",
+  "n_checks": 12,
+  "n_passed": 12,
+  "pass_rate": 1.0,
+  "checks": [
+    {
+      "name": "ambiguous one-demo prompt asks for more",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ambiguous candidate set has two rules",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "second demo identifies next-colour rule",
+      "passed": true,
+      "detail": "예시가 숨은 규칙을 하나로 정합니다: '다음 색으로'. 질문의 답은 '빨강'입니다."
+    },
+    {
+      "name": "explain after induction decision",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "alternative second demo selects swap rule",
+      "passed": true,
+      "detail": "예시가 숨은 규칙을 하나로 정합니다: '빨강과 파랑을 맞바꿔'. 질문의 답은 '노랑'입니다."
+    },
+    {
+      "name": "inconsistent follow-up is rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recover after rejected demo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "clean 2-demo color induction decided",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "clean 2-demo number induction decided",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number one-demo is sufficient",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reset clears pending induction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no stale induction append after reset",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "sample_transcript": [
+    {
+      "user": "숨은 규칙을 예시로 알려줄게.\n예시1: 빨강→파랑\n질문: 노랑에 이 규칙을 1번 적용하면?\n",
+      "intent": "induction_ambiguous",
+      "reply": "예시만으로는 숨은 규칙을 하나로 정할 수 없습니다. 가능한 규칙은 '다음 색으로' / '빨강과 파랑을 맞바꿔'입니다. 예시를 하나 더 주세요. 예를 들어 '파랑 다음에는 무엇이 되는지' 알려주세요."
+    },
+    {
+      "user": "파랑→노랑",
+      "intent": "induction_decided",
+      "reply": "예시가 숨은 규칙을 하나로 정합니다: '다음 색으로'. 질문의 답은 '빨강'입니다."
+    },
+    {
+      "user": "숨은 규칙을 예시로 알려줄게.\n예시1: 빨강→파랑\n예시2: 파랑→노랑\n질문: 노랑에 이 규칙을 1번 적용하면?\n",
+      "intent": "induction_decided",
+      "reply": "예시가 숨은 규칙을 하나로 정합니다: '다음 색으로'. 질문의 답은 '빨강'입니다."
+    }
+  ],
+  "kind": "deterministic dialogue-state integration of E18 gate; not a learned dialogue system",
+  "what_it_does": [
+    "accepts hidden-rule induction prompts (color/number) with demonstrations and a query",
+    "with one ambiguous demo, reports candidate rules, suggests a discriminating input, and asks for one more example",
+    "appends the user's follow-up demonstration in context; when unique, names the rule and answers the original query",
+    "rejects a conflicting follow-up without erasing the previous pending evidence",
+    "reset clears pending induction"
+  ],
+  "limitations": [
+    "supports only the fixed induction template and color/number; regex parsing of follow-up examples is simple",
+    "evidence gate uses core hard argmax consistency; no calibrated probability or noise model",
+    "reply templates are deterministic; no learned explanation generation"
+  ]
+}

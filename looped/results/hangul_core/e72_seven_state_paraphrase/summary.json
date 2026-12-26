@@ -1,0 +1,82 @@
+{
+  "experiment": "hangul_core_e72_seven_state_paraphrase",
+  "roundtrip": {
+    "affine": {
+      "n": 100,
+      "ok": 100
+    },
+    "d7": {
+      "n": 100,
+      "ok": 100
+    },
+    "program": {
+      "n": 100,
+      "ok": 100
+    },
+    "toolseq": {
+      "n": 100,
+      "ok": 100
+    }
+  },
+  "families": [
+    "affine",
+    "d7",
+    "program",
+    "toolseq"
+  ],
+  "roundtrip_total": {
+    "n": 400,
+    "ok": 400
+  },
+  "route": {
+    "affine": {
+      "active_family": 5,
+      "attempts": 5,
+      "correct_on_solved_like": 5,
+      "intents": [
+        "affine_solved",
+        "affine_solved",
+        "affine_solved",
+        "affine_solved",
+        "affine_solved"
+      ]
+    },
+    "d7": {
+      "active_family": 5,
+      "attempts": 5,
+      "correct_on_solved_like": 5,
+      "intents": [
+        "d7_consensus_solved",
+        "d7_consensus_solved",
+        "d7_consensus_solved",
+        "d7_consensus_solved",
+        "d7_consensus_solved"
+      ]
+    },
+    "program": {
+      "active_family": 5,
+      "attempts": 5,
+      "intents": [
+        "program_ambiguous",
+        "program_ambiguous",
+        "program_ambiguous",
+        "program_ambiguous",
+        "program_ambiguous"
+      ]
+    },
+    "toolseq": {
+      "active_family": 5,
+      "attempts": 5,
+      "correct_on_solved_like": 5,
+      "intents": [
+        "tool_sequence_solved",
+        "tool_sequence_solved",
+        "tool_sequence_solved",
+        "tool_sequence_solved",
+        "tool_sequence_solved"
+      ]
+    }
+  },
+  "route_n": 20,
+  "route_active_family": 20
+}

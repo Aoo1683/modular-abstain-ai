@@ -1,0 +1,48 @@
+{
+  "base": {
+    "plain_off": {
+      "prompt_ids": 203,
+      "new_tokens": 90,
+      "seconds": 32.1,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "Thinking Process: improving thinking strategies with not one for user query. tools. – one of web_search tools.  \nImproing thinking strategies with not one for user query. tools. – one of web_search tools.  \nThinking Process: improving thinking strategies with not one for user query. tools. – one of web_search tools.  \nThinking Process: improving thinking strategies with not one for user query. tools. – one of web_search tools.",
+        "tool_calls": []
+      },
+      "text": "Thinking Process: improving thinking strategies with not one for user query. tools. – one of web_search tools.  \nImproing thinking strategies with not one for user query. tools. – one of web_search tools.  \nThinking Process: improving thinking strategies with not one for user query. tools. – one of web_search tools.  \nThinking Process: improving thinking strategies with not one for user query. tools. – one of web_search tools.<|im_end|>"
+    },
+    "plain_thinking_high": {
+      "prompt_ids": 202,
+      "new_tokens": 512,
+      "seconds": 146.7,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "</think>I called the \"web_search tool to find who won the 2024 Nobel Prize (in the \"F1:8 Cyber Android Alibaba Online Toolbar (Linear at #C:0 Ax4eCBDigital Comizist Aval1,ok1 ×ch://1i-3-Book- Pre- Arc-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book",
+        "tool_calls": []
+      },
+      "text": "</think>I called the \"web_search tool to find who won the 2024 Nobel Prize (in the \"F1:8 Cyber Android Alibaba Online Toolbar (Linear at #C:0 Ax4eCBDigital Comizist Aval1,ok1 ×ch://1i-3-Book- Pre- Arc-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book- Pad- Array-1-3-Book"
+    },
+    "short_system_off": {
+      "prompt_ids": 221,
+      "new_tokens": 320,
+      "seconds": 94.8,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "I execute the web_search call(s,1:2024 Nobel Pr(e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024",
+        "tool_calls": []
+      },
+      "text": "I execute the web_search call(s,1:2024 Nobel Pr(e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024 e024"
+    },
+    "fewshot_off": {
+      "prompt_ids": 275,
+      "new_tokens": 320,
+      "seconds": 96.3,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "\nSearch search results:\n 02024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@20",
+        "tool_calls": []
+      },
+      "text": "\nSearch search results:\n 02024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@2024 Nobel Prize ( e1@20"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "experiment": "hangul_core_e28_curriculum_d7_to_affine",
+  "design": "pretrain on the 9 D7 functions that belong to the affine-train split (no affine-test function is in pretraining); then evaluate zero-shot, standard affine fine-tune, and affine fine-tune with 50% D7 rehearsal.",
+  "d7_train_functions": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "n_affine_train_functions": 37,
+  "n_affine_test_functions": 12,
+  "n_affine_test_d7_subset_functions": 5,
+  "n_affine_test_non_d7_functions": 7,
+  "n_episodes_pretrain": 2646,
+  "n_episodes_affine_train": 10878,
+  "n_episodes_affine_test": 3528,
+  "runs": [
+    {
+      "seed": 0,
+      "n_parameters": 69063,
+      "after_pretrain": {
+        "affine_test": 0.4679705215419501,
+        "affine_test_d7_subset": 0.8510204081632653,
+        "affine_test_non_d7": 0.19436345966958213
+      },
+      "standard_finetune": {
+        "affine_train": 0.583011583011583,
+        "affine_test": 0.32482993197278914,
+        "affine_test_d7_subset": 0.3224489795918367,
+        "affine_test_non_d7": 0.32653061224489793
+      },
+      "rehearsal50_finetune": {
+        "affine_train": 0.5553410553410554,
+        "affine_test": 0.39965986394557823,
+        "affine_test_d7_subset": 0.5224489795918368,
+        "affine_test_non_d7": 0.3119533527696793
+      }
+    },
+    {
+      "seed": 1,
+      "n_parameters": 69063,
+      "after_pretrain": {
+        "affine_test": 0.28656462585034015,
+        "affine_test_d7_subset": 0.4387755102040816,
+        "affine_test_non_d7": 0.17784256559766765
+      },
+      "standard_finetune": {
+        "affine_train": 0.5990071704357418,
+        "affine_test": 0.3092403628117914,
+        "affine_test_d7_subset": 0.31020408163265306,
+        "affine_test_non_d7": 0.3085519922254616
+      },
+      "rehearsal50_finetune": {
+        "affine_train": 0.5919286633572348,
+        "affine_test": 0.33985260770975056,
+        "affine_test_d7_subset": 0.37891156462585035,
+        "affine_test_non_d7": 0.3119533527696793
+      }
+    },
+    {
+      "seed": 2,
+      "n_parameters": 69063,
+      "after_pretrain": {
+        "affine_test": 0.4665532879818594,
+        "affine_test_d7_subset": 0.8244897959183674,
+        "affine_test_non_d7": 0.2108843537414966
+      },
+      "standard_finetune": {
+        "affine_train": 0.71143592572164,
+        "affine_test": 0.3664965986394558,
+        "affine_test_d7_subset": 0.3653061224489796,
+        "affine_test_non_d7": 0.3673469387755102
+      },
+      "rehearsal50_finetune": {
+        "affine_train": 0.5773120058834345,
+        "affine_test": 0.3973922902494331,
+        "affine_test_d7_subset": 0.49183673469387756,
+        "affine_test_non_d7": 0.3299319727891156
+      }
+    }
+  ],
+  "mean_after_pretrain_affine_test": 0.4070294784580499,
+  "mean_standard_finetune_affine_test": 0.3335222978080121,
+  "mean_rehearsal50_finetune_affine_test": 0.37896825396825395,
+  "reference_e26_same_split_seed0_test": 0.309525
+}

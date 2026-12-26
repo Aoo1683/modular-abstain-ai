@@ -1,0 +1,3009 @@
+{
+  "protocol": {
+    "task": "color_rewrite, compact BPE, init_scale=0.5",
+    "depths": [
+      1,
+      2,
+      4
+    ],
+    "weight_tied": true,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "steps": 1500,
+    "batch_size": 64,
+    "note": "Same parameters exactly (all depths reuse the same decoder block); depth>1 increases compute per token, so this is not compute-matched. Depth 1 is the already-reported RLT-lite init05 pilot; depth 2/4 were run afterwards as the optional Stage-3 ablation."
+  },
+  "depths": {
+    "1": {
+      "n": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_parameters": 128950,
+      "aggregate": {
+        "n_parameters": {
+          "n": 3,
+          "mean": 128950.0,
+          "sd": 0.0,
+          "min": 128950.0,
+          "max": 128950.0
+        },
+        "vocab_size": {
+          "n": 3,
+          "mean": 310.0,
+          "sd": 0.0,
+          "min": 310.0,
+          "max": 310.0
+        },
+        "time_train_s": {
+          "n": 3,
+          "mean": 387.91633333333334,
+          "sd": 26.11629767661054,
+          "min": 372.644,
+          "max": 418.072
+        },
+        "time_total_s": {
+          "n": 3,
+          "mean": 413.4376666666667,
+          "sd": 33.995375661012105,
+          "min": 393.122,
+          "max": 452.684
+        },
+        "id_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.9843047527296082,
+          "sd": 0.010360188121862799,
+          "min": 0.9782032755298651,
+          "max": 0.996266859344894
+        },
+        "id_tf_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.7654320987654321,
+          "sd": 0.12678329435822655,
+          "min": 0.6866096866096866,
+          "max": 0.9116809116809117
+        },
+        "id_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.7654320987654321,
+          "sd": 0.12678329435822655,
+          "min": 0.6866096866096866,
+          "max": 0.9116809116809117
+        },
+        "id_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.8159722222222222,
+          "sd": 0.10842010413886109,
+          "min": 0.7291666666666666,
+          "max": 0.9375
+        },
+        "id_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.7777777777777778,
+          "sd": 0.13832350199334786,
+          "min": 0.6979166666666666,
+          "max": 0.9375
+        },
+        "id_free_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.7777777777777778,
+          "sd": 0.13832350199334786,
+          "min": 0.6979166666666666,
+          "max": 0.9375
+        },
+        "ood_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.6467592592592593,
+          "sd": 0.012450777571698764,
+          "min": 0.6377777777777778,
+          "max": 0.6609722222222222
+        },
+        "ood_tf_format_rate": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 0.3107638888888889,
+          "sd": 0.08074316634884365,
+          "min": 0.22916666666666666,
+          "max": 0.390625
+        },
+        "ood_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.0763888888888889,
+          "sd": 0.043368041655544434,
+          "min": 0.041666666666666664,
+          "max": 0.125
+        },
+        "ood_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_free_format_rate": {
+          "n": 3,
+          "mean": 0.20833333333333334,
+          "sd": 0.03608439182435161,
+          "min": 0.1875,
+          "max": 0.25
+        },
+        "ood_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "by_length": {
+        "id": {
+          "1": {
+            "length": 1,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "2": {
+            "length": 2,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "3": {
+            "length": 3,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9993055555555556,
+              "sd": 0.0006014065304058901,
+              "min": 0.9989583333333333,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.986111111111111,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            }
+          },
+          "4": {
+            "length": 4,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9968434343434344,
+              "sd": 0.003942549241413118,
+              "min": 0.9924242424242424,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9375,
+              "sd": 0.07511565157216647,
+              "min": 0.8541666666666666,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            }
+          },
+          "5": {
+            "length": 5,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9965277777777778,
+              "sd": 0.0030070326520293222,
+              "min": 0.9947916666666666,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.07216878364870322,
+              "min": 0.875,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9444444444444444,
+              "sd": 0.0962250448649376,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9444444444444444,
+              "sd": 0.0962250448649376,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9444444444444444,
+              "sd": 0.0962250448649376,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            }
+          },
+          "6": {
+            "length": 6,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9724893162393162,
+              "sd": 0.012473605159012425,
+              "min": 0.9607371794871795,
+              "max": 0.9855769230769231
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4930555555555556,
+              "sd": 0.13555014788849398,
+              "min": 0.3541666666666667,
+              "max": 0.625
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.12729376930432887,
+              "min": 0.4166666666666667,
+              "max": 0.6666666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.4722222222222222,
+              "sd": 0.20971762320196524,
+              "min": 0.25,
+              "max": 0.6666666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4722222222222222,
+              "sd": 0.20971762320196524,
+              "min": 0.25,
+              "max": 0.6666666666666666
+            }
+          },
+          "7": {
+            "length": 7,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9771825396825397,
+              "sd": 0.021258591978273466,
+              "min": 0.9568452380952381,
+              "max": 0.9992559523809523
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.6041666666666666,
+              "sd": 0.36502948891531733,
+              "min": 0.25,
+              "max": 0.9791666666666666
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.6666666666666666,
+              "sd": 0.3004626062886658,
+              "min": 0.3333333333333333,
+              "max": 0.9166666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.37577081273524116,
+              "min": 0.16666666666666666,
+              "max": 0.9166666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.37577081273524116,
+              "min": 0.16666666666666666,
+              "max": 0.9166666666666666
+            }
+          },
+          "8": {
+            "length": 8,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9601851851851851,
+              "sd": 0.027404904790645848,
+              "min": 0.9416666666666667,
+              "max": 0.9916666666666667
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3472222222222222,
+              "sd": 0.3488157876353989,
+              "min": 0.14583333333333334,
+              "max": 0.75
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5,
+              "sd": 0.36324157862838946,
+              "min": 0.25,
+              "max": 0.9166666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.3888888888888889,
+              "sd": 0.4589642122738418,
+              "min": 0.08333333333333333,
+              "max": 0.9166666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3888888888888889,
+              "sd": 0.4589642122738418,
+              "min": 0.08333333333333333,
+              "max": 0.9166666666666666
+            }
+          }
+        },
+        "ood": {
+          "9": {
+            "length": 9,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6872829861111112,
+              "sd": 0.039345402074755675,
+              "min": 0.6419270833333334,
+              "max": 0.7122395833333334
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "10": {
+            "length": 10,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6321486928104575,
+              "sd": 0.0036934520669985827,
+              "min": 0.6286764705882353,
+              "max": 0.6360294117647058
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.3055555555555556,
+              "sd": 0.17347216662217774,
+              "min": 0.16666666666666666,
+              "max": 0.5
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "12": {
+            "length": 12,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6732456140350878,
+              "sd": 0.030465885941775885,
+              "min": 0.6535087719298246,
+              "max": 0.7083333333333334
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "16": {
+            "length": 16,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.607487922705314,
+              "sd": 0.023068205882302614,
+              "min": 0.5828804347826086,
+              "max": 0.6286231884057971
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        }
+      },
+      "by_seed": [
+        {
+          "seed": 0,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 418.072,
+          "time_total_s": 452.684,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.996266859344894,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.9116809116809117,
+          "id_tf_completion_exact_accuracy": 0.9116809116809117,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.9375,
+          "id_free_full_accuracy": 0.9375,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.9375,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6609722222222222,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.22916666666666666,
+          "ood_free_answer_accuracy": 0.0625,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.1875,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 1,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 373.033,
+          "time_total_s": 394.507,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9784441233140655,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.6866096866096866,
+          "id_tf_completion_exact_accuracy": 0.6866096866096866,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.7291666666666666,
+          "id_free_full_accuracy": 0.6979166666666666,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.6979166666666666,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6377777777777778,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.390625,
+          "ood_free_answer_accuracy": 0.125,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.25,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 2,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 372.644,
+          "time_total_s": 393.122,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9782032755298651,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.698005698005698,
+          "id_tf_completion_exact_accuracy": 0.698005698005698,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.78125,
+          "id_free_full_accuracy": 0.6979166666666666,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.6979166666666666,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6415277777777778,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.3125,
+          "ood_free_answer_accuracy": 0.041666666666666664,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.1875,
+          "ood_free_thought_exact_accuracy": 0.0
+        }
+      ],
+      "stability": {
+        "0": {
+          "checkpoint": "results\\rlt_ko_pilot\\color_bpe\\rlt_init05_seed0.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.5828833376489034,
+              "gate_var_mean_over_steps": 0.020840503985243963,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.011694931402439025,
+              "state_l2_mean_over_steps": 2.232844717618896,
+              "state_cos_mean_over_steps": -0.044789140607103886,
+              "attn_entropy_mean_over_steps": 3.4436357762755416,
+              "attn_entropy_norm_mean_over_steps": 0.9996671934186676,
+              "attn_max_mean_over_steps": 0.06359121889421125,
+              "update_to_e_ratio_mean_over_steps": 0.627193924493906,
+              "state_l2_first": 1.4218432903289795,
+              "state_l2_last": 1.7998182773590088,
+              "state_l2_max": 3.728583812713623,
+              "state_l2_last_over_first": 1.2658344907634478,
+              "state_cos_mean": -0.044789140607103886,
+              "state_cos_last": -0.06610091030597687,
+              "state_cos_min": -0.30213868618011475,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.405346393585205,
+              "attn_entropy_norm_mean": 0.9996671934186676,
+              "attn_max_mean": 0.06359121889421125,
+              "update_to_e_ratio_max": 1.7242473363876343
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5856156243362288,
+              "gate_var_mean_over_steps": 0.020878433094670374,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.015200407608695652,
+              "state_l2_mean_over_steps": 2.113736785840297,
+              "state_cos_mean_over_steps": -0.05713502053565679,
+              "attn_entropy_mean_over_steps": 3.950484792391459,
+              "attn_entropy_norm_mean_over_steps": 0.9996823907768639,
+              "attn_max_mean_over_steps": 0.04197805723094422,
+              "update_to_e_ratio_mean_over_steps": 0.607266521540241,
+              "state_l2_first": 1.4218432903289795,
+              "state_l2_last": 2.059535026550293,
+              "state_l2_max": 3.1614770889282227,
+              "state_l2_last_over_first": 1.4484964978621289,
+              "state_cos_mean": -0.05713502053565679,
+              "state_cos_last": -0.09892937541007996,
+              "state_cos_min": -0.3368212878704071,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.925925254821777,
+              "attn_entropy_norm_mean": 0.9996823907768639,
+              "attn_max_mean": 0.04197805723094422,
+              "update_to_e_ratio_max": 1.3583840131759644
+            }
+          },
+          "state_l2_last_L16": 2.059535026550293,
+          "state_l2_last_over_first_L16": 1.4484964978621289,
+          "state_cos_mean_L16": -0.05713502053565679,
+          "attn_entropy_norm_mean_L16": 0.9996823907768639,
+          "all_finite": true
+        },
+        "1": {
+          "checkpoint": "results\\rlt_ko_pilot\\color_bpe\\rlt_init05_seed1.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.6002951097197649,
+              "gate_var_mean_over_steps": 0.022018580118239654,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.008550876524390244,
+              "state_l2_mean_over_steps": 2.0591096558221955,
+              "state_cos_mean_over_steps": 0.053205591738568966,
+              "attn_entropy_mean_over_steps": 3.3939821691047856,
+              "attn_entropy_norm_mean_over_steps": 0.9863073538850855,
+              "attn_max_mean_over_steps": 0.08065900264489578,
+              "update_to_e_ratio_mean_over_steps": 0.5111670523155026,
+              "state_l2_first": 2.012094259262085,
+              "state_l2_last": 1.4387768507003784,
+              "state_l2_max": 3.549673080444336,
+              "state_l2_last_over_first": 0.7150643386001385,
+              "state_cos_mean": 0.053205591738568966,
+              "state_cos_last": -0.004000145010650158,
+              "state_cos_min": -0.24723997712135315,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.399257183074951,
+              "attn_entropy_norm_mean": 0.9863073538850855,
+              "attn_max_mean": 0.08065900264489578,
+              "update_to_e_ratio_max": 1.2372556924819946
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.6124315603055815,
+              "gate_var_mean_over_steps": 0.021891036604031706,
+              "gate_sat_lo_mean_over_steps": 5.661231884057971e-05,
+              "gate_sat_hi_mean_over_steps": 0.008392776268115942,
+              "state_l2_mean_over_steps": 1.9966726769571719,
+              "state_cos_mean_over_steps": 0.048338933895430425,
+              "attn_entropy_mean_over_steps": 3.904163172279579,
+              "attn_entropy_norm_mean_over_steps": 0.9886287328970693,
+              "attn_max_mean_over_steps": 0.05378126149214264,
+              "update_to_e_ratio_mean_over_steps": 0.5209899065827114,
+              "state_l2_first": 2.012094259262085,
+              "state_l2_last": 3.100248098373413,
+              "state_l2_max": 3.1718406677246094,
+              "state_l2_last_over_first": 1.5408065919885867,
+              "state_cos_mean": 0.048338933895430425,
+              "state_cos_last": -0.14999711513519287,
+              "state_cos_min": -0.3670162260532379,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.897831439971924,
+              "attn_entropy_norm_mean": 0.9886287328970693,
+              "attn_max_mean": 0.05378126149214264,
+              "update_to_e_ratio_max": 1.0034128427505493
+            }
+          },
+          "state_l2_last_L16": 3.100248098373413,
+          "state_l2_last_over_first_L16": 1.5408065919885867,
+          "state_cos_mean_L16": 0.048338933895430425,
+          "attn_entropy_norm_mean_L16": 0.9886287328970693,
+          "all_finite": true
+        },
+        "2": {
+          "checkpoint": "results\\rlt_ko_pilot\\color_bpe\\rlt_init05_seed2.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.6075784952902212,
+              "gate_var_mean_over_steps": 0.02316741447714044,
+              "gate_sat_lo_mean_over_steps": 2.381859756097561e-05,
+              "gate_sat_hi_mean_over_steps": 0.01936451981707317,
+              "state_l2_mean_over_steps": 1.9918550805347721,
+              "state_cos_mean_over_steps": 0.025508769776350186,
+              "attn_entropy_mean_over_steps": 3.418368316278225,
+              "attn_entropy_norm_mean_over_steps": 0.992653160183518,
+              "attn_max_mean_over_steps": 0.07569833731324208,
+              "update_to_e_ratio_mean_over_steps": 0.565016656750586,
+              "state_l2_first": 1.8042572736740112,
+              "state_l2_last": 1.6693593263626099,
+              "state_l2_max": 3.1704211235046387,
+              "state_l2_last_over_first": 0.9252335300072209,
+              "state_cos_mean": 0.025508769776350186,
+              "state_cos_last": 0.07499679177999496,
+              "state_cos_min": -0.2902904748916626,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.382161617279053,
+              "attn_entropy_norm_mean": 0.992653160183518,
+              "attn_max_mean": 0.07569833731324208,
+              "update_to_e_ratio_max": 1.1891552209854126
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.6161242341217787,
+              "gate_var_mean_over_steps": 0.0238476123633808,
+              "gate_sat_lo_mean_over_steps": 1.4153079710144928e-05,
+              "gate_sat_hi_mean_over_steps": 0.01723845108695652,
+              "state_l2_mean_over_steps": 1.9208831467490266,
+              "state_cos_mean_over_steps": 0.005152902154619023,
+              "attn_entropy_mean_over_steps": 3.910107616065205,
+              "attn_entropy_norm_mean_over_steps": 0.9895811054828393,
+              "attn_max_mean_over_steps": 0.05425875525975573,
+              "update_to_e_ratio_mean_over_steps": 0.5885918940538946,
+              "state_l2_first": 1.8042572736740112,
+              "state_l2_last": 1.7388466596603394,
+              "state_l2_max": 3.158796548843384,
+              "state_l2_last_over_first": 0.9637465149964582,
+              "state_cos_mean": 0.005152902154619023,
+              "state_cos_last": -0.018591539934277534,
+              "state_cos_min": -0.3787139058113098,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.896209716796875,
+              "attn_entropy_norm_mean": 0.9895811054828393,
+              "attn_max_mean": 0.05425875525975573,
+              "update_to_e_ratio_max": 1.1995315551757812
+            }
+          },
+          "state_l2_last_L16": 1.7388466596603394,
+          "state_l2_last_over_first_L16": 0.9637465149964582,
+          "state_cos_mean_L16": 0.005152902154619023,
+          "attn_entropy_norm_mean_L16": 0.9895811054828393,
+          "all_finite": true
+        }
+      }
+    },
+    "2": {
+      "n": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_parameters": 128950,
+      "aggregate": {
+        "n_parameters": {
+          "n": 3,
+          "mean": 128950.0,
+          "sd": 0.0,
+          "min": 128950.0,
+          "max": 128950.0
+        },
+        "vocab_size": {
+          "n": 3,
+          "mean": 310.0,
+          "sd": 0.0,
+          "min": 310.0,
+          "max": 310.0
+        },
+        "time_train_s": {
+          "n": 3,
+          "mean": 577.3923333333333,
+          "sd": 2.3031735352190057,
+          "min": 574.734,
+          "max": 578.789
+        },
+        "time_total_s": {
+          "n": 3,
+          "mean": 617.78,
+          "sd": 2.2270107768037675,
+          "min": 615.973,
+          "max": 620.268
+        },
+        "id_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.9724229287090559,
+          "sd": 0.028053339506688188,
+          "min": 0.9401493256262042,
+          "max": 0.9909682080924855
+        },
+        "id_tf_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.6419753086419753,
+          "sd": 0.21754022634397108,
+          "min": 0.396011396011396,
+          "max": 0.8091168091168092
+        },
+        "id_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.6419753086419753,
+          "sd": 0.21754022634397108,
+          "min": 0.396011396011396,
+          "max": 0.8091168091168092
+        },
+        "id_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.7361111111111112,
+          "sd": 0.15178814579440553,
+          "min": 0.5625,
+          "max": 0.84375
+        },
+        "id_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.6840277777777778,
+          "sd": 0.2150816759159525,
+          "min": 0.4375,
+          "max": 0.8333333333333334
+        },
+        "id_free_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.6840277777777778,
+          "sd": 0.2150816759159525,
+          "min": 0.4375,
+          "max": 0.8333333333333334
+        },
+        "ood_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 0.017361111111111112,
+          "sd": 0.03007032652029301,
+          "min": 0.0,
+          "max": 0.052083333333333336
+        },
+        "ood_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.6508333333333334,
+          "sd": 0.03646805425960484,
+          "min": 0.6093055555555555,
+          "max": 0.6776388888888889
+        },
+        "ood_tf_format_rate": {
+          "n": 3,
+          "mean": 0.03819444444444444,
+          "sd": 0.06615471834464462,
+          "min": 0.0,
+          "max": 0.11458333333333333
+        },
+        "ood_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 0.3506944444444445,
+          "sd": 0.07185486835616277,
+          "min": 0.296875,
+          "max": 0.4322916666666667
+        },
+        "ood_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.041666666666666664,
+          "sd": 0.07216878364870322,
+          "min": 0.0,
+          "max": 0.125
+        },
+        "ood_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_free_format_rate": {
+          "n": 3,
+          "mean": 0.13194444444444445,
+          "sd": 0.16182194719070894,
+          "min": 0.0,
+          "max": 0.3125
+        },
+        "ood_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "by_length": {
+        "id": {
+          "1": {
+            "length": 1,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "2": {
+            "length": 2,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "3": {
+            "length": 3,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.99375,
+              "sd": 0.01082531754730551,
+              "min": 0.98125,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.875,
+              "sd": 0.21650635094610965,
+              "min": 0.625,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.14433756729740643,
+              "min": 0.75,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.14433756729740643,
+              "min": 0.75,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.14433756729740643,
+              "min": 0.75,
+              "max": 1.0
+            }
+          },
+          "4": {
+            "length": 4,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.98989898989899,
+              "sd": 0.016682083663792653,
+              "min": 0.9706439393939394,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.8263888888888888,
+              "sd": 0.2828529424224486,
+              "min": 0.5,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.75,
+              "sd": 0.36324157862838946,
+              "min": 0.3333333333333333,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.7222222222222222,
+              "sd": 0.4110735718596873,
+              "min": 0.25,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.7222222222222222,
+              "sd": 0.4110735718596873,
+              "min": 0.25,
+              "max": 1.0
+            }
+          },
+          "5": {
+            "length": 5,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9866898148148148,
+              "sd": 0.02305391699889132,
+              "min": 0.9600694444444444,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.7708333333333334,
+              "sd": 0.3969283100678677,
+              "min": 0.3125,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.8055555555555556,
+              "sd": 0.3367876570272817,
+              "min": 0.4166666666666667,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.7777777777777778,
+              "sd": 0.3849001794597505,
+              "min": 0.3333333333333333,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.7777777777777778,
+              "sd": 0.3849001794597505,
+              "min": 0.3333333333333333,
+              "max": 1.0
+            }
+          },
+          "6": {
+            "length": 6,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9612713675213674,
+              "sd": 0.03655579510881543,
+              "min": 0.9190705128205128,
+              "max": 0.9831730769230769
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.39583333333333337,
+              "sd": 0.2724311839712921,
+              "min": 0.08333333333333333,
+              "max": 0.5833333333333334
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5,
+              "sd": 0.22047927592204922,
+              "min": 0.25,
+              "max": 0.6666666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.4166666666666667,
+              "sd": 0.2886751345948129,
+              "min": 0.08333333333333333,
+              "max": 0.5833333333333334
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4166666666666667,
+              "sd": 0.2886751345948129,
+              "min": 0.08333333333333333,
+              "max": 0.5833333333333334
+            }
+          },
+          "7": {
+            "length": 7,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9588293650793651,
+              "sd": 0.039793217431286415,
+              "min": 0.9136904761904762,
+              "max": 0.9888392857142857
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3680555555555555,
+              "sd": 0.3367876570272817,
+              "min": 0.0625,
+              "max": 0.7291666666666666
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5,
+              "sd": 0.1443375672974064,
+              "min": 0.4166666666666667,
+              "max": 0.6666666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.3888888888888889,
+              "sd": 0.29265704869035386,
+              "min": 0.08333333333333333,
+              "max": 0.6666666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3888888888888889,
+              "sd": 0.29265704869035386,
+              "min": 0.08333333333333333,
+              "max": 0.6666666666666666
+            }
+          },
+          "8": {
+            "length": 8,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9351851851851852,
+              "sd": 0.05552227012131139,
+              "min": 0.8715277777777778,
+              "max": 0.9736111111111111
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.14583333333333334,
+              "sd": 0.15728821740147395,
+              "min": 0.0,
+              "max": 0.3125
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.4166666666666667,
+              "sd": 0.08333333333333334,
+              "min": 0.3333333333333333,
+              "max": 0.5
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.25,
+              "sd": 0.25,
+              "min": 0.0,
+              "max": 0.5
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.25,
+              "sd": 0.25,
+              "min": 0.0,
+              "max": 0.5
+            }
+          }
+        },
+        "ood": {
+          "9": {
+            "length": 9,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6957465277777778,
+              "sd": 0.0107438314188251,
+              "min": 0.6868489583333334,
+              "max": 0.7076822916666666
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "10": {
+            "length": 10,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6527777777777778,
+              "sd": 0.017783688358693008,
+              "min": 0.6323529411764706,
+              "max": 0.664828431372549
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.16666666666666666,
+              "sd": 0.28867513459481287,
+              "min": 0.0,
+              "max": 0.5
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "12": {
+            "length": 12,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6661184210526315,
+              "sd": 0.05783146712271807,
+              "min": 0.6008771929824561,
+              "max": 0.7110745614035088
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "16": {
+            "length": 16,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.06944444444444445,
+              "sd": 0.12028130608117205,
+              "min": 0.0,
+              "max": 0.20833333333333334
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6055253623188406,
+              "sd": 0.06992994148074876,
+              "min": 0.5307971014492754,
+              "max": 0.6693840579710145
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        }
+      },
+      "by_seed": [
+        {
+          "seed": 0,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 574.734,
+          "time_total_s": 617.099,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9861512524084779,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.7207977207977208,
+          "id_tf_completion_exact_accuracy": 0.7207977207977208,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.8020833333333334,
+          "id_free_full_accuracy": 0.78125,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.78125,
+          "ood_tf_answer_accuracy": 0.052083333333333336,
+          "ood_tf_token_accuracy": 0.6655555555555556,
+          "ood_tf_format_rate": 0.11458333333333333,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.296875,
+          "ood_free_answer_accuracy": 0.0,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.08333333333333333,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 1,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 578.654,
+          "time_total_s": 620.268,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9909682080924855,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.8091168091168092,
+          "id_tf_completion_exact_accuracy": 0.8091168091168092,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.84375,
+          "id_free_full_accuracy": 0.8333333333333334,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.8333333333333334,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6776388888888889,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.4322916666666667,
+          "ood_free_answer_accuracy": 0.0,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.0,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 2,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 578.789,
+          "time_total_s": 615.973,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9401493256262042,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.396011396011396,
+          "id_tf_completion_exact_accuracy": 0.396011396011396,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.5625,
+          "id_free_full_accuracy": 0.4375,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.4375,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6093055555555555,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.3229166666666667,
+          "ood_free_answer_accuracy": 0.125,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.3125,
+          "ood_free_thought_exact_accuracy": 0.0
+        }
+      ],
+      "stability": {
+        "0": {
+          "checkpoint": "results\\rlt_depth_loop_pilot\\color_bpe\\rlt_d2_seed0.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.583458447601737,
+              "gate_var_mean_over_steps": 0.020409733698726062,
+              "gate_sat_lo_mean_over_steps": 0.00019054878048780488,
+              "gate_sat_hi_mean_over_steps": 0.020841272865853657,
+              "state_l2_mean_over_steps": 3.1588224594185994,
+              "state_cos_mean_over_steps": -0.050517605226716875,
+              "attn_entropy_mean_over_steps": 3.440917508631218,
+              "attn_entropy_norm_mean_over_steps": 0.9988711616139353,
+              "attn_max_mean_over_steps": 0.0668405401634007,
+              "update_to_e_ratio_mean_over_steps": 0.5561210121505145,
+              "state_l2_first": 1.9081193208694458,
+              "state_l2_last": 2.982860803604126,
+              "state_l2_max": 4.893550395965576,
+              "state_l2_last_over_first": 1.563246475720904,
+              "state_cos_mean": -0.050517605226716875,
+              "state_cos_last": 0.004522229544818401,
+              "state_cos_min": -0.3194271922111511,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.402688026428223,
+              "attn_entropy_norm_mean": 0.9988711616139353,
+              "attn_max_mean": 0.0668405401634007,
+              "update_to_e_ratio_max": 1.4101910591125488
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5789534145075342,
+              "gate_var_mean_over_steps": 0.020261512492256967,
+              "gate_sat_lo_mean_over_steps": 0.00011322463768115942,
+              "gate_sat_hi_mean_over_steps": 0.020040760869565216,
+              "state_l2_mean_over_steps": 3.0990881954414258,
+              "state_cos_mean_over_steps": -0.045323889784134215,
+              "attn_entropy_mean_over_steps": 3.947319126215534,
+              "attn_entropy_norm_mean_over_steps": 0.9988894841096697,
+              "attn_max_mean_over_steps": 0.04439421408418296,
+              "update_to_e_ratio_mean_over_steps": 0.5396110614140829,
+              "state_l2_first": 1.9081193208694458,
+              "state_l2_last": 3.3423376083374023,
+              "state_l2_max": 5.086244106292725,
+              "state_l2_last_over_first": 1.7516397280723757,
+              "state_cos_mean": -0.045323889784134215,
+              "state_cos_last": -0.05691474303603172,
+              "state_cos_min": -0.336245059967041,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.924906253814697,
+              "attn_entropy_norm_mean": 0.9988894841096697,
+              "attn_max_mean": 0.04439421408418296,
+              "update_to_e_ratio_max": 1.240896463394165
+            }
+          },
+          "state_l2_last_L16": 3.3423376083374023,
+          "state_l2_last_over_first_L16": 1.7516397280723757,
+          "state_cos_mean_L16": -0.045323889784134215,
+          "attn_entropy_norm_mean_L16": 0.9988894841096697,
+          "all_finite": true
+        },
+        "1": {
+          "checkpoint": "results\\rlt_depth_loop_pilot\\color_bpe\\rlt_d2_seed1.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.5984638813065319,
+              "gate_var_mean_over_steps": 0.019441759145659643,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.015648818597560975,
+              "state_l2_mean_over_steps": 3.1006922547410176,
+              "state_cos_mean_over_steps": -0.1312617145674188,
+              "attn_entropy_mean_over_steps": 3.4375592339329604,
+              "attn_entropy_norm_mean_over_steps": 0.9979962390146138,
+              "attn_max_mean_over_steps": 0.06852717948623183,
+              "update_to_e_ratio_mean_over_steps": 0.5850642683302484,
+              "state_l2_first": 3.274824380874634,
+              "state_l2_last": 3.4940032958984375,
+              "state_l2_max": 5.474149703979492,
+              "state_l2_last_over_first": 1.0669284485311135,
+              "state_cos_mean": -0.1312617145674188,
+              "state_cos_last": -0.08478933572769165,
+              "state_cos_min": -0.469360888004303,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.391300678253174,
+              "attn_entropy_norm_mean": 0.9979962390146138,
+              "attn_max_mean": 0.06852717948623183,
+              "update_to_e_ratio_max": 1.433719277381897
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5992875518142313,
+              "gate_var_mean_over_steps": 0.02006218501407167,
+              "gate_sat_lo_mean_over_steps": 0.00016983695652173913,
+              "gate_sat_hi_mean_over_steps": 0.020649343297101448,
+              "state_l2_mean_over_steps": 3.011311776396157,
+              "state_cos_mean_over_steps": -0.1402300260349238,
+              "attn_entropy_mean_over_steps": 3.9396467243415723,
+              "attn_entropy_norm_mean_over_steps": 0.9971814886496885,
+              "attn_max_mean_over_steps": 0.04650861053876039,
+              "update_to_e_ratio_mean_over_steps": 0.579050216499878,
+              "state_l2_first": 3.274824380874634,
+              "state_l2_last": 5.06171178817749,
+              "state_l2_max": 5.06171178817749,
+              "state_l2_last_over_first": 1.5456437351995096,
+              "state_cos_mean": -0.1402300260349238,
+              "state_cos_last": -0.12303925305604935,
+              "state_cos_min": -0.419061541557312,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.9129509925842285,
+              "attn_entropy_norm_mean": 0.9971814886496885,
+              "attn_max_mean": 0.04650861053876039,
+              "update_to_e_ratio_max": 1.2093538045883179
+            }
+          },
+          "state_l2_last_L16": 5.06171178817749,
+          "state_l2_last_over_first_L16": 1.5456437351995096,
+          "state_cos_mean_L16": -0.1402300260349238,
+          "attn_entropy_norm_mean_L16": 0.9971814886496885,
+          "all_finite": true
+        },
+        "2": {
+          "checkpoint": "results\\rlt_depth_loop_pilot\\color_bpe\\rlt_d2_seed2.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.5842905800517012,
+              "gate_var_mean_over_steps": 0.02657434856519103,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.01443407012195122,
+              "state_l2_mean_over_steps": 3.2905140010322014,
+              "state_cos_mean_over_steps": -0.018462713531873846,
+              "attn_entropy_mean_over_steps": 3.3101947874557682,
+              "attn_entropy_norm_mean_over_steps": 0.9648583134015402,
+              "attn_max_mean_over_steps": 0.09546333226579719,
+              "update_to_e_ratio_mean_over_steps": 0.35447651593060026,
+              "state_l2_first": 3.2014918327331543,
+              "state_l2_last": 3.0250401496887207,
+              "state_l2_max": 5.097377300262451,
+              "state_l2_last_over_first": 0.9448845437491575,
+              "state_cos_mean": -0.018462713531873846,
+              "state_cos_last": 0.036093004047870636,
+              "state_cos_min": -0.33716776967048645,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 3.847865581512451,
+              "attn_entropy_norm_mean": 0.9648583134015402,
+              "attn_max_mean": 0.09546333226579719,
+              "update_to_e_ratio_max": 0.6244966387748718
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5820835859015367,
+              "gate_var_mean_over_steps": 0.02717129904371889,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.01169044384057971,
+              "state_l2_mean_over_steps": 3.091804082842841,
+              "state_cos_mean_over_steps": -0.005790755580974756,
+              "attn_entropy_mean_over_steps": 3.791137478489807,
+              "attn_entropy_norm_mean_over_steps": 0.96222981527774,
+              "attn_max_mean_over_steps": 0.07052543953034109,
+              "update_to_e_ratio_mean_over_steps": 0.3667592425169288,
+              "state_l2_first": 3.2014918327331543,
+              "state_l2_last": 2.742603063583374,
+              "state_l2_max": 4.746995449066162,
+              "state_l2_last_over_first": 0.8566640825199229,
+              "state_cos_mean": -0.005790755580974756,
+              "state_cos_last": -0.18010056018829346,
+              "state_cos_min": -0.3786654770374298,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.522523403167725,
+              "attn_entropy_norm_mean": 0.96222981527774,
+              "attn_max_mean": 0.07052543953034109,
+              "update_to_e_ratio_max": 0.7219793200492859
+            }
+          },
+          "state_l2_last_L16": 2.742603063583374,
+          "state_l2_last_over_first_L16": 0.8566640825199229,
+          "state_cos_mean_L16": -0.005790755580974756,
+          "attn_entropy_norm_mean_L16": 0.96222981527774,
+          "all_finite": true
+        }
+      }
+    },
+    "4": {
+      "n": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_parameters": 128950,
+      "aggregate": {
+        "n_parameters": {
+          "n": 3,
+          "mean": 128950.0,
+          "sd": 0.0,
+          "min": 128950.0,
+          "max": 128950.0
+        },
+        "vocab_size": {
+          "n": 3,
+          "mean": 310.0,
+          "sd": 0.0,
+          "min": 310.0,
+          "max": 310.0
+        },
+        "time_train_s": {
+          "n": 3,
+          "mean": 873.2086666666667,
+          "sd": 7.414037384133778,
+          "min": 864.649,
+          "max": 877.619
+        },
+        "time_total_s": {
+          "n": 3,
+          "mean": 917.1956666666666,
+          "sd": 9.804129963098866,
+          "min": 905.879,
+          "max": 923.12
+        },
+        "id_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.9899245343609505,
+          "sd": 0.00776181575721407,
+          "min": 0.9810934489402697,
+          "max": 0.9956647398843931
+        },
+        "id_tf_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.8176638176638177,
+          "sd": 0.10076774463719317,
+          "min": 0.7065527065527065,
+          "max": 0.9031339031339032
+        },
+        "id_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.8176638176638177,
+          "sd": 0.10076774463719317,
+          "min": 0.7065527065527065,
+          "max": 0.9031339031339032
+        },
+        "id_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.8819444444444444,
+          "sd": 0.06935758456749366,
+          "min": 0.8020833333333334,
+          "max": 0.9270833333333334
+        },
+        "id_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.8645833333333334,
+          "sd": 0.09936866681426518,
+          "min": 0.75,
+          "max": 0.9270833333333334
+        },
+        "id_free_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.8645833333333334,
+          "sd": 0.09936866681426518,
+          "min": 0.75,
+          "max": 0.9270833333333334
+        },
+        "ood_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.6414814814814814,
+          "sd": 0.01964250975054902,
+          "min": 0.6261111111111111,
+          "max": 0.6636111111111112
+        },
+        "ood_tf_format_rate": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 0.3611111111111111,
+          "sd": 0.06994179541140168,
+          "min": 0.28125,
+          "max": 0.4114583333333333
+        },
+        "ood_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.06944444444444445,
+          "sd": 0.06014065304058602,
+          "min": 0.0,
+          "max": 0.10416666666666667
+        },
+        "ood_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_free_format_rate": {
+          "n": 3,
+          "mean": 0.23611111111111113,
+          "sd": 0.20447822033799246,
+          "min": 0.0,
+          "max": 0.3541666666666667
+        },
+        "ood_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "by_length": {
+        "id": {
+          "1": {
+            "length": 1,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "2": {
+            "length": 2,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "3": {
+            "length": 3,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9996527777777777,
+              "sd": 0.0006014065304058901,
+              "min": 0.9989583333333333,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9930555555555556,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "4": {
+            "length": 4,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9971590909090909,
+              "sd": 0.002840909090909116,
+              "min": 0.9943181818181818,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9375,
+              "sd": 0.0625,
+              "min": 0.875,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            }
+          },
+          "5": {
+            "length": 5,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9985532407407407,
+              "sd": 0.0018070017356476738,
+              "min": 0.9965277777777778,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9652777777777778,
+              "sd": 0.04336804165554445,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            }
+          },
+          "6": {
+            "length": 6,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9826388888888888,
+              "sd": 0.004626204080045126,
+              "min": 0.9799679487179487,
+              "max": 0.9879807692307693
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.5555555555555556,
+              "sd": 0.11474105306846046,
+              "min": 0.4791666666666667,
+              "max": 0.6875
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.6111111111111112,
+              "sd": 0.1272937693043289,
+              "min": 0.5,
+              "max": 0.75
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.6111111111111112,
+              "sd": 0.1272937693043289,
+              "min": 0.5,
+              "max": 0.75
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.6111111111111112,
+              "sd": 0.1272937693043289,
+              "min": 0.5,
+              "max": 0.75
+            }
+          },
+          "7": {
+            "length": 7,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9903273809523809,
+              "sd": 0.012516818334271379,
+              "min": 0.9761904761904762,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.7569444444444444,
+              "sd": 0.303576291588811,
+              "min": 0.4166666666666667,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.7777777777777778,
+              "sd": 0.2545875386086578,
+              "min": 0.5,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.6944444444444444,
+              "sd": 0.393817968854384,
+              "min": 0.25,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.6944444444444444,
+              "sd": 0.393817968854384,
+              "min": 0.25,
+              "max": 1.0
+            }
+          },
+          "8": {
+            "length": 8,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9694444444444444,
+              "sd": 0.027065521208201528,
+              "min": 0.9381944444444444,
+              "max": 0.9854166666666667
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4583333333333333,
+              "sd": 0.25259074277046123,
+              "min": 0.16666666666666666,
+              "max": 0.6041666666666666
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.7777777777777778,
+              "sd": 0.09622504486493767,
+              "min": 0.6666666666666666,
+              "max": 0.8333333333333334
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.7222222222222222,
+              "sd": 0.1924500897298753,
+              "min": 0.5,
+              "max": 0.8333333333333334
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.7222222222222222,
+              "sd": 0.1924500897298753,
+              "min": 0.5,
+              "max": 0.8333333333333334
+            }
+          }
+        },
+        "ood": {
+          "9": {
+            "length": 9,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6484375,
+              "sd": 0.02322859736316571,
+              "min": 0.6282552083333334,
+              "max": 0.673828125
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.08333333333333333,
+              "sd": 0.14433756729740643,
+              "min": 0.0,
+              "max": 0.25
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "10": {
+            "length": 10,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6423611111111112,
+              "sd": 0.011663636875219974,
+              "min": 0.6311274509803921,
+              "max": 0.6544117647058824
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.19444444444444445,
+              "sd": 0.20971762320196527,
+              "min": 0.0,
+              "max": 0.4166666666666667
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "12": {
+            "length": 12,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.660453216374269,
+              "sd": 0.015548668327050973,
+              "min": 0.6425438596491229,
+              "max": 0.6705043859649122
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "16": {
+            "length": 16,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6203200483091788,
+              "sd": 0.03264117913731581,
+              "min": 0.5969202898550725,
+              "max": 0.657608695652174
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        }
+      },
+      "by_seed": [
+        {
+          "seed": 0,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 877.358,
+          "time_total_s": 922.588,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9930154142581888,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.8433048433048433,
+          "id_tf_completion_exact_accuracy": 0.8433048433048433,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.9166666666666666,
+          "id_free_full_accuracy": 0.9166666666666666,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.9166666666666666,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6261111111111111,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.390625,
+          "ood_free_answer_accuracy": 0.0,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.0,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 1,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 877.619,
+          "time_total_s": 923.12,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9956647398843931,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.9031339031339032,
+          "id_tf_completion_exact_accuracy": 0.9031339031339032,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.9270833333333334,
+          "id_free_full_accuracy": 0.9270833333333334,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.9270833333333334,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6347222222222222,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.4114583333333333,
+          "ood_free_answer_accuracy": 0.10416666666666667,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.3541666666666667,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 2,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 864.649,
+          "time_total_s": 905.879,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9810934489402697,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.7065527065527065,
+          "id_tf_completion_exact_accuracy": 0.7065527065527065,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.8020833333333334,
+          "id_free_full_accuracy": 0.75,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.75,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6636111111111112,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.28125,
+          "ood_free_answer_accuracy": 0.10416666666666667,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.3541666666666667,
+          "ood_free_thought_exact_accuracy": 0.0
+        }
+      ],
+      "stability": {
+        "0": {
+          "checkpoint": "results\\rlt_depth_loop_pilot\\color_bpe\\rlt_d4_seed0.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.58340046572976,
+              "gate_var_mean_over_steps": 0.02547616945443357,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.024390243902439025,
+              "state_l2_mean_over_steps": 5.073308752804268,
+              "state_cos_mean_over_steps": -0.03464581381621552,
+              "attn_entropy_mean_over_steps": 3.4421184455476155,
+              "attn_entropy_norm_mean_over_steps": 0.9991718847074627,
+              "attn_max_mean_over_steps": 0.0660346474203213,
+              "update_to_e_ratio_mean_over_steps": 0.5544490832381133,
+              "state_l2_first": 3.9799482822418213,
+              "state_l2_last": 4.641319274902344,
+              "state_l2_max": 6.75921106338501,
+              "state_l2_last_over_first": 1.166175775602789,
+              "state_cos_mean": -0.03464581381621552,
+              "state_cos_last": -0.05713246017694473,
+              "state_cos_min": -0.31653642654418945,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.403451919555664,
+              "attn_entropy_norm_mean": 0.9991718847074627,
+              "attn_max_mean": 0.0660346474203213,
+              "update_to_e_ratio_max": 1.119999647140503
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5868379469367041,
+              "gate_var_mean_over_steps": 0.02604692749530617,
+              "gate_sat_lo_mean_over_steps": 4.245923913043478e-05,
+              "gate_sat_hi_mean_over_steps": 0.026055819746376812,
+              "state_l2_mean_over_steps": 5.032092498696369,
+              "state_cos_mean_over_steps": -0.08387455801363952,
+              "attn_entropy_mean_over_steps": 3.9486176622086675,
+              "attn_entropy_norm_mean_over_steps": 0.9991883400582919,
+              "attn_max_mean_over_steps": 0.04370360980755177,
+              "update_to_e_ratio_mean_over_steps": 0.5681498204020486,
+              "state_l2_first": 3.9799482822418213,
+              "state_l2_last": 6.347579479217529,
+              "state_l2_max": 7.164816379547119,
+              "state_l2_last_over_first": 1.5948899405401498,
+              "state_cos_mean": -0.08387455801363952,
+              "state_cos_last": -0.19701433181762695,
+              "state_cos_min": -0.3449850380420685,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.926443099975586,
+              "attn_entropy_norm_mean": 0.9991883400582919,
+              "attn_max_mean": 0.04370360980755177,
+              "update_to_e_ratio_max": 1.123460054397583
+            }
+          },
+          "state_l2_last_L16": 6.347579479217529,
+          "state_l2_last_over_first_L16": 1.5948899405401498,
+          "state_cos_mean_L16": -0.08387455801363952,
+          "attn_entropy_norm_mean_L16": 0.9991883400582919,
+          "all_finite": true
+        },
+        "1": {
+          "checkpoint": "results\\rlt_depth_loop_pilot\\color_bpe\\rlt_d4_seed1.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.5864922633258308,
+              "gate_var_mean_over_steps": 0.023632644244083543,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.0107421875,
+              "state_l2_mean_over_steps": 5.312374062654449,
+              "state_cos_mean_over_steps": -0.10863271085717888,
+              "attn_entropy_mean_over_steps": 3.4427527741688055,
+              "attn_entropy_norm_mean_over_steps": 0.9992152754171395,
+              "attn_max_mean_over_steps": 0.06613274417226998,
+              "update_to_e_ratio_mean_over_steps": 0.5541793802162496,
+              "state_l2_first": 4.4007954597473145,
+              "state_l2_last": 3.4335811138153076,
+              "state_l2_max": 7.229649066925049,
+              "state_l2_last_over_first": 0.7802182912660198,
+              "state_cos_mean": -0.10863271085717888,
+              "state_cos_last": -0.01785273849964142,
+              "state_cos_min": -0.40295571088790894,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.388092041015625,
+              "attn_entropy_norm_mean": 0.9992152754171395,
+              "attn_max_mean": 0.06613274417226998,
+              "update_to_e_ratio_max": 1.2113924026489258
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5874951797119086,
+              "gate_var_mean_over_steps": 0.023623458211026762,
+              "gate_sat_lo_mean_over_steps": 7.076539855072464e-05,
+              "gate_sat_hi_mean_over_steps": 0.01275192481884058,
+              "state_l2_mean_over_steps": 5.139738428419915,
+              "state_cos_mean_over_steps": -0.14391528998916275,
+              "attn_entropy_mean_over_steps": 3.9502074442048003,
+              "attn_entropy_norm_mean_over_steps": 0.9994774821900974,
+              "attn_max_mean_over_steps": 0.04324918500809134,
+              "update_to_e_ratio_mean_over_steps": 0.5565420024204946,
+              "state_l2_first": 4.4007954597473145,
+              "state_l2_last": 6.932189464569092,
+              "state_l2_max": 6.940327167510986,
+              "state_l2_last_over_first": 1.575212828675097,
+              "state_cos_mean": -0.14391528998916275,
+              "state_cos_last": -0.09644121676683426,
+              "state_cos_min": -0.506622850894928,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.916782379150391,
+              "attn_entropy_norm_mean": 0.9994774821900974,
+              "attn_max_mean": 0.04324918500809134,
+              "update_to_e_ratio_max": 1.2682182788848877
+            }
+          },
+          "state_l2_last_L16": 6.932189464569092,
+          "state_l2_last_over_first_L16": 1.575212828675097,
+          "state_cos_mean_L16": -0.14391528998916275,
+          "attn_entropy_norm_mean_L16": 0.9994774821900974,
+          "all_finite": true
+        },
+        "2": {
+          "checkpoint": "results\\rlt_depth_loop_pilot\\color_bpe\\rlt_d4_seed2.pt",
+          "traces": {
+            "8": {
+              "n": 8,
+              "length": 8,
+              "gate_mean_mean_over_steps": 0.5844867698303083,
+              "gate_var_mean_over_steps": 0.02184374196023294,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.021127096036585365,
+              "state_l2_mean_over_steps": 5.144564247712856,
+              "state_cos_mean_over_steps": -0.049927905960767356,
+              "attn_entropy_mean_over_steps": 3.439033461780083,
+              "attn_entropy_norm_mean_over_steps": 0.9983038652090379,
+              "attn_max_mean_over_steps": 0.06799715934548436,
+              "update_to_e_ratio_mean_over_steps": 0.5192819522103158,
+              "state_l2_first": 4.7633957862854,
+              "state_l2_last": 4.055170059204102,
+              "state_l2_max": 6.936844348907471,
+              "state_l2_last_over_first": 0.8513191515346263,
+              "state_cos_mean": -0.049927905960767356,
+              "state_cos_last": 0.024516427889466286,
+              "state_cos_min": -0.46754512190818787,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.392099857330322,
+              "attn_entropy_norm_mean": 0.9983038652090379,
+              "attn_max_mean": 0.06799715934548436,
+              "update_to_e_ratio_max": 1.0870164632797241
+            },
+            "16": {
+              "n": 8,
+              "length": 16,
+              "gate_mean_mean_over_steps": 0.5898366073767344,
+              "gate_var_mean_over_steps": 0.022218554179467585,
+              "gate_sat_lo_mean_over_steps": 0.0,
+              "gate_sat_hi_mean_over_steps": 0.025234941123188404,
+              "state_l2_mean_over_steps": 5.032272915909256,
+              "state_cos_mean_over_steps": -0.07932085632244601,
+              "attn_entropy_mean_over_steps": 3.946519304876742,
+              "attn_entropy_norm_mean_over_steps": 0.9986470937728882,
+              "attn_max_mean_over_steps": 0.0447890896593099,
+              "update_to_e_ratio_mean_over_steps": 0.561962908403813,
+              "state_l2_first": 4.7633957862854,
+              "state_l2_last": 4.400322437286377,
+              "state_l2_max": 6.293499946594238,
+              "state_l2_last_over_first": 0.9237784628259589,
+              "state_cos_mean": -0.07932085632244601,
+              "state_cos_last": -0.08131218701601028,
+              "state_cos_min": -0.4507869482040405,
+              "attn_entropy_first": 0.0,
+              "attn_entropy_last": 4.922758102416992,
+              "attn_entropy_norm_mean": 0.9986470937728882,
+              "attn_max_mean": 0.0447890896593099,
+              "update_to_e_ratio_max": 1.1632882356643677
+            }
+          },
+          "state_l2_last_L16": 4.400322437286377,
+          "state_l2_last_over_first_L16": 0.9237784628259589,
+          "state_cos_mean_L16": -0.07932085632244601,
+          "attn_entropy_norm_mean_L16": 0.9986470937728882,
+          "all_finite": true
+        }
+      }
+    }
+  }
+}

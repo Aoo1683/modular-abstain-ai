@@ -1,0 +1,63 @@
+{
+  "experiment": "hangul_core_e74_clarification_followup",
+  "n": 12,
+  "stats": {
+    "clarify_prompt": 12,
+    "clarify_returned": 12,
+    "pending_set": 12,
+    "label_reply": 12,
+    "resumed_family": 12,
+    "resolved_after_clarify": 12,
+    "expected_answer_correct": 9
+  },
+  "examples": [
+    {
+      "base": "affine",
+      "mixed": "d7",
+      "first_intent": "clarify_rule_family",
+      "resumed_active": "affine",
+      "second_intent": "affine_solved",
+      "second_answer": "삼"
+    },
+    {
+      "base": "affine",
+      "mixed": "program",
+      "first_intent": "clarify_rule_family",
+      "resumed_active": "affine",
+      "second_intent": "affine_solved",
+      "second_answer": "삼"
+    },
+    {
+      "base": "affine",
+      "mixed": "toolseq",
+      "first_intent": "clarify_rule_family",
+      "resumed_active": "affine",
+      "second_intent": "affine_solved",
+      "second_answer": "삼"
+    },
+    {
+      "base": "d7",
+      "mixed": "affine",
+      "first_intent": "clarify_rule_family",
+      "resumed_active": "d7",
+      "second_intent": "d7_consensus_solved",
+      "second_answer": "구름"
+    },
+    {
+      "base": "d7",
+      "mixed": "program",
+      "first_intent": "clarify_rule_family",
+      "resumed_active": "d7",
+      "second_intent": "d7_consensus_solved",
+      "second_answer": "구름"
+    },
+    {
+      "base": "d7",
+      "mixed": "toolseq",
+      "first_intent": "clarify_rule_family",
+      "resumed_active": "d7",
+      "second_intent": "d7_consensus_solved",
+      "second_answer": "구름"
+    }
+  ]
+}

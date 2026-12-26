@@ -1,0 +1,33 @@
+{
+  "experiment": "hangul_core_e49_d7_verified_dialogue",
+  "n": 1176,
+  "intent_counts": {
+    "d7_consensus_solved": 860,
+    "d7_verified_solved": 316
+  },
+  "answer_coverage": 1.0,
+  "answer_correct_rate": 1.0,
+  "samples": {
+    "d7_consensus_solved": {
+      "prompt": "이동·반사 규칙을 예시로 알려줄게.\n상태 수: 7\n예시: 해→달, 달→별\n질문: 해 다음은?\n",
+      "reply": "<생각>wide seed 3개의 예측 1 / 1 / 1 중 3개가 달에 동의했고 D₇ 후보열거도 같은 답을 확인했습니다.</생각><답>달</답>",
+      "gold": "달",
+      "answer": "달"
+    },
+    "d7_verified_solved": {
+      "prompt": "이동·반사 규칙을 예시로 알려줄게.\n상태 수: 7\n예시: 해→달, 달→별\n질문: 바람 다음은?\n",
+      "reply": "<생각>신경 합의가 약하거나 일치하지 않아 D₇ 후보열거로 검증했습니다. 유일한 후보의 질문 답은 해입니다. (seed 예측 6 / 2 / 0, 최대 동의 1/3)</생각><답>해</답>",
+      "gold": "해",
+      "answer": "해"
+    }
+  },
+  "pipeline": "3 wide seeds -> if max agreement >=2 and majority equals exact D7 candidate, return d7_consensus_solved (ok=True only if unanimous); otherwise use D7 candidate enumeration to verify/correct and return d7_verified_solved; no candidates -> d7_inconsistent.",
+  "unified_router": {
+    "intent": "d7_consensus_solved",
+    "active": "d7",
+    "answer": "달"
+  },
+  "d7_followup_stays_d7": true,
+  "unified_help_has_d7": true,
+  "reset_clears_d7": true
+}

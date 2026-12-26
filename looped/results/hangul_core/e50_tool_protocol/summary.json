@@ -1,0 +1,50 @@
+{
+  "experiment": "hangul_core_e50_tool_call_protocol",
+  "by_task": {
+    "color_rewrite": {
+      "failures": 0,
+      "tool_answer_intent": 0,
+      "tool_answer_correct": 0,
+      "normal_prompt_intent": "solve",
+      "normal_prompt_tool_call": null
+    },
+    "box_move": {
+      "failures": 0,
+      "tool_answer_intent": 0,
+      "tool_answer_correct": 0,
+      "normal_prompt_intent": "solve",
+      "normal_prompt_tool_call": null
+    },
+    "color_branch": {
+      "failures": 0,
+      "tool_answer_intent": 0,
+      "tool_answer_correct": 0,
+      "normal_prompt_intent": "solve",
+      "normal_prompt_tool_call": null
+    },
+    "number_mod10": {
+      "failures": 0,
+      "tool_answer_intent": 0,
+      "tool_answer_correct": 0,
+      "normal_prompt_intent": "solve",
+      "normal_prompt_tool_call": null
+    },
+    "bracket_depth": {
+      "failures": 39,
+      "tool_answer_intent": 39,
+      "tool_answer_correct": 39,
+      "normal_prompt_intent": "solve",
+      "normal_prompt_tool_call": null
+    }
+  },
+  "tool_direct_check": {
+    "checked": 100,
+    "correct": 100
+  },
+  "failure_cases": {
+    "system_failed": 39,
+    "tool_answer_intent": 39,
+    "tool_answer_correct": 39
+  },
+  "note": "On main-dialogue verification_failed, UnifiedDialogueManager emits ToolCall exact_task_solver and uses the registry result; if unavailable it reports tool_failed with answer=None."
+}

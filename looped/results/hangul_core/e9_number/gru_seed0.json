@@ -1,0 +1,1798 @@
+{
+  "experiment": "hangul_core_v0_modular_state_thinker",
+  "config": {
+    "core": "gru",
+    "task": "number",
+    "steps": 2000,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_frac": 0.05,
+    "grad_clip": 1.0,
+    "seed": 0,
+    "train_min": 1,
+    "train_max": 8,
+    "train_source": "synthetic",
+    "supervision": "full",
+    "train_per_length": 48,
+    "eval_per_answer": 16,
+    "data_seed": 20261226,
+    "eval_every": 250,
+    "eval_batch_size": 256,
+    "log_every": 400,
+    "threads": 1,
+    "d_model": 64,
+    "hidden_size": 128,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "n_heads": 4,
+    "d_ff": 128,
+    "max_pos": 32,
+    "init_scale": 0.5,
+    "gate_bias_init": 0.0,
+    "state_norm_mode": "none",
+    "knowledge": "knowledge\\ko_number_v1.json",
+    "benchmark_style": "compact",
+    "device": "cpu"
+  },
+  "knowledge": {
+    "schema_version": "hangul_core.knowledge_pack.v1",
+    "pack_id": "ko_number_v1",
+    "language": "ko",
+    "task": "number_mod10",
+    "description": "0–9 한국어 수 상태와 +1, +2, +3, -1, -2 (mod 10) 연산으로 이루어진 수 셈 상태기계. 연산마다 모든 상태를 정확히 한 번 순환시키는 permutation이다.",
+    "states": [
+      {
+        "id": 0,
+        "name": "영"
+      },
+      {
+        "id": 1,
+        "name": "일"
+      },
+      {
+        "id": 2,
+        "name": "이"
+      },
+      {
+        "id": 3,
+        "name": "삼"
+      },
+      {
+        "id": 4,
+        "name": "사"
+      },
+      {
+        "id": 5,
+        "name": "오"
+      },
+      {
+        "id": 6,
+        "name": "육"
+      },
+      {
+        "id": 7,
+        "name": "칠"
+      },
+      {
+        "id": 8,
+        "name": "팔"
+      },
+      {
+        "id": 9,
+        "name": "구"
+      }
+    ],
+    "operations": [
+      {
+        "id": 0,
+        "name": "1을 더해",
+        "aliases": [
+          "1을 더해",
+          "1을 더하기",
+          "1 더해"
+        ],
+        "transition": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0
+        ],
+        "meaning": "수에 1을 더한다 (10을 넘으면 한 자리로 되돌림)"
+      },
+      {
+        "id": 1,
+        "name": "2를 더해",
+        "aliases": [
+          "2를 더해",
+          "2를 더하기",
+          "2 더해"
+        ],
+        "transition": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1
+        ],
+        "meaning": "수에 2를 더한다 (mod 10)"
+      },
+      {
+        "id": 2,
+        "name": "3을 더해",
+        "aliases": [
+          "3을 더해",
+          "3을 더하기",
+          "3 더해"
+        ],
+        "transition": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          0,
+          1,
+          2
+        ],
+        "meaning": "수에 3을 더한다 (mod 10)"
+      },
+      {
+        "id": 3,
+        "name": "1을 빼",
+        "aliases": [
+          "1을 빼",
+          "1을 빼기",
+          "1 빼"
+        ],
+        "transition": [
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "meaning": "수에서 1을 뺀다 (0 밑으로 가면 한 자리로 되돌림)"
+      },
+      {
+        "id": 4,
+        "name": "2를 빼",
+        "aliases": [
+          "2를 빼",
+          "2를 빼기",
+          "2 빼"
+        ],
+        "transition": [
+          8,
+          9,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "meaning": "수에서 2를 뺀다 (mod 10)"
+      }
+    ],
+    "surface": {
+      "thought_open": "<생각>",
+      "thought_close": "</생각>",
+      "arrow": "→",
+      "answer_open": "<답>",
+      "answer_close": "</답>"
+    },
+    "provenance": {
+      "source": "hangul_core v0 author-written modular counting state-machine pack",
+      "note": "한국어 수 이름 10상태·산술 연산 5종의 합성 테스트. 실제 산술 일반화 주장이 아니다."
+    }
+  },
+  "core": {
+    "core_type": "gru",
+    "n_parameters": 85066
+  },
+  "n_parameters": 85066,
+  "device": "cpu",
+  "device_name": "cpu",
+  "torch_version": "2.9.1+rocm7.2.1",
+  "timing": {
+    "train_s": 88.455,
+    "probe_s": 1.001,
+    "total_s": 89.874
+  },
+  "history": [
+    {
+      "step": 400,
+      "loss": 0.0013095493195578456,
+      "state_token_accuracy": 1.0,
+      "lr": 0.0009401297566366318,
+      "grad_norm_before_clip": 0.002124230144545436,
+      "elapsed_s": 19.01
+    },
+    {
+      "step": 800,
+      "loss": 2.810553496601642e-07,
+      "state_token_accuracy": 1.0,
+      "lr": 0.0007016045392042452,
+      "grad_norm_before_clip": 5.489472414410557e-07,
+      "elapsed_s": 37.85
+    },
+    {
+      "step": 1200,
+      "loss": 1.3775292018181062e-08,
+      "state_token_accuracy": 1.0,
+      "lr": 0.0003780588608918947,
+      "grad_norm_before_clip": 5.426432991839647e-08,
+      "elapsed_s": 56.26
+    },
+    {
+      "step": 1600,
+      "loss": 1.3076527416444605e-08,
+      "state_token_accuracy": 1.0,
+      "lr": 0.00010593807553146128,
+      "grad_norm_before_clip": 4.489155358555763e-08,
+      "elapsed_s": 74.95
+    },
+    {
+      "step": 2000,
+      "loss": 1.664818505275889e-08,
+      "state_token_accuracy": 1.0,
+      "lr": 6.834904537900144e-10,
+      "grad_norm_before_clip": 1.0028466590483731e-07,
+      "elapsed_s": 89.37
+    }
+  ],
+  "probes": [
+    {
+      "step": 0,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 0.12253534226190475,
+          "answer_accuracy": 0.1171875,
+          "thought_exact_accuracy": 0.021484375,
+          "completion_exact_accuracy": 0.021484375
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 0.15625,
+            "answer_accuracy": 0.15625,
+            "thought_exact_accuracy": 0.15625,
+            "completion_exact_accuracy": 0.15625
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 0.140625,
+            "answer_accuracy": 0.125,
+            "thought_exact_accuracy": 0.015625,
+            "completion_exact_accuracy": 0.015625
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 0.140625,
+            "answer_accuracy": 0.109375,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 0.1171875,
+            "answer_accuracy": 0.125,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 0.078125,
+            "answer_accuracy": 0.03125,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 0.09635416666666666,
+            "answer_accuracy": 0.15625,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 0.11830357142857142,
+            "answer_accuracy": 0.09375,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 0.1328125,
+            "answer_accuracy": 0.140625,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 0.10715928819444444,
+          "answer_accuracy": 0.1,
+          "thought_exact_accuracy": 0.0,
+          "completion_exact_accuracy": 0.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 0.09201388888888888,
+            "answer_accuracy": 0.078125,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 0.11093750000000001,
+            "answer_accuracy": 0.09375,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 0.11848958333333333,
+            "answer_accuracy": 0.109375,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 0.11376953125,
+            "answer_accuracy": 0.1171875,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 0.1005859375,
+            "answer_accuracy": 0.1015625,
+            "thought_exact_accuracy": 0.0,
+            "completion_exact_accuracy": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 250,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 0.9796744791666666,
+          "answer_accuracy": 0.940625,
+          "thought_exact_accuracy": 0.9109375,
+          "completion_exact_accuracy": 0.9109375
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 0.9973958333333334,
+            "answer_accuracy": 0.984375,
+            "thought_exact_accuracy": 0.984375,
+            "completion_exact_accuracy": 0.984375
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 0.98984375,
+            "answer_accuracy": 0.96875,
+            "thought_exact_accuracy": 0.953125,
+            "completion_exact_accuracy": 0.953125
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 0.9967447916666666,
+            "answer_accuracy": 0.984375,
+            "thought_exact_accuracy": 0.984375,
+            "completion_exact_accuracy": 0.984375
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 0.982421875,
+            "answer_accuracy": 0.9453125,
+            "thought_exact_accuracy": 0.9140625,
+            "completion_exact_accuracy": 0.9140625
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 0.9319661458333334,
+            "answer_accuracy": 0.8203125,
+            "thought_exact_accuracy": 0.71875,
+            "completion_exact_accuracy": 0.71875
+          }
+        }
+      }
+    },
+    {
+      "step": 500,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "step": 750,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "step": 1000,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "step": 1250,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "step": 1500,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "step": 1750,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    {
+      "step": 2000,
+      "id_core": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood_core": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "core": {
+      "id": {
+        "overall": {
+          "n": 512,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "4": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "5": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "6": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "7": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "8": {
+            "n": 64,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      },
+      "ood": {
+        "overall": {
+          "n": 640,
+          "step_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "10": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "12": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "16": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          },
+          "24": {
+            "n": 128,
+            "step_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0
+          }
+        }
+      }
+    },
+    "end_to_end_compact": {
+      "id": {
+        "overall": {
+          "n": 512,
+          "state_token_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0,
+          "verified_rate": 1.0,
+          "format_rate": 1.0,
+          "transition_ok_rate": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "2": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "3": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "4": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "5": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "6": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "7": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "8": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          }
+        }
+      },
+      "ood": {
+        "overall": {
+          "n": 640,
+          "state_token_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0,
+          "verified_rate": 1.0,
+          "format_rate": 1.0,
+          "transition_ok_rate": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "10": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "12": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "16": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "24": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          }
+        }
+      }
+    },
+    "end_to_end_natural": {
+      "id": {
+        "overall": {
+          "n": 512,
+          "state_token_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0,
+          "verified_rate": 1.0,
+          "format_rate": 1.0,
+          "transition_ok_rate": 1.0
+        },
+        "by_length": {
+          "1": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "2": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "3": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "4": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "5": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "6": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "7": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "8": {
+            "n": 64,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          }
+        }
+      },
+      "ood": {
+        "overall": {
+          "n": 640,
+          "state_token_accuracy": 1.0,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "completion_exact_accuracy": 1.0,
+          "verified_rate": 1.0,
+          "format_rate": 1.0,
+          "transition_ok_rate": 1.0
+        },
+        "by_length": {
+          "9": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "10": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "12": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "16": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          },
+          "24": {
+            "n": 128,
+            "state_token_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "verified_rate": 1.0,
+            "format_rate": 1.0,
+            "transition_ok_rate": 1.0
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "core_id_answer": 1.0,
+    "core_id_thought": 1.0,
+    "core_ood_answer": 1.0,
+    "core_ood_thought": 1.0,
+    "system_id_verified": 1.0,
+    "system_id_answer": 1.0,
+    "system_ood_verified": 1.0,
+    "system_ood_answer": 1.0,
+    "system_ood_thought": 1.0,
+    "natural_ood_verified": 1.0
+  },
+  "samples": [
+    {
+      "split": "id",
+      "example_id": "id/number_mod10/compact/L01/000",
+      "prompt": "시작: 오\n규칙: 1을 빼\n마지막 수는?\n",
+      "gold_completion": "<생각>오→사</생각><답>사</답>",
+      "completion": "<생각>오→사</생각><답>사</답>",
+      "verified": true,
+      "state_token_accuracy": 1.0
+    },
+    {
+      "split": "id",
+      "example_id": "id/number_mod10/compact/L01/001",
+      "prompt": "시작: 오\n규칙: 1을 빼\n마지막 수는?\n",
+      "gold_completion": "<생각>오→사</생각><답>사</답>",
+      "completion": "<생각>오→사</생각><답>사</답>",
+      "verified": true,
+      "state_token_accuracy": 1.0
+    },
+    {
+      "split": "ood",
+      "example_id": "ood/number_mod10/compact/L09/000",
+      "prompt": "시작: 칠\n규칙: 1을 더해, 1을 빼, 1을 더해, 3을 더해, 1을 더해, 3을 더해, 1을 더해, 2를 더해, 2를 빼\n마지막 수는?\n",
+      "gold_completion": "<생각>칠→팔→칠→팔→일→이→오→육→팔→육</생각><답>육</답>",
+      "completion": "<생각>칠→팔→칠→팔→일→이→오→육→팔→육</생각><답>육</답>",
+      "verified": true,
+      "state_token_accuracy": 1.0
+    },
+    {
+      "split": "ood",
+      "example_id": "ood/number_mod10/compact/L09/001",
+      "prompt": "시작: 이\n규칙: 3을 더해, 1을 빼, 2를 빼, 2를 더해, 1을 더해, 1을 빼, 2를 빼, 2를 빼, 1을 빼\n마지막 수는?\n",
+      "gold_completion": "<생각>이→오→사→이→사→오→사→이→영→구</생각><답>구</답>",
+      "completion": "<생각>이→오→사→이→사→오→사→이→영→구</생각><답>구</답>",
+      "verified": true,
+      "state_token_accuracy": 1.0
+    }
+  ]
+}

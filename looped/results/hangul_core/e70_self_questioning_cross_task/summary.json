@@ -1,0 +1,73 @@
+{
+  "experiment": "hangul_core_e70_self_questioning_cross_task",
+  "by_task": {
+    "color_rewrite": {
+      "n": 192,
+      "intent_tool_answer": 192,
+      "correct": 192,
+      "loop_solved": 192,
+      "one_step": 192,
+      "exact_solver_method": 192,
+      "median_ms": 0.01880000127130188,
+      "p95_ms": 0.022899999748915434,
+      "max_ms": 0.20230000154697336
+    },
+    "box_move": {
+      "n": 192,
+      "intent_tool_answer": 192,
+      "correct": 192,
+      "loop_solved": 192,
+      "one_step": 192,
+      "exact_solver_method": 192,
+      "median_ms": 0.0242000023717992,
+      "p95_ms": 0.029100003303028643,
+      "max_ms": 0.338400001055561
+    },
+    "color_branch": {
+      "n": 512,
+      "intent_tool_answer": 512,
+      "correct": 512,
+      "loop_solved": 512,
+      "one_step": 512,
+      "exact_solver_method": 512,
+      "median_ms": 0.019099999917671084,
+      "p95_ms": 0.03389999983482994,
+      "max_ms": 0.1436000020476058
+    },
+    "number_mod10": {
+      "n": 640,
+      "intent_tool_answer": 640,
+      "correct": 640,
+      "loop_solved": 640,
+      "one_step": 640,
+      "exact_solver_method": 640,
+      "median_ms": 0.01889999839477241,
+      "p95_ms": 0.030499999411404133,
+      "max_ms": 0.0638999990769662
+    },
+    "bracket_depth": {
+      "n": 640,
+      "intent_tool_answer": 640,
+      "correct": 640,
+      "loop_solved": 640,
+      "one_step": 640,
+      "exact_solver_method": 640,
+      "median_ms": 0.01920000067912042,
+      "p95_ms": 0.03440000000409782,
+      "max_ms": 0.14679999731015414
+    }
+  },
+  "totals": {
+    "n": 2176,
+    "intent_tool_answer": 2176,
+    "correct": 2176,
+    "loop_solved": 2176,
+    "one_step": 2176,
+    "exact_solver_method": 2176
+  },
+  "all_n": 2176,
+  "all_success_correct": 2176,
+  "all_median_ms": 0.019099999917671084,
+  "all_p95_ms": 0.030700000934302807,
+  "all_max_ms": 0.338400001055561
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "hangul_core_e53_tool_trace",
+  "intent": "tool_answer",
+  "tool_event_count": 1,
+  "tool_event": {
+    "task": "bracket_depth",
+    "call": {
+      "name": "exact_task_solver",
+      "arguments": {
+        "task": "bracket_depth",
+        "prompt": "시작: 깊이8\n규칙: 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호\n마지막 깊이는?"
+      }
+    },
+    "result_ok": true,
+    "output": "깊이15",
+    "error": null,
+    "next_intent": "tool_answer"
+  },
+  "gold": "깊이15",
+  "answer": "깊이15",
+  "cli_has_tool_call_line": true,
+  "cli_excerpt": "도구 호출: {\"name\": \"exact_task_solver\", \"arguments\": {\"task\": \"bracket_depth\", \"prompt\": \"시작: 깊이8\\n규칙: 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호\\n마지막 깊이는?\"}}\n모델: 검증을 통과하지 못해 단독 추론만으로는 답을 확정할 수 없습니다. 지금은 모르겠습니다.\n그래서 외부 도구 `exact_task_solver`를 호출했습니다.\n도구 결과: '깊이15' (지식 팩의 전이표를 직접 적용한 계산)\n이 답은 신경 코어의 확신이 아니라 외부 도구의 계산 결과입니다.\n모델: 두 대화의 메모리를 모두 초기화했습니다. 새 문제를 보내주세요.",
+  "reset_clears_tool_events": true
+}

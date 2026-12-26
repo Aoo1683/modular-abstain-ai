@@ -1,0 +1,286 @@
+{
+  "experiment": "hangul_core_e15a_core_only_weak_knowledge",
+  "definition": "core prediction uses only start-state id, operation ids, length; state names are used only after prediction for rendering/evaluation; no transition table, verifier, or teacher target is read by the core",
+  "runs": {
+    "color_rewrite:gru_seed0": {
+      "checkpoint": "results/hangul_core/e1b_matched/gru_seed0.pt",
+      "n": 192,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "color_rewrite:rlt_seed0": {
+      "checkpoint": "results/hangul_core/e1b_matched/rlt_seed0.pt",
+      "n": 192,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "box_move:gru_seed0": {
+      "checkpoint": "results/hangul_core/e2b_box_matched/gru_seed0.pt",
+      "n": 192,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "box_move:rlt_seed0": {
+      "checkpoint": "results/hangul_core/e2b_box_matched/rlt_seed0.pt",
+      "n": 192,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "color_branch:gru_seed0": {
+      "checkpoint": "results/hangul_core/e7_branch/gru_seed0.pt",
+      "n": 512,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "color_branch:rlt_seed0": {
+      "checkpoint": "results/hangul_core/e7_branch/rlt_seed0.pt",
+      "n": 512,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "number_mod10:gru_seed0": {
+      "checkpoint": "results/hangul_core/e9_number/gru_seed0.pt",
+      "n": 640,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "24": {
+          "n": 128,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "number_mod10:rlt_seed0_long6000": {
+      "checkpoint": "results/hangul_core/e9_number_long6000/rlt_seed0_long6000.pt",
+      "n": 640,
+      "core_only_thought_exact": 1.0,
+      "core_only_answer_accuracy": 1.0,
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "24": {
+          "n": 128,
+          "thought_exact": 1.0
+        }
+      }
+    },
+    "bracket_depth:gru_seed0": {
+      "checkpoint": "results/hangul_core/e12_bracket/gru_seed0.pt",
+      "n": 640,
+      "core_only_thought_exact": 0.9390625,
+      "core_only_answer_accuracy": 0.9421875,
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact": 0.9921875
+        },
+        "10": {
+          "n": 128,
+          "thought_exact": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "thought_exact": 0.921875
+        },
+        "24": {
+          "n": 128,
+          "thought_exact": 0.7890625
+        }
+      }
+    },
+    "bracket_depth:rlt_seed0": {
+      "checkpoint": "results/hangul_core/e12_bracket/rlt_seed0.pt",
+      "n": 640,
+      "core_only_thought_exact": 0.725,
+      "core_only_answer_accuracy": 0.7640625,
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact": 0.9609375
+        },
+        "10": {
+          "n": 128,
+          "thought_exact": 0.9296875
+        },
+        "12": {
+          "n": 128,
+          "thought_exact": 0.796875
+        },
+        "16": {
+          "n": 128,
+          "thought_exact": 0.5390625
+        },
+        "24": {
+          "n": 128,
+          "thought_exact": 0.3984375
+        }
+      }
+    }
+  },
+  "corrupted_transition_table_core_only": {
+    "n": 192,
+    "core_only_thought_exact": 1.0,
+    "core_only_answer_accuracy": 1.0,
+    "by_length": {
+      "9": {
+        "n": 48,
+        "thought_exact": 1.0
+      },
+      "10": {
+        "n": 48,
+        "thought_exact": 1.0
+      },
+      "12": {
+        "n": 48,
+        "thought_exact": 1.0
+      },
+      "16": {
+        "n": 48,
+        "thought_exact": 1.0
+      }
+    }
+  },
+  "corrupted_table_note": "transition table shifted +1 mod 3 while only state names are used for rendering/evaluation; the core's learned computation is unchanged. Verifier would reject it (E4 reported 0/192 verified)."
+}

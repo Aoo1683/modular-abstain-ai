@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    "0",
+    "1",
+    "2"
+  ],
+  "trained_number_head_parameters": 16815,
+  "total_parser_parameters": 57349,
+  "vocab_size": 28,
+  "complete_prompt_parse": {
+    "natural": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      }
+    },
+    "compact": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      }
+    }
+  },
+  "integration_ood": {
+    "number_compact_gru_seed0": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "number_compact_rlt_long6000_seed0": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "number_natural_gru_seed0": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "number_natural_rlt_long6000_seed0": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  }
+}

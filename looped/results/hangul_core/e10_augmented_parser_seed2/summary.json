@@ -1,0 +1,408 @@
+{
+  "experiment": "hangul_core_e10_augmented_learned_parser",
+  "config": {
+    "steps": 800,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 2,
+    "threads": 1,
+    "device": "cpu",
+    "out_dir": "results\\hangul_core\\e10_augmented_parser_seed2"
+  },
+  "vocab_size": 103,
+  "parser_parameters": 69464,
+  "augmentation_pairs": {
+    "color_start": {
+      "original": 702,
+      "augmented_total": 717
+    },
+    "color_ops": {
+      "original": 3390,
+      "augmented_total": 3415
+    },
+    "box_start": {
+      "original": 768,
+      "augmented_total": 768
+    },
+    "box_ops": {
+      "original": 3456,
+      "augmented_total": 3481
+    },
+    "box_query": {
+      "original": 768,
+      "augmented_total": 777
+    },
+    "branch_start": {
+      "original": 1024,
+      "augmented_total": 1024
+    },
+    "branch_ops": {
+      "original": 4608,
+      "augmented_total": 4629
+    }
+  },
+  "training": {
+    "color_start": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 2,
+      "last_batch_loss": 0.00033339619403705,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.72
+    },
+    "color_ops": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 19,
+      "last_batch_loss": 0.001183427288196981,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.71
+    },
+    "box_start": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 36,
+      "last_batch_loss": 0.08136177808046341,
+      "train_accuracy": 1.0,
+      "elapsed_s": 2.19
+    },
+    "box_ops": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 53,
+      "last_batch_loss": 0.001650907564908266,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.78
+    },
+    "box_query": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 70,
+      "last_batch_loss": 0.0012253725435584784,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.78
+    },
+    "branch_start": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 87,
+      "last_batch_loss": 0.0020265632774680853,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.75
+    },
+    "branch_ops": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 104,
+      "last_batch_loss": 0.0006759570096619427,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.91
+    }
+  },
+  "complete_prompt_parse": {
+    "color_natural_id_eval": {
+      "n": 351,
+      "start": 1.0,
+      "ops": 1.0,
+      "all": 1.0
+    },
+    "color_natural_ood_eval": {
+      "n": 192,
+      "start": 1.0,
+      "ops": 1.0,
+      "all": 1.0
+    },
+    "color_compact_id_eval": {
+      "n": 351,
+      "start": 1.0,
+      "ops": 1.0,
+      "all": 1.0
+    },
+    "color_compact_ood_eval": {
+      "n": 192,
+      "start": 1.0,
+      "ops": 1.0,
+      "all": 1.0
+    },
+    "box_natural_id_eval": {
+      "n": 384,
+      "start": 1.0,
+      "ops": 1.0,
+      "query": 1.0,
+      "all": 1.0
+    },
+    "box_natural_ood_eval": {
+      "n": 192,
+      "start": 1.0,
+      "ops": 1.0,
+      "query": 1.0,
+      "all": 1.0
+    },
+    "box_compact_id_eval": {
+      "n": 384,
+      "start": 1.0,
+      "ops": 1.0,
+      "query": 1.0,
+      "all": 1.0
+    },
+    "box_compact_ood_eval": {
+      "n": 192,
+      "start": 1.0,
+      "ops": 1.0,
+      "query": 1.0,
+      "all": 1.0
+    },
+    "branch_natural_id_ood": {
+      "n": 1024,
+      "complete_all": 1.0,
+      "start": 1.0,
+      "ops": 1.0
+    },
+    "branch_compact_id_ood": {
+      "n": 1024,
+      "complete_all": 1.0,
+      "start": 1.0,
+      "ops": 1.0
+    }
+  },
+  "stress": {
+    "color_ops": {
+      "n": 15,
+      "accuracy": 1.0
+    },
+    "color_start": {
+      "n": 6,
+      "accuracy": 1.0
+    },
+    "box_ops": {
+      "n": 15,
+      "accuracy": 1.0
+    },
+    "box_query": {
+      "n": 6,
+      "accuracy": 1.0
+    },
+    "branch_ops": {
+      "n": 12,
+      "accuracy": 0.8333333333333334
+    },
+    "branch_start": {
+      "n": 12,
+      "accuracy": 1.0
+    }
+  },
+  "integration_ood_gru_seed0": {
+    "color_natural_gru_seed0": {
+      "overall": {
+        "n": 192,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "color_compact_gru_seed0": {
+      "overall": {
+        "n": 192,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "box_natural_gru_seed0": {
+      "overall": {
+        "n": 192,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "box_compact_gru_seed0": {
+      "overall": {
+        "n": 192,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 48,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "branch_natural_gru_seed0": {
+      "overall": {
+        "n": 512,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "branch_compact_gru_seed0": {
+      "overall": {
+        "n": 512,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    }
+  },
+  "note": "held-out E5/E8 paraphrase stress sentences are disjoint from the augmentation pools; all stress sentences were seen by neither original nor augmented training."
+}

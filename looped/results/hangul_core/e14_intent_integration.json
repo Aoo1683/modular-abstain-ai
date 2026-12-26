@@ -1,0 +1,164 @@
+{
+  "experiment": "hangul_core_e14_intent_integration_probe",
+  "classifier": "results/hangul_core/e14_intent_classifier_aug_seed0/classifier.pt",
+  "definition": "after solving one color example, route an unseen follow-up utterance; rules_only manager vs manager with rule OR learned-intent labels",
+  "n": 11,
+  "rules_only_passed": 1,
+  "with_learned_passed": 11,
+  "rows": [
+    {
+      "message": "그렇게 된 까닭이 있어?",
+      "expected": "explain",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "explain",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "그 답이 나온 경로를 보여줘",
+      "expected": "explain",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "explain",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "결론만 딱 말해 줘",
+      "expected": "repeat_answer",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "repeat_answer",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "그 문제 하나 더 다시해 줄래?",
+      "expected": "resolve",
+      "rules_only": {
+        "intent": "quiz",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "resolve",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "이번엔 어떤 문제 줄 거야?",
+      "expected": "quiz",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "quiz",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "이 대화 다 잊어줘",
+      "expected": "reset",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "reset",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "오답이라고 생각해",
+      "expected": "correction_query",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "correction_query",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "쓰는 방법 간단히 알려 줘",
+      "expected": "help",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "help",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "과제는 총 몇 종류야?",
+      "expected": "list_tasks",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "list_tasks",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "어서 와",
+      "expected": "greeting",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": false
+      },
+      "rule_pass": false,
+      "rules_plus_learned": {
+        "intent": "greeting",
+        "passed": true
+      },
+      "learned_pass": true
+    },
+    {
+      "message": "오늘 점심 메뉴 추천해 줘",
+      "expected": "unsupported",
+      "rules_only": {
+        "intent": "unsupported",
+        "passed": true
+      },
+      "rule_pass": true,
+      "rules_plus_learned": {
+        "intent": "unsupported",
+        "passed": true
+      },
+      "learned_pass": true
+    }
+  ]
+}

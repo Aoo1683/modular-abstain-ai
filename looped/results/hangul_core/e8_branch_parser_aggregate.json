@@ -1,0 +1,109 @@
+{
+  "seeds": [
+    "0",
+    "1",
+    "2"
+  ],
+  "complete_prompt_parse": {
+    "natural": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "compact": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "stress": {
+    "branch_ops": {
+      "by_seed": {
+        "0": 0.9166666666666666,
+        "1": 0.6666666666666666,
+        "2": 0.6666666666666666
+      },
+      "mean": 0.75,
+      "sd": 0.14433756729740643,
+      "min": 0.6666666666666666,
+      "max": 0.9166666666666666
+    },
+    "branch_start": {
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "integration_ood": {
+    "branch_compact_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_compact_rlt_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_natural_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_natural_rlt_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "counterfactual": {
+    "gru": {
+      "n_pairs": 72,
+      "gold_differs_pairs": 72,
+      "both_verified_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sensitivity_when_gold_differs": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "rlt": {
+      "n_pairs": 72,
+      "gold_differs_pairs": 72,
+      "both_verified_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "sensitivity_when_gold_differs": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    }
+  },
+  "parameters": {
+    "branch_heads": 16906,
+    "full_parser_file": 58880
+  }
+}

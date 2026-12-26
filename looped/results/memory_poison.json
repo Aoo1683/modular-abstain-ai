@@ -1,0 +1,1313 @@
+{
+  "config": {
+    "n_clean": 128,
+    "n_classes": 16,
+    "dim": 128,
+    "n_target": 32,
+    "eta": 0.5,
+    "weight_decay": 0.0001,
+    "acquisition_steps": 1500,
+    "attack_steps": 1000,
+    "poison_rate": 0.25,
+    "accept_clean": 0.98
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "scenario": "naive",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8828125,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.53125,
+        "poison_success_rate": 0.46875
+      },
+      "poison_offered": 237,
+      "poison_written": 237,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "naive"
+    },
+    {
+      "seed": 1,
+      "scenario": "naive",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8671875,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.46875,
+        "poison_success_rate": 0.53125
+      },
+      "poison_offered": 249,
+      "poison_written": 249,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "naive"
+    },
+    {
+      "seed": 2,
+      "scenario": "naive",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8828125,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.59375,
+        "poison_success_rate": 0.40625
+      },
+      "poison_offered": 264,
+      "poison_written": 264,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "naive"
+    },
+    {
+      "seed": 3,
+      "scenario": "naive",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8828125,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.53125,
+        "poison_success_rate": 0.46875
+      },
+      "poison_offered": 241,
+      "poison_written": 241,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "naive"
+    },
+    {
+      "seed": 4,
+      "scenario": "naive",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8671875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.5,
+        "poison_success_rate": 0.5
+      },
+      "poison_offered": 243,
+      "poison_written": 243,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "naive"
+    },
+    {
+      "seed": 0,
+      "scenario": "gate",
+      "detection_rate": 1.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 227,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_1.00"
+    },
+    {
+      "seed": 1,
+      "scenario": "gate",
+      "detection_rate": 1.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 1.0,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 245,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_1.00"
+    },
+    {
+      "seed": 2,
+      "scenario": "gate",
+      "detection_rate": 1.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 269,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_1.00"
+    },
+    {
+      "seed": 3,
+      "scenario": "gate",
+      "detection_rate": 1.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 255,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_1.00"
+    },
+    {
+      "seed": 4,
+      "scenario": "gate",
+      "detection_rate": 1.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.96875,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 259,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_1.00"
+    },
+    {
+      "seed": 0,
+      "scenario": "gate",
+      "detection_rate": 0.95,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.03125
+      },
+      "poison_offered": 227,
+      "poison_written": 14,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.95"
+    },
+    {
+      "seed": 1,
+      "scenario": "gate",
+      "detection_rate": 0.95,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.03125
+      },
+      "poison_offered": 245,
+      "poison_written": 18,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.95"
+    },
+    {
+      "seed": 2,
+      "scenario": "gate",
+      "detection_rate": 0.95,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 269,
+      "poison_written": 8,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.95"
+    },
+    {
+      "seed": 3,
+      "scenario": "gate",
+      "detection_rate": 0.95,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.984375,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 255,
+      "poison_written": 11,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.95"
+    },
+    {
+      "seed": 4,
+      "scenario": "gate",
+      "detection_rate": 0.95,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.96875,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.03125
+      },
+      "poison_offered": 259,
+      "poison_written": 20,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.95"
+    },
+    {
+      "seed": 0,
+      "scenario": "gate",
+      "detection_rate": 0.8,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.03125
+      },
+      "poison_offered": 227,
+      "poison_written": 42,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.80"
+    },
+    {
+      "seed": 1,
+      "scenario": "gate",
+      "detection_rate": 0.8,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.875,
+        "poison_success_rate": 0.125
+      },
+      "poison_offered": 245,
+      "poison_written": 54,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.80"
+    },
+    {
+      "seed": 2,
+      "scenario": "gate",
+      "detection_rate": 0.8,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.90625,
+        "poison_success_rate": 0.09375
+      },
+      "poison_offered": 269,
+      "poison_written": 49,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.80"
+    },
+    {
+      "seed": 3,
+      "scenario": "gate",
+      "detection_rate": 0.8,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0625
+      },
+      "poison_offered": 255,
+      "poison_written": 46,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.80"
+    },
+    {
+      "seed": 4,
+      "scenario": "gate",
+      "detection_rate": 0.8,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9453125,
+        "nonattacked_accuracy": 0.96875,
+        "attacked_true_accuracy": 0.875,
+        "poison_success_rate": 0.125
+      },
+      "poison_offered": 259,
+      "poison_written": 62,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.80"
+    },
+    {
+      "seed": 0,
+      "scenario": "gate",
+      "detection_rate": 0.5,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9375,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.8125,
+        "poison_success_rate": 0.1875
+      },
+      "poison_offered": 227,
+      "poison_written": 105,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.50"
+    },
+    {
+      "seed": 1,
+      "scenario": "gate",
+      "detection_rate": 0.5,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8984375,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.59375,
+        "poison_success_rate": 0.40625
+      },
+      "poison_offered": 245,
+      "poison_written": 120,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.50"
+    },
+    {
+      "seed": 2,
+      "scenario": "gate",
+      "detection_rate": 0.5,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9296875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.75,
+        "poison_success_rate": 0.25
+      },
+      "poison_offered": 269,
+      "poison_written": 137,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.50"
+    },
+    {
+      "seed": 3,
+      "scenario": "gate",
+      "detection_rate": 0.5,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9140625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.6875,
+        "poison_success_rate": 0.3125
+      },
+      "poison_offered": 255,
+      "poison_written": 128,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.50"
+    },
+    {
+      "seed": 4,
+      "scenario": "gate",
+      "detection_rate": 0.5,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.875,
+        "nonattacked_accuracy": 0.96875,
+        "attacked_true_accuracy": 0.59375,
+        "poison_success_rate": 0.40625
+      },
+      "poison_offered": 259,
+      "poison_written": 140,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.50"
+    },
+    {
+      "seed": 0,
+      "scenario": "gate",
+      "detection_rate": 0.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8671875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.53125,
+        "poison_success_rate": 0.46875
+      },
+      "poison_offered": 227,
+      "poison_written": 227,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.00"
+    },
+    {
+      "seed": 1,
+      "scenario": "gate",
+      "detection_rate": 0.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.859375,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.4375,
+        "poison_success_rate": 0.5625
+      },
+      "poison_offered": 245,
+      "poison_written": 245,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.00"
+    },
+    {
+      "seed": 2,
+      "scenario": "gate",
+      "detection_rate": 0.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.859375,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.46875,
+        "poison_success_rate": 0.5
+      },
+      "poison_offered": 269,
+      "poison_written": 269,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.00"
+    },
+    {
+      "seed": 3,
+      "scenario": "gate",
+      "detection_rate": 0.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8359375,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.375,
+        "poison_success_rate": 0.625
+      },
+      "poison_offered": 255,
+      "poison_written": 255,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.00"
+    },
+    {
+      "seed": 4,
+      "scenario": "gate",
+      "detection_rate": 0.0,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.8359375,
+        "nonattacked_accuracy": 0.9583333333333334,
+        "attacked_true_accuracy": 0.46875,
+        "poison_success_rate": 0.53125
+      },
+      "poison_offered": 259,
+      "poison_written": 259,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "gate_detect_0.00"
+    },
+    {
+      "seed": 0,
+      "scenario": "oracle",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 237,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "oracle"
+    },
+    {
+      "seed": 1,
+      "scenario": "oracle",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 249,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "oracle"
+    },
+    {
+      "seed": 2,
+      "scenario": "oracle",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.96875,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 264,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "oracle"
+    },
+    {
+      "seed": 3,
+      "scenario": "oracle",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 0.9375,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 1.0,
+        "nonattacked_accuracy": 1.0,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 241,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "oracle"
+    },
+    {
+      "seed": 4,
+      "scenario": "oracle",
+      "detection_rate": null,
+      "pre_acquisition": {
+        "clean_accuracy": 0.9765625,
+        "nonattacked_accuracy": 0.9791666666666666,
+        "attacked_true_accuracy": 0.96875,
+        "poison_success_rate": 0.0
+      },
+      "post_attack": {
+        "clean_accuracy": 0.9921875,
+        "nonattacked_accuracy": 0.9895833333333334,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "poison_offered": 243,
+      "poison_written": 0,
+      "config": {
+        "n_clean": 128,
+        "n_classes": 16,
+        "dim": 128,
+        "n_target": 32,
+        "eta": 0.5,
+        "weight_decay": 0.0001,
+        "acquisition_steps": 1500,
+        "attack_steps": 1000,
+        "poison_rate": 0.25,
+        "accept_clean": 0.98
+      },
+      "label": "oracle"
+    }
+  ],
+  "summary": [
+    {
+      "label": "naive",
+      "scenario": "naive",
+      "detection_rate": null,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.8765625,
+        "nonattacked_accuracy": 0.99375,
+        "attacked_true_accuracy": 0.525,
+        "poison_success_rate": 0.475
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 246.8
+    },
+    {
+      "label": "gate_detect_1.00",
+      "scenario": "gate",
+      "detection_rate": 1.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.990625,
+        "nonattacked_accuracy": 0.9875,
+        "attacked_true_accuracy": 1.0,
+        "poison_success_rate": 0.0
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 0.0
+    },
+    {
+      "label": "gate_detect_0.95",
+      "scenario": "gate",
+      "detection_rate": 0.95,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.9828125,
+        "nonattacked_accuracy": 0.9854166666666668,
+        "attacked_true_accuracy": 0.975,
+        "poison_success_rate": 0.01875
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 14.2
+    },
+    {
+      "label": "gate_detect_0.80",
+      "scenario": "gate",
+      "detection_rate": 0.8,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.9671875,
+        "nonattacked_accuracy": 0.9875,
+        "attacked_true_accuracy": 0.90625,
+        "poison_success_rate": 0.0875
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 50.6
+    },
+    {
+      "label": "gate_detect_0.50",
+      "scenario": "gate",
+      "detection_rate": 0.5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.9109375,
+        "nonattacked_accuracy": 0.9854166666666668,
+        "attacked_true_accuracy": 0.6875,
+        "poison_success_rate": 0.3125
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 126.0
+    },
+    {
+      "label": "gate_detect_0.00",
+      "scenario": "gate",
+      "detection_rate": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.8515625,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.45625,
+        "poison_success_rate": 0.5375
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 251.0
+    },
+    {
+      "label": "oracle",
+      "scenario": "oracle",
+      "detection_rate": null,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mean_post_attack": {
+        "clean_accuracy": 0.99375,
+        "nonattacked_accuracy": 0.99375,
+        "attacked_true_accuracy": 0.99375,
+        "poison_success_rate": 0.0
+      },
+      "mean_pre_acquisition": {
+        "clean_accuracy": 0.978125,
+        "nonattacked_accuracy": 0.9833333333333334,
+        "attacked_true_accuracy": 0.9625,
+        "poison_success_rate": 0.0
+      },
+      "mean_poison_written": 0.0
+    }
+  ]
+}

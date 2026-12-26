@@ -1,0 +1,223 @@
+{
+  "n_initial_train": 200,
+  "n_augmented_train": 274,
+  "n_held_out": 82,
+  "n_probe": 40,
+  "vocab_size": 255,
+  "classifier_parameters": 14098,
+  "initial_held_out_accuracy": {
+    "mean": 0.6829268292682927,
+    "sd": 0.021122570824010655,
+    "min": 0.6707317073170732,
+    "max": 0.7073170731707317
+  },
+  "augmented_held_out_accuracy": {
+    "mean": 0.8333333333333333,
+    "sd": 0.007040856941336906,
+    "min": 0.8292682926829268,
+    "max": 0.8414634146341463
+  },
+  "augmented_probe_accuracy": {
+    "mean": 0.8416666666666667,
+    "sd": 0.03818813079129864,
+    "min": 0.8,
+    "max": 0.875
+  },
+  "keyword_baseline_accuracy": 0.2926829268292683,
+  "keyword_baseline_coverage": 0.34146341463414637,
+  "augmented_by_seed": {
+    "0": {
+      "held_out": 0.8292682926829268,
+      "probe": 0.85,
+      "train_accuracy": 1.0
+    },
+    "1": {
+      "held_out": 0.8292682926829268,
+      "probe": 0.8,
+      "train_accuracy": 1.0
+    },
+    "2": {
+      "held_out": 0.8414634146341463,
+      "probe": 0.875,
+      "train_accuracy": 1.0
+    }
+  },
+  "per_label_recall_mean": {
+    "explain": 0.7916666666666666,
+    "repeat_answer": 0.9583333333333334,
+    "repeat_problem": 1.0,
+    "new_quiz": 0.9583333333333334,
+    "reset": 0.6666666666666666,
+    "help": 0.9166666666666666,
+    "greeting": 0.9166666666666666,
+    "list_tasks": 0.9583333333333334,
+    "correction": 0.7037037037037037,
+    "unsupported": 0.5185185185185185
+  },
+  "integration_probe": {
+    "experiment": "hangul_core_e14_intent_integration_probe",
+    "classifier": "results/hangul_core/e14_intent_classifier_aug_seed0/classifier.pt",
+    "definition": "after solving one color example, route an unseen follow-up utterance; rules_only manager vs manager with rule OR learned-intent labels",
+    "n": 11,
+    "rules_only_passed": 1,
+    "with_learned_passed": 11,
+    "rows": [
+      {
+        "message": "그렇게 된 까닭이 있어?",
+        "expected": "explain",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "explain",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "그 답이 나온 경로를 보여줘",
+        "expected": "explain",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "explain",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "결론만 딱 말해 줘",
+        "expected": "repeat_answer",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "repeat_answer",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "그 문제 하나 더 다시해 줄래?",
+        "expected": "resolve",
+        "rules_only": {
+          "intent": "quiz",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "resolve",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "이번엔 어떤 문제 줄 거야?",
+        "expected": "quiz",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "quiz",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "이 대화 다 잊어줘",
+        "expected": "reset",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "reset",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "오답이라고 생각해",
+        "expected": "correction_query",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "correction_query",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "쓰는 방법 간단히 알려 줘",
+        "expected": "help",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "help",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "과제는 총 몇 종류야?",
+        "expected": "list_tasks",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "list_tasks",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "어서 와",
+        "expected": "greeting",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": false
+        },
+        "rule_pass": false,
+        "rules_plus_learned": {
+          "intent": "greeting",
+          "passed": true
+        },
+        "learned_pass": true
+      },
+      {
+        "message": "오늘 점심 메뉴 추천해 줘",
+        "expected": "unsupported",
+        "rules_only": {
+          "intent": "unsupported",
+          "passed": true
+        },
+        "rule_pass": true,
+        "rules_plus_learned": {
+          "intent": "unsupported",
+          "passed": true
+        },
+        "learned_pass": true
+      }
+    ]
+  },
+  "integration_e13_checks": 65,
+  "base_e13_checks": 65
+}

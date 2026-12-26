@@ -1,0 +1,49 @@
+{
+  "experiment": "hangul_core_e24_korean_surface_n5_permutation_induction",
+  "n_heldout_permutations": 24,
+  "n_test_episodes": 14400,
+  "parser_token_roundtrip_rate": 1.0,
+  "state_names": [
+    "빨강",
+    "파랑",
+    "노랑",
+    "초록",
+    "보라"
+  ],
+  "runs": [
+    {
+      "seed": 0,
+      "n": 14400,
+      "korean_end_to_end_accuracy": 1.0,
+      "local_consistency_rate": 1.0
+    },
+    {
+      "seed": 1,
+      "n": 14400,
+      "korean_end_to_end_accuracy": 1.0,
+      "local_consistency_rate": 1.0
+    },
+    {
+      "seed": 2,
+      "n": 14400,
+      "korean_end_to_end_accuracy": 1.0,
+      "local_consistency_rate": 1.0
+    }
+  ],
+  "mean_korean_end_to_end_accuracy": 1.0,
+  "sample": {
+    "prompt": "규칙을 예시로 알려줄게.\n예시: 파랑→초록, 노랑→파랑, 초록→노랑, 보라→빨강\n질문: 빨강 다음은?\n",
+    "answer": "보라",
+    "thought": "예시 네 쌍으로 미루어 질문 상태 빨강의 다음 상태는 보라입니다.",
+    "completion": "<생각>예시 네 쌍으로 미루어 질문 상태 빨강의 다음 상태는 보라입니다.</생각><답>보라</답>",
+    "ok": true,
+    "gold": "보라"
+  },
+  "definition": "Korean prompt (예시 state→state pairs + 질문 state 다음은?) parsed to role-tagged tokens; tiny n=5 core; answer rendered with <생각>…</생각><답>…</답> and checked only against local demo consistency.",
+  "limitations": [
+    "fixed Korean prompt template and fixed names",
+    "local consistency is necessary, not a complete external verifier",
+    "template thought is not learned explanation",
+    "single round evaluation, no dialogue integration yet"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "experiment": "hangul_core_e69_self_questioning_integration",
+  "stats": {
+    "solve": 2137,
+    "tool_answer": 39,
+    "loop_solved": 39,
+    "correct": 39,
+    "one_step": 39,
+    "exact_solver_method": 39,
+    "singleton_termination": 39
+  },
+  "elapsed_seconds": 1.6038518999994267,
+  "n": 2176
+}

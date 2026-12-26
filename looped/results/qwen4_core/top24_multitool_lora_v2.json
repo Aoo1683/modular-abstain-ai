@@ -1,0 +1,127 @@
+{
+  "config": {
+    "steps": 16,
+    "batch": 1,
+    "lr": 0.0001,
+    "seed": 0,
+    "check_every": 0,
+    "init_adapters": "results\\qwen4_core\\top24_tool_lora40_v1_adapters.pt",
+    "out": "results\\qwen4_core\\top24_multitool_lora_v2.json",
+    "save_adapters": "results\\qwen4_core\\top24_multitool_lora_v2_adapters.pt"
+  },
+  "history": [
+    {
+      "step": 1,
+      "nw": "web_search",
+      "loss": 0.001,
+      "gn": 0.03,
+      "sec": 17.9
+    },
+    {
+      "step": 2,
+      "nw": "web_extract",
+      "loss": 0.756,
+      "gn": 12.94,
+      "sec": 13.9
+    },
+    {
+      "step": 3,
+      "nw": "read_file",
+      "loss": 0.328,
+      "gn": 10.62,
+      "sec": 34.9
+    },
+    {
+      "step": 4,
+      "nw": "write_file",
+      "loss": 0.174,
+      "gn": 4.34,
+      "sec": 35.5
+    },
+    {
+      "step": 5,
+      "nw": "search_files",
+      "loss": 0.08,
+      "gn": 3.62,
+      "sec": 32.8
+    },
+    {
+      "step": 6,
+      "nw": "todo_list",
+      "loss": 0.786,
+      "gn": 9.06,
+      "sec": 12.4
+    },
+    {
+      "step": 7,
+      "nw": "terminal",
+      "loss": 0.027,
+      "gn": 0.55,
+      "sec": 26.5
+    },
+    {
+      "step": 8,
+      "nw": "web_search",
+      "loss": 0.005,
+      "gn": 1.04,
+      "sec": 14.7
+    },
+    {
+      "step": 9,
+      "nw": "web_extract",
+      "loss": 0.117,
+      "gn": 2.41,
+      "sec": 14.8
+    },
+    {
+      "step": 10,
+      "nw": "read_file",
+      "loss": 0.007,
+      "gn": 0.99,
+      "sec": 32.7
+    },
+    {
+      "step": 11,
+      "nw": "write_file",
+      "loss": 0.055,
+      "gn": 0.58,
+      "sec": 42.2
+    },
+    {
+      "step": 12,
+      "nw": "search_files",
+      "loss": 0.083,
+      "gn": 3.25,
+      "sec": 34.7
+    },
+    {
+      "step": 13,
+      "nw": "todo_list",
+      "loss": 0.274,
+      "gn": 3.06,
+      "sec": 12.9
+    },
+    {
+      "step": 14,
+      "nw": "terminal",
+      "loss": 0.004,
+      "gn": 0.54,
+      "sec": 26.9
+    },
+    {
+      "step": 15,
+      "nw": "web_search",
+      "loss": 0.001,
+      "gn": 0.07,
+      "sec": 15.4
+    },
+    {
+      "step": 16,
+      "nw": "web_extract",
+      "loss": 0.114,
+      "gn": 3.16,
+      "sec": 14.2
+    }
+  ],
+  "final_check": null
+}

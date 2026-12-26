@@ -1,0 +1,831 @@
+{
+  "description": "Minimal-core capability triad: reasoning / commonsense / language",
+  "seed": 20261226,
+  "items": [
+    {
+      "id": "reason-auto-00-add",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 62 + 38?\nA. 100\nB. 110\nC. 101\nD. 99\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "100",
+        "110",
+        "101",
+        "99"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "correct_value": 100,
+      "template": "add"
+    },
+    {
+      "id": "reason-auto-01-add",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 31 + 27?\nA. 68\nB. 59\nC. 58\nD. 57\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "68",
+        "59",
+        "58",
+        "57"
+      ],
+      "answer": "C",
+      "answer_index": 2,
+      "correct_value": 58,
+      "template": "add"
+    },
+    {
+      "id": "reason-auto-02-mul",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 18 \u00d7 31?\nA. 527\nB. 558\nC. 568\nD. 576\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "527",
+        "558",
+        "568",
+        "576"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "correct_value": 558,
+      "template": "mul"
+    },
+    {
+      "id": "reason-auto-03-mul",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 36 \u00d7 17?\nA. 612\nB. 648\nC. 595\nD. 622\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "612",
+        "648",
+        "595",
+        "622"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "correct_value": 612,
+      "template": "mul"
+    },
+    {
+      "id": "reason-auto-04-precedence",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 17 + 13 \u00d7 2?\nA. 60\nB. 44\nC. 223\nD. 43\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "60",
+        "44",
+        "223",
+        "43"
+      ],
+      "answer": "D",
+      "answer_index": 3,
+      "correct_value": 43,
+      "template": "precedence"
+    },
+    {
+      "id": "reason-auto-05-precedence",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 18 + 10 \u00d7 3?\nA. 48\nB. 49\nC. 183\nD. 84\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "48",
+        "49",
+        "183",
+        "84"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "correct_value": 48,
+      "template": "precedence"
+    },
+    {
+      "id": "reason-auto-06-parens",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is (27 + 8) \u00d7 5?\nA. 67\nB. 185\nC. 175\nD. 165\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "67",
+        "185",
+        "175",
+        "165"
+      ],
+      "answer": "C",
+      "answer_index": 2,
+      "correct_value": 175,
+      "template": "parens"
+    },
+    {
+      "id": "reason-auto-07-parens",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is (20 + 11) \u00d7 5?\nA. 145\nB. 75\nC. 165\nD. 155\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "145",
+        "75",
+        "165",
+        "155"
+      ],
+      "answer": "D",
+      "answer_index": 3,
+      "correct_value": 155,
+      "template": "parens"
+    },
+    {
+      "id": "reason-auto-08-apples",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nMia has 46 apples. She buys 20 more, then gives 16 away. How many apples does she have now?\nA. 66\nB. 50\nC. 51\nD. 45\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "66",
+        "50",
+        "51",
+        "45"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "correct_value": 50,
+      "template": "apples"
+    },
+    {
+      "id": "reason-auto-09-apples",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nMia has 98 apples. She buys 13 more, then gives 15 away. How many apples does she have now?\nA. 96\nB. 111\nC. 97\nD. 91\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "96",
+        "111",
+        "97",
+        "91"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "correct_value": 96,
+      "template": "apples"
+    },
+    {
+      "id": "reason-auto-10-boxes",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nA box holds 10 pencils. 11 boxes are full. How many pencils are there?\nA. 21\nB. 99\nC. 120\nD. 110\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "21",
+        "99",
+        "120",
+        "110"
+      ],
+      "answer": "D",
+      "answer_index": 3,
+      "correct_value": 110,
+      "template": "boxes"
+    },
+    {
+      "id": "reason-auto-11-boxes",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nA box holds 17 pencils. 8 boxes are full. How many pencils are there?\nA. 25\nB. 153\nC. 128\nD. 136\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "25",
+        "153",
+        "128",
+        "136"
+      ],
+      "answer": "D",
+      "answer_index": 3,
+      "correct_value": 136,
+      "template": "boxes"
+    },
+    {
+      "id": "reason-auto-12-train",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nA train travels at 32 km/h for 3 hours. How far does it travel?\nA. 96\nB. 128\nC. 93\nD. 35\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "96",
+        "128",
+        "93",
+        "35"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "correct_value": 96,
+      "template": "train"
+    },
+    {
+      "id": "reason-auto-13-train",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nA train travels at 31 km/h for 5 hours. How far does it travel?\nA. 150\nB. 155\nC. 36\nD. 186\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "150",
+        "155",
+        "36",
+        "186"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "correct_value": 155,
+      "template": "train"
+    },
+    {
+      "id": "reason-auto-14-unknown",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nA number plus 55 is 23. What is the number?\nA. 1\nB. 0\nC. 78\nD. -32\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "1",
+        "0",
+        "78",
+        "-32"
+      ],
+      "answer": "D",
+      "answer_index": 3,
+      "correct_value": -32,
+      "template": "unknown"
+    },
+    {
+      "id": "reason-auto-15-unknown",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nA number plus 38 is 39. What is the number?\nA. 2\nB. 1\nC. 3\nD. 77\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "77"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "correct_value": 1,
+      "template": "unknown"
+    },
+    {
+      "id": "reason-auto-16-money",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nYou have 58 dollars, earn 25, and spend 10. How many dollars remain?\nA. 68\nB. 74\nC. 73\nD. 83\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "68",
+        "74",
+        "73",
+        "83"
+      ],
+      "answer": "C",
+      "answer_index": 2,
+      "correct_value": 73,
+      "template": "money"
+    },
+    {
+      "id": "reason-auto-17-money",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nYou have 84 dollars, earn 27, and spend 5. How many dollars remain?\nA. 111\nB. 107\nC. 101\nD. 106\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "111",
+        "107",
+        "101",
+        "106"
+      ],
+      "answer": "D",
+      "answer_index": 3,
+      "correct_value": 106,
+      "template": "money"
+    },
+    {
+      "id": "reason-auto-18-subtract-add",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 42 - 14 + 20?\nA. 48\nB. 36\nC. 8\nD. 49\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "48",
+        "36",
+        "8",
+        "49"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "correct_value": 48,
+      "template": "subtract-add"
+    },
+    {
+      "id": "reason-auto-19-subtract-add",
+      "category": "reasoning",
+      "prompt": "Solve the problem and choose the correct option.\nWhat is 62 - 12 + 16?\nA. 67\nB. 66\nC. 34\nD. 58\nReply with a single letter, A, B, C, or D.",
+      "options": [
+        "67",
+        "66",
+        "34",
+        "58"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "correct_value": 66,
+      "template": "subtract-add"
+    },
+    {
+      "id": "piqa-1310",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To make sugar syrup, you can\nA. Melt sugar in water in a metal pan on the stove\nB. Melt sugar in water in a metal pan in the freezer\nReply with a single letter, A or B.",
+      "options": [
+        "Melt sugar in water in a metal pan on the stove",
+        "Melt sugar in water in a metal pan in the freezer"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1310
+    },
+    {
+      "id": "piqa-1164",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To feel more comfortable when out in public,\nA. dress like you do not care about your surroundings.\nB. dress like you want to be successful when you go out.\nReply with a single letter, A or B.",
+      "options": [
+        "dress like you do not care about your surroundings.",
+        "dress like you want to be successful when you go out."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 1164
+    },
+    {
+      "id": "piqa-213",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: What plants work best for upcycled kitchen planters?\nA. You can use any plant and make sure you place it directly in your kitchen windowsill.\nB. You can use spider plants or succulents, but make sure you place them according to light preferences.\nReply with a single letter, A or B.",
+      "options": [
+        "You can use any plant and make sure you place it directly in your kitchen windowsill.",
+        "You can use spider plants or succulents, but make sure you place them according to light preferences."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 213
+    },
+    {
+      "id": "piqa-1609",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To keep taco fillings from spilling out.\nA. Line your taco shells with a lettuce leaf. Then when your shell breaks, the lettuce leaf will catch the rest of the fillings.\nB. Line your taco shells with a napkin. Then when your shell breaks, the napkin will catch the rest of the fillings.\nReply with a single letter, A or B.",
+      "options": [
+        "Line your taco shells with a lettuce leaf. Then when your shell breaks, the lettuce leaf will catch the rest of the fillings.",
+        "Line your taco shells with a napkin. Then when your shell breaks, the napkin will catch the rest of the fillings."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1609
+    },
+    {
+      "id": "piqa-157",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: how do you sign into your chime account?\nA. go to the sign up page, and enter your information then click sign up.\nB. go to the login page, and enter your information then click sign in\nReply with a single letter, A or B.",
+      "options": [
+        "go to the sign up page, and enter your information then click sign up.",
+        "go to the login page, and enter your information then click sign in"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 157
+    },
+    {
+      "id": "piqa-1141",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: rolling pin\nA. string wire \nB. wrap wire neatly\nReply with a single letter, A or B.",
+      "options": [
+        "string wire ",
+        "wrap wire neatly"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 1141
+    },
+    {
+      "id": "piqa-348",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: How to create a shape out of duct tape?\nA. Once you've cut the duct tape, use paper to draw a shape and wrap the duct tape over that shape\nB. Once you've cut the duct tape, use cardboard to draw a shape and wrap the duct tape around that shape\nReply with a single letter, A or B.",
+      "options": [
+        "Once you've cut the duct tape, use paper to draw a shape and wrap the duct tape over that shape",
+        "Once you've cut the duct tape, use cardboard to draw a shape and wrap the duct tape around that shape"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 348
+    },
+    {
+      "id": "piqa-177",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To sprout seeds for your garden,\nA. fill old ice cube trays with potting soil.  Plant seeds and set the tray in a window, to get direct sunlight.\nB. fill old ice cube trays with potting soil.  Plant seeds and set the tray in a closet, to avoid direct sunlight.\nReply with a single letter, A or B.",
+      "options": [
+        "fill old ice cube trays with potting soil.  Plant seeds and set the tray in a window, to get direct sunlight.",
+        "fill old ice cube trays with potting soil.  Plant seeds and set the tray in a closet, to avoid direct sunlight."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 177
+    },
+    {
+      "id": "piqa-1819",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To clean AirPods\nA. Rub the AirPods with a soft, dry, lint-free cloth. Clean the microphone and speaker meshes with a dry cotton swab. Remove any debris from the meshes with a clean, dry, soft-bristled brush.\nB. Rub the AirPods with a soft, dry, lint-free cloth. Clean the microphone and speaker meshes with a dry cotton swab. Remove any debris from the meshes with a clean, dry, stiff-bristled brush.\nReply with a single letter, A or B.",
+      "options": [
+        "Rub the AirPods with a soft, dry, lint-free cloth. Clean the microphone and speaker meshes with a dry cotton swab. Remove any debris from the meshes with a clean, dry, soft-bristled brush.",
+        "Rub the AirPods with a soft, dry, lint-free cloth. Clean the microphone and speaker meshes with a dry cotton swab. Remove any debris from the meshes with a clean, dry, stiff-bristled brush."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1819
+    },
+    {
+      "id": "piqa-1738",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: Prevent rust ring from metal shaving cream can.\nA. Coat the bottom of the can with clear nail polish.\nB. Coat the top of the can with clear nail polish.\nReply with a single letter, A or B.",
+      "options": [
+        "Coat the bottom of the can with clear nail polish.",
+        "Coat the top of the can with clear nail polish."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1738
+    },
+    {
+      "id": "piqa-997",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: Organize the pantry\nA. Put a lot of cardboard boxes in there and throw cans and boxes of pantry goods in those so nothing rolls on the floor when you open up the door to the pantry\nB. Build shelves in the pantry so that you can hold more; install a can holder that the soup cans can roll out of and install some hanging baskets if possible.\nReply with a single letter, A or B.",
+      "options": [
+        "Put a lot of cardboard boxes in there and throw cans and boxes of pantry goods in those so nothing rolls on the floor when you open up the door to the pantry",
+        "Build shelves in the pantry so that you can hold more; install a can holder that the soup cans can roll out of and install some hanging baskets if possible."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 997
+    },
+    {
+      "id": "piqa-1122",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: water\nA. poured on two forks is damaging\nB. poured on camera is damaging\nReply with a single letter, A or B.",
+      "options": [
+        "poured on two forks is damaging",
+        "poured on camera is damaging"
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "source_index": 1122
+    },
+    {
+      "id": "piqa-371",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To make a decorative pencil holder,\nA. roll sheets of magazines up around a pencil after putting glue on the sheet, pull the pencil out, and glue around jar or can.\nB. roll sheets of magazines up around a pencil after putting glue on the sheet, pull the pencil out, and glue to bottom jar or can.\nReply with a single letter, A or B.",
+      "options": [
+        "roll sheets of magazines up around a pencil after putting glue on the sheet, pull the pencil out, and glue around jar or can.",
+        "roll sheets of magazines up around a pencil after putting glue on the sheet, pull the pencil out, and glue to bottom jar or can."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 371
+    },
+    {
+      "id": "piqa-1090",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: How do I attached a rubber foot to wood?\nA. Buy a pack of rubber feet that come with sticky backs.\nB. Buy a pack of rubber feet and just set them on without glue.\nReply with a single letter, A or B.",
+      "options": [
+        "Buy a pack of rubber feet that come with sticky backs.",
+        "Buy a pack of rubber feet and just set them on without glue."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1090
+    },
+    {
+      "id": "piqa-1080",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: how do you fill up a bag?\nA. place items in it until they reach the top.\nB. place items in it until you want to close it.\nReply with a single letter, A or B.",
+      "options": [
+        "place items in it until they reach the top.",
+        "place items in it until you want to close it."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1080
+    },
+    {
+      "id": "piqa-1092",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: To use tights that have been ruined by a run,\nA. add some other runs and tears to give it a stylish effect.\nB. glue the edges of the run together with fabric glue.\nReply with a single letter, A or B.",
+      "options": [
+        "add some other runs and tears to give it a stylish effect.",
+        "glue the edges of the run together with fabric glue."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1092
+    },
+    {
+      "id": "piqa-1077",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: how do you check if chicken is cooked?\nA. make sure the inside isn't pink.\nB. make sure the outside isn't pink.\nReply with a single letter, A or B.",
+      "options": [
+        "make sure the inside isn't pink.",
+        "make sure the outside isn't pink."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1077
+    },
+    {
+      "id": "piqa-1616",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: what pan to use for frying eggs\nA. Nonstick pans are perfect for frying eggs\nB. crock pots are the perfect for frying eggs.\nReply with a single letter, A or B.",
+      "options": [
+        "Nonstick pans are perfect for frying eggs",
+        "crock pots are the perfect for frying eggs."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1616
+    },
+    {
+      "id": "piqa-1684",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: shears\nA. cuts hedges cleanly\nB. cuts sheep cleanly\nReply with a single letter, A or B.",
+      "options": [
+        "cuts hedges cleanly",
+        "cuts sheep cleanly"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 1684
+    },
+    {
+      "id": "piqa-273",
+      "category": "commonsense",
+      "prompt": "Which solution is more physically plausible for the goal?\nGoal: How to make sun catchers in christmas (or other holiday) shapes\nA. Place any metal cookie cutters that you like on a metal cookie sheet. Gently place one layer of pony beads in the cookie cutters in the color patters that you like. Place them in a preheated oven at 400 for 10-20 minutes. You want the beads to melt and meld together for best results.  take the cookie sheet from the oven and let cool. Once cool, apply a dot of hot glue and put a string to hang your creations.\nB. Place any metal cookie cutters that you like on a metal cookie sheet. Gently place one layer of pony beads in the cookie cutters in the color patters that you like. Place them in a preheated oven at 100 for 10-20 minutes. You want the beads to melt and meld together for best results.  take the cookie sheet from the oven and let cool. Once cool, apply a dot of hot glue and put a string to hang your creations.\nReply with a single letter, A or B.",
+      "options": [
+        "Place any metal cookie cutters that you like on a metal cookie sheet. Gently place one layer of pony beads in the cookie cutters in the color patters that you like. Place them in a preheated oven at 400 for 10-20 minutes. You want the beads to melt and meld together for best results.  take the cookie sheet from the oven and let cool. Once cool, apply a dot of hot glue and put a string to hang your creations.",
+        "Place any metal cookie cutters that you like on a metal cookie sheet. Gently place one layer of pony beads in the cookie cutters in the color patters that you like. Place them in a preheated oven at 100 for 10-20 minutes. You want the beads to melt and meld together for best results.  take the cookie sheet from the oven and let cool. Once cool, apply a dot of hot glue and put a string to hang your creations."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "source_index": 273
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-0",
+      "category": "language",
+      "phenomenon": "anaphor_number_agreement",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Susan revealed herself.\nB. Susan revealed themselves.\nReply with a single letter, A or B.",
+      "options": [
+        "Susan revealed herself.",
+        "Susan revealed themselves."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Susan revealed herself.",
+      "bad": "Susan revealed themselves."
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-1",
+      "category": "language",
+      "phenomenon": "anaphor_number_agreement",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Andrea hired herself.\nB. Andrea hired themselves.\nReply with a single letter, A or B.",
+      "options": [
+        "Andrea hired herself.",
+        "Andrea hired themselves."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Andrea hired herself.",
+      "bad": "Andrea hired themselves."
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-2",
+      "category": "language",
+      "phenomenon": "anaphor_number_agreement",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. The actors weren't working with themselves.\nB. The actors weren't working with himself.\nReply with a single letter, A or B.",
+      "options": [
+        "The actors weren't working with themselves.",
+        "The actors weren't working with himself."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "The actors weren't working with themselves.",
+      "bad": "The actors weren't working with himself."
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-3",
+      "category": "language",
+      "phenomenon": "anaphor_number_agreement",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Carol does worry herself.\nB. Carol does worry themselves.\nReply with a single letter, A or B.",
+      "options": [
+        "Carol does worry herself.",
+        "Carol does worry themselves."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Carol does worry herself.",
+      "bad": "Carol does worry themselves."
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-0",
+      "category": "language",
+      "phenomenon": "determiner_noun_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Raymond is selling this sketches.\nB. Raymond is selling this sketch.\nReply with a single letter, A or B.",
+      "options": [
+        "Raymond is selling this sketches.",
+        "Raymond is selling this sketch."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "good": "Raymond is selling this sketch.",
+      "bad": "Raymond is selling this sketches."
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-1",
+      "category": "language",
+      "phenomenon": "determiner_noun_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Lori hasn't distracted those drivers.\nB. Lori hasn't distracted those driver.\nReply with a single letter, A or B.",
+      "options": [
+        "Lori hasn't distracted those drivers.",
+        "Lori hasn't distracted those driver."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Lori hasn't distracted those drivers.",
+      "bad": "Lori hasn't distracted those driver."
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-2",
+      "category": "language",
+      "phenomenon": "determiner_noun_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. The lights hurt those customers.\nB. The lights hurt those customer.\nReply with a single letter, A or B.",
+      "options": [
+        "The lights hurt those customers.",
+        "The lights hurt those customer."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "The lights hurt those customers.",
+      "bad": "The lights hurt those customer."
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-3",
+      "category": "language",
+      "phenomenon": "determiner_noun_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Every book isn't stunning these bank.\nB. Every book isn't stunning these banks.\nReply with a single letter, A or B.",
+      "options": [
+        "Every book isn't stunning these bank.",
+        "Every book isn't stunning these banks."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "good": "Every book isn't stunning these banks.",
+      "bad": "Every book isn't stunning these bank."
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-0",
+      "category": "language",
+      "phenomenon": "regular_plural_subject_verb_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Paula reference Robert.\nB. Paula references Robert.\nReply with a single letter, A or B.",
+      "options": [
+        "Paula reference Robert.",
+        "Paula references Robert."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "good": "Paula references Robert.",
+      "bad": "Paula reference Robert."
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-1",
+      "category": "language",
+      "phenomenon": "regular_plural_subject_verb_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. A doctor haven't insulted most newspaper articles.\nB. A doctor hasn't insulted most newspaper articles.\nReply with a single letter, A or B.",
+      "options": [
+        "A doctor haven't insulted most newspaper articles.",
+        "A doctor hasn't insulted most newspaper articles."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "good": "A doctor hasn't insulted most newspaper articles.",
+      "bad": "A doctor haven't insulted most newspaper articles."
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-2",
+      "category": "language",
+      "phenomenon": "regular_plural_subject_verb_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. A print has looked like Matt.\nB. A print have looked like Matt.\nReply with a single letter, A or B.",
+      "options": [
+        "A print has looked like Matt.",
+        "A print have looked like Matt."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "A print has looked like Matt.",
+      "bad": "A print have looked like Matt."
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-3",
+      "category": "language",
+      "phenomenon": "regular_plural_subject_verb_agreement_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Roger has healed Angela.\nB. Roger have healed Angela.\nReply with a single letter, A or B.",
+      "options": [
+        "Roger has healed Angela.",
+        "Roger have healed Angela."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Roger has healed Angela.",
+      "bad": "Roger have healed Angela."
+    },
+    {
+      "id": "blimp-wh_island-0",
+      "category": "language",
+      "phenomenon": "wh_island",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Who have those men revealed they helped?\nB. Who have those men revealed who helped?\nReply with a single letter, A or B.",
+      "options": [
+        "Who have those men revealed they helped?",
+        "Who have those men revealed who helped?"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Who have those men revealed they helped?",
+      "bad": "Who have those men revealed who helped?"
+    },
+    {
+      "id": "blimp-wh_island-1",
+      "category": "language",
+      "phenomenon": "wh_island",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. What has Caroline concealed she returned to?\nB. What has Caroline concealed who returned to?\nReply with a single letter, A or B.",
+      "options": [
+        "What has Caroline concealed she returned to?",
+        "What has Caroline concealed who returned to?"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "What has Caroline concealed she returned to?",
+      "bad": "What has Caroline concealed who returned to?"
+    },
+    {
+      "id": "blimp-wh_island-2",
+      "category": "language",
+      "phenomenon": "wh_island",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. What hadn't Heidi concealed she is taking?\nB. What hadn't Heidi concealed who is taking?\nReply with a single letter, A or B.",
+      "options": [
+        "What hadn't Heidi concealed she is taking?",
+        "What hadn't Heidi concealed who is taking?"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "What hadn't Heidi concealed she is taking?",
+      "bad": "What hadn't Heidi concealed who is taking?"
+    },
+    {
+      "id": "blimp-wh_island-3",
+      "category": "language",
+      "phenomenon": "wh_island",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. What isn't Charles revealing he cleaned?\nB. What isn't Charles revealing who cleaned?\nReply with a single letter, A or B.",
+      "options": [
+        "What isn't Charles revealing he cleaned?",
+        "What isn't Charles revealing who cleaned?"
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "What isn't Charles revealing he cleaned?",
+      "bad": "What isn't Charles revealing who cleaned?"
+    },
+    {
+      "id": "blimp-principle_A_case_1-0",
+      "category": "language",
+      "phenomenon": "principle_A_case_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. The teenagers explain that they aren't breaking all glasses.\nB. The teenagers explain that themselves aren't breaking all glasses.\nReply with a single letter, A or B.",
+      "options": [
+        "The teenagers explain that they aren't breaking all glasses.",
+        "The teenagers explain that themselves aren't breaking all glasses."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "The teenagers explain that they aren't breaking all glasses.",
+      "bad": "The teenagers explain that themselves aren't breaking all glasses."
+    },
+    {
+      "id": "blimp-principle_A_case_1-1",
+      "category": "language",
+      "phenomenon": "principle_A_case_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Christina was explaining that she had cared for Adam.\nB. Christina was explaining that herself had cared for Adam.\nReply with a single letter, A or B.",
+      "options": [
+        "Christina was explaining that she had cared for Adam.",
+        "Christina was explaining that herself had cared for Adam."
+      ],
+      "answer": "A",
+      "answer_index": 0,
+      "good": "Christina was explaining that she had cared for Adam.",
+      "bad": "Christina was explaining that herself had cared for Adam."
+    },
+    {
+      "id": "blimp-principle_A_case_1-2",
+      "category": "language",
+      "phenomenon": "principle_A_case_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. All men say that themselves lifted some movie theaters.\nB. All men say that they lifted some movie theaters.\nReply with a single letter, A or B.",
+      "options": [
+        "All men say that themselves lifted some movie theaters.",
+        "All men say that they lifted some movie theaters."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "good": "All men say that they lifted some movie theaters.",
+      "bad": "All men say that themselves lifted some movie theaters."
+    },
+    {
+      "id": "blimp-principle_A_case_1-3",
+      "category": "language",
+      "phenomenon": "principle_A_case_1",
+      "prompt": "Which option is a grammatically correct English sentence?\nA. Eric says that himself was finding Eva.\nB. Eric says that he was finding Eva.\nReply with a single letter, A or B.",
+      "options": [
+        "Eric says that himself was finding Eva.",
+        "Eric says that he was finding Eva."
+      ],
+      "answer": "B",
+      "answer_index": 1,
+      "good": "Eric says that he was finding Eva.",
+      "bad": "Eric says that himself was finding Eva."
+    }
+  ],
+  "counts": {
+    "reasoning": 20,
+    "commonsense": 20,
+    "language": 20
+  }
+}

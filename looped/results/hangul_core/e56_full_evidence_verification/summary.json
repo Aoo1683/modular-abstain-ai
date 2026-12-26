@@ -1,0 +1,28 @@
+{
+  "experiment": "hangul_core_e56_full_evidence_verification",
+  "by_n": {
+    "5": {
+      "n": 200,
+      "solved": 200,
+      "correct": 200,
+      "verification_tool_events": 200
+    },
+    "6": {
+      "n": 200,
+      "solved": 200,
+      "correct": 200,
+      "verification_tool_events": 200
+    }
+  },
+  "neural_fail_fallback": {
+    "intent": "permutation_solved",
+    "answer": "파랑",
+    "ok": true
+  },
+  "neural_wrong_fallback": {
+    "intent": "permutation_solved",
+    "answer": "파랑",
+    "ok": true,
+    "expected": "파랑"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "model": "C:\\looped\\models\\ecore4b_qwen4core_top24",
+  "results": [
+    {
+      "temperature": 0.1,
+      "cal_loss": 4.35206937789917,
+      "cal_perplexity": 77.63896115256682,
+      "cal_accuracy": 0.29019609093666077,
+      "val_loss": 4.498019218444824,
+      "val_perplexity": 89.83900350156152,
+      "val_accuracy": 0.30980393290519714
+    },
+    {
+      "temperature": 0.25,
+      "cal_loss": 4.329652309417725,
+      "cal_perplexity": 75.91788604584222,
+      "cal_accuracy": 0.2862745225429535,
+      "val_loss": 4.5259199142456055,
+      "val_perplexity": 92.38086922997124,
+      "val_accuracy": 0.2862745225429535
+    },
+    {
+      "temperature": 0.5,
+      "cal_loss": 4.520996570587158,
+      "cal_perplexity": 91.92716425250552,
+      "cal_accuracy": 0.26274511218070984,
+      "val_loss": 4.626299858093262,
+      "val_perplexity": 102.13544842370322,
+      "val_accuracy": 0.3137255012989044
+    },
+    {
+      "temperature": 0.75,
+      "cal_loss": 4.73205041885376,
+      "cal_perplexity": 113.52810402819757,
+      "cal_accuracy": 0.29019609093666077,
+      "val_loss": 4.858908653259277,
+      "val_perplexity": 128.88346877333493,
+      "val_accuracy": 0.2823529541492462
+    },
+    {
+      "temperature": 1.0,
+      "cal_loss": 4.9454569816589355,
+      "cal_perplexity": 140.5350581235558,
+      "cal_accuracy": 0.27843138575553894,
+      "val_loss": 4.945624828338623,
+      "val_perplexity": 140.55864844616482,
+      "val_accuracy": 0.2705882489681244
+    },
+    {
+      "temperature": 1.5,
+      "cal_loss": 5.534507751464844,
+      "cal_perplexity": 253.28307872123625,
+      "cal_accuracy": 0.250980406999588,
+      "val_loss": 5.279374599456787,
+      "val_perplexity": 196.24710391974443,
+      "val_accuracy": 0.27450981736183167
+    },
+    {
+      "temperature": 2.0,
+      "cal_loss": 6.127967834472656,
+      "cal_perplexity": 458.5034583759015,
+      "cal_accuracy": 0.2196078598499298,
+      "val_loss": 5.637725353240967,
+      "val_perplexity": 280.8232178097021,
+      "val_accuracy": 0.22352942824363708
+    },
+    {
+      "temperature": 3.0,
+      "cal_loss": 7.350598335266113,
+      "cal_perplexity": 1557.1279337194678,
+      "cal_accuracy": 0.13333334028720856,
+      "val_loss": 6.798254013061523,
+      "val_perplexity": 896.2810297407597,
+      "val_accuracy": 0.14509804546833038
+    }
+  ]
+}

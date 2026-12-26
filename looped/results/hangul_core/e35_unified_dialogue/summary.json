@@ -1,0 +1,72 @@
+{
+  "experiment": "hangul_core_e35_unified_dialogue_router",
+  "n_checks": 13,
+  "n_passed": 13,
+  "checks": [
+    {
+      "name": "main task prompt routes to main",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "main explanation stays in main",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "main answer-only stays in main",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n5 permutation prompt routes to korean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "korean followup routes to korean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "n6 permutation prompt routes to korean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "partial prompt routes to korean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "partial followup stays in korean and resolves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "old E19 intro prompt routes to main",
+      "passed": true,
+      "detail": "induction_decided"
+    },
+    {
+      "name": "reset clears both managers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "main quiz still routes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "main quiz reveal still works",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "help combines both surfaces",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

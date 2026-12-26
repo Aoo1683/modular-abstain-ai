@@ -1,0 +1,89 @@
+{
+  "20261226": {
+    "n": 1176,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 1176,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 0.7661564350128174
+      },
+      "2": {
+        "accepted_n": 1028,
+        "coverage": 0.8741496801376343,
+        "accuracy_on_accepted": 0.8365758657455444
+      },
+      "3": {
+        "accepted_n": 504,
+        "coverage": 0.4285714328289032,
+        "accuracy_on_accepted": 0.9702380895614624
+      }
+    },
+    "all_examples_majority_accuracy": 0.7661564350128174,
+    "individual_accuracy": [
+      0.6232993006706238,
+      0.6318027377128601,
+      0.8307822942733765
+    ],
+    "all_disagree_n": 148,
+    "all_disagree_majority_accuracy": 0.27702704071998596
+  },
+  "20261227": {
+    "n": 1176,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 1176,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 0.9132652878761292
+      },
+      "2": {
+        "accepted_n": 1123,
+        "coverage": 0.9549319744110107,
+        "accuracy_on_accepted": 0.942119300365448
+      },
+      "3": {
+        "accepted_n": 567,
+        "coverage": 0.4821428656578064,
+        "accuracy_on_accepted": 1.0
+      }
+    },
+    "all_examples_majority_accuracy": 0.9132652878761292,
+    "individual_accuracy": [
+      0.896258533000946,
+      0.5340136289596558,
+      0.9455782175064087
+    ],
+    "all_disagree_n": 53,
+    "all_disagree_majority_accuracy": 0.30188679695129395
+  },
+  "20261228": {
+    "n": 1176,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 1176,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 0.978741466999054
+      },
+      "2": {
+        "accepted_n": 1157,
+        "coverage": 0.9838435649871826,
+        "accuracy_on_accepted": 0.9878997206687927
+      },
+      "3": {
+        "accepted_n": 941,
+        "coverage": 0.8001700639724731,
+        "accuracy_on_accepted": 0.9989373087882996
+      }
+    },
+    "all_examples_majority_accuracy": 0.978741466999054,
+    "individual_accuracy": [
+      0.9753401279449463,
+      0.9039115905761719,
+      0.886904776096344
+    ],
+    "all_disagree_n": 19,
+    "all_disagree_majority_accuracy": 0.42105263471603394
+  }
+}

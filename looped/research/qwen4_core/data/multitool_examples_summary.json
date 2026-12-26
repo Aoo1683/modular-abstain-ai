@@ -1,0 +1,2457 @@
+{
+ "web_search": [
+  {
+   "user": "Use the web_search tool with a concise query to find out: longest river in Africa.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "longest river in Africa"
+   }
+  },
+  {
+   "user": "With web_search, look up inventor of the World Wide Web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "inventor of the World Wide Web"
+   }
+  },
+  {
+   "user": "Look up latest news about SpaceX on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest news about SpaceX"
+   }
+  },
+  {
+   "user": "Can you tell me longest river in Africa?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "longest river in Africa"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find who won Eurovision 2024. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won Eurovision 2024"
+   }
+  },
+  {
+   "user": "I need current information about first woman in space. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "first woman in space"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: weather in Seoul today.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Seoul today"
+   }
+  },
+  {
+   "user": "Find the latest information on tallest mountain in Japan.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest mountain in Japan"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find national animal of Australia. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "national animal of Australia"
+   }
+  },
+  {
+   "user": "Use web_search to find who discovered penicillin.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who discovered penicillin"
+   }
+  },
+  {
+   "user": "Search the web for who wrote Pride and Prejudice and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who wrote Pride and Prejudice"
+   }
+  },
+  {
+   "user": "Can you tell me how many countries are in the EU?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many countries are in the EU"
+   }
+  },
+  {
+   "user": "Can you tell me latest news about SpaceX?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest news about SpaceX"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: currency of Switzerland.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "currency of Switzerland"
+   }
+  },
+  {
+   "user": "Find the latest information on weather in Paris.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Paris"
+   }
+  },
+  {
+   "user": "Can you find speed of sound in air? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of sound in air"
+   }
+  },
+  {
+   "user": "Can you find how many moons does Mars have? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many moons does Mars have"
+   }
+  },
+  {
+   "user": "Look up who wrote Pride and Prejudice on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who wrote Pride and Prejudice"
+   }
+  },
+  {
+   "user": "With web_search, look up when did World War II end.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when did World War II end"
+   }
+  },
+  {
+   "user": "Please use web_search to check author of Hamlet.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "author of Hamlet"
+   }
+  },
+  {
+   "user": "Search the web for population of Tokyo and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Tokyo"
+   }
+  },
+  {
+   "user": "I need current information about national animal of Australia. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "national animal of Australia"
+   }
+  },
+  {
+   "user": "Please use web_search to check boiling point of water in Celsius.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "boiling point of water in Celsius"
+   }
+  },
+  {
+   "user": "Can you tell me author of Hamlet?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "author of Hamlet"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find capital of Mongolia. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Mongolia"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find best-selling book of 2024. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "best-selling book of 2024"
+   }
+  },
+  {
+   "user": "Use web_search to find how many moons does Mars have.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many moons does Mars have"
+   }
+  },
+  {
+   "user": "Can you tell me winner of the 2024 FIFA Best Award?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "winner of the 2024 FIFA Best Award"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: when did World War II end.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when did World War II end"
+   }
+  },
+  {
+   "user": "Find the latest information on current CEO of Microsoft.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current CEO of Microsoft"
+   }
+  },
+  {
+   "user": "Search the web for 2024 Nobel Peace Prize and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Peace Prize"
+   }
+  },
+  {
+   "user": "Can you find how old is the universe? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how old is the universe"
+   }
+  },
+  {
+   "user": "I need current information about 2024 Nobel Peace Prize. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Peace Prize"
+   }
+  },
+  {
+   "user": "Use web_search to find speed of light in meters per second.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of light in meters per second"
+   }
+  },
+  {
+   "user": "Search the web for president of France and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "president of France"
+   }
+  },
+  {
+   "user": "Search the web for latest version of Windows 11 and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest version of Windows 11"
+   }
+  },
+  {
+   "user": "Search the web for who won Eurovision 2024 and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won Eurovision 2024"
+   }
+  },
+  {
+   "user": "Find the latest information on largest desert in the world.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest desert in the world"
+   }
+  },
+  {
+   "user": "With web_search, look up largest planet in the solar system.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest planet in the solar system"
+   }
+  },
+  {
+   "user": "With web_search, look up 2024 Nobel Prize in Physics.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Physics"
+   }
+  },
+  {
+   "user": "Look up chemical symbol for gold on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "chemical symbol for gold"
+   }
+  },
+  {
+   "user": "Look up largest ocean on Earth on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest ocean on Earth"
+   }
+  },
+  {
+   "user": "With web_search, look up capital of Canada.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Canada"
+   }
+  },
+  {
+   "user": "Can you tell me how to convert 100 USD to EUR?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how to convert 100 USD to EUR"
+   }
+  },
+  {
+   "user": "Use web_search to find current prime minister of the United Kingdom.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current prime minister of the United Kingdom"
+   }
+  },
+  {
+   "user": "Can you find largest planet in the solar system? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest planet in the solar system"
+   }
+  },
+  {
+   "user": "Find the latest information on currency of Switzerland.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "currency of Switzerland"
+   }
+  },
+  {
+   "user": "Look up weather in Seoul today on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Seoul today"
+   }
+  },
+  {
+   "user": "Look up when did World War II end on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when did World War II end"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: population of Tokyo.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Tokyo"
+   }
+  },
+  {
+   "user": "I need current information about population of Iceland. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Iceland"
+   }
+  },
+  {
+   "user": "Search the web for current time in New York and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current time in New York"
+   }
+  },
+  {
+   "user": "Can you tell me 2024 Nobel Peace Prize?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Peace Prize"
+   }
+  },
+  {
+   "user": "With web_search, look up largest ocean on Earth.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest ocean on Earth"
+   }
+  },
+  {
+   "user": "Find the latest information on capital of Canada.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Canada"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find weather in Paris. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Paris"
+   }
+  },
+  {
+   "user": "With web_search, look up when is the next solar eclipse.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when is the next solar eclipse"
+   }
+  },
+  {
+   "user": "Please use web_search to check when is the next solar eclipse.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when is the next solar eclipse"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find current CEO of Microsoft. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current CEO of Microsoft"
+   }
+  },
+  {
+   "user": "I need current information about how to convert 100 USD to EUR. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how to convert 100 USD to EUR"
+   }
+  },
+  {
+   "user": "Use web_search to find first woman in space.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "first woman in space"
+   }
+  },
+  {
+   "user": "I need current information about population of India. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of India"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: who discovered penicillin.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who discovered penicillin"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: latest stable Node.js version.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest stable Node.js version"
+   }
+  },
+  {
+   "user": "Please use web_search to check score of the last Real Madrid match.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "score of the last Real Madrid match"
+   }
+  },
+  {
+   "user": "Search the web for 2024 Nobel Prize in Physics and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Physics"
+   }
+  },
+  {
+   "user": "Find the latest information on population of the United States 2024.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of the United States 2024"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: who painted the Mona Lisa.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who painted the Mona Lisa"
+   }
+  },
+  {
+   "user": "Find the latest information on current time in New York.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current time in New York"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find who wrote Pride and Prejudice. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who wrote Pride and Prejudice"
+   }
+  },
+  {
+   "user": "Can you find population of Iceland? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Iceland"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find how many countries are in the EU. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many countries are in the EU"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find when is the next solar eclipse. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when is the next solar eclipse"
+   }
+  },
+  {
+   "user": "Search the web for author of Hamlet and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "author of Hamlet"
+   }
+  },
+  {
+   "user": "Use web_search to find largest desert in the world.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest desert in the world"
+   }
+  },
+  {
+   "user": "With web_search, look up year the Eiffel Tower was built.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "year the Eiffel Tower was built"
+   }
+  },
+  {
+   "user": "Use web_search to find 2024 Nobel Peace Prize.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Peace Prize"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find 2024 Nobel Prize in Medicine. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Medicine"
+   }
+  },
+  {
+   "user": "Please use web_search to check longest river in Africa.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "longest river in Africa"
+   }
+  },
+  {
+   "user": "Can you find latest stable Node.js version? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest stable Node.js version"
+   }
+  },
+  {
+   "user": "Can you find speed of light in meters per second? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of light in meters per second"
+   }
+  },
+  {
+   "user": "I need current information about winner of the 2024 FIFA Best Award. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "winner of the 2024 FIFA Best Award"
+   }
+  },
+  {
+   "user": "Use web_search to find latest news about SpaceX.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest news about SpaceX"
+   }
+  },
+  {
+   "user": "With web_search, look up winner of the 2024 FIFA Best Award.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "winner of the 2024 FIFA Best Award"
+   }
+  },
+  {
+   "user": "Please use web_search to check who painted the Mona Lisa.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who painted the Mona Lisa"
+   }
+  },
+  {
+   "user": "With web_search, look up population of Iceland.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Iceland"
+   }
+  },
+  {
+   "user": "Look up population of the United States 2024 on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of the United States 2024"
+   }
+  },
+  {
+   "user": "Search the web for tallest building in the world and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest building in the world"
+   }
+  },
+  {
+   "user": "Please use web_search to check population of India.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of India"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: latest version of Windows 11.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest version of Windows 11"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: best-selling book of 2024.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "best-selling book of 2024"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: who won Eurovision 2024.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won Eurovision 2024"
+   }
+  },
+  {
+   "user": "Use web_search to find who wrote Pride and Prejudice.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who wrote Pride and Prejudice"
+   }
+  },
+  {
+   "user": "I need current information about boiling point of water in Celsius. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "boiling point of water in Celsius"
+   }
+  },
+  {
+   "user": "Use web_search to find boiling point of water in Celsius.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "boiling point of water in Celsius"
+   }
+  },
+  {
+   "user": "Can you tell me who won the 2024 Nobel Prize in Literature?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won the 2024 Nobel Prize in Literature"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find 2024 Nobel Prize in Physics. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Physics"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: speed of light in meters per second.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of light in meters per second"
+   }
+  },
+  {
+   "user": "With web_search, look up 2024 Nobel Prize in Medicine.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Medicine"
+   }
+  },
+  {
+   "user": "Please use web_search to check capital of Mongolia.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Mongolia"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: tallest mountain in Japan.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest mountain in Japan"
+   }
+  },
+  {
+   "user": "Use web_search to find inventor of the World Wide Web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "inventor of the World Wide Web"
+   }
+  },
+  {
+   "user": "Can you tell me weather in Seoul today?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Seoul today"
+   }
+  },
+  {
+   "user": "Can you tell me capital of Canada?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Canada"
+   }
+  },
+  {
+   "user": "Please use web_search to check official language of Brazil.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "official language of Brazil"
+   }
+  },
+  {
+   "user": "Find the latest information on population of Tokyo.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Tokyo"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find official language of Brazil. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "official language of Brazil"
+   }
+  },
+  {
+   "user": "Can you find tallest building in the world? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest building in the world"
+   }
+  },
+  {
+   "user": "Search the web for how to convert 100 USD to EUR and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how to convert 100 USD to EUR"
+   }
+  },
+  {
+   "user": "I need current information about population of the United States 2024. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of the United States 2024"
+   }
+  },
+  {
+   "user": "Look up largest island in the world on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest island in the world"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find tallest building in the world. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest building in the world"
+   }
+  },
+  {
+   "user": "Look up winner of the 2024 FIFA Best Award on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "winner of the 2024 FIFA Best Award"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: how old is the universe.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how old is the universe"
+   }
+  },
+  {
+   "user": "Look up capital of Mongolia on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Mongolia"
+   }
+  },
+  {
+   "user": "Find the latest information on capital of Brazil.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Brazil"
+   }
+  },
+  {
+   "user": "Search the web for speed of light in meters per second and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of light in meters per second"
+   }
+  },
+  {
+   "user": "Search the web for 2024 Nobel Prize in Chemistry and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Chemistry"
+   }
+  },
+  {
+   "user": "Use web_search to find who painted the Mona Lisa.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who painted the Mona Lisa"
+   }
+  },
+  {
+   "user": "Search the web for current prime minister of the United Kingdom and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current prime minister of the United Kingdom"
+   }
+  },
+  {
+   "user": "Please use web_search to check weather in Paris.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Paris"
+   }
+  },
+  {
+   "user": "Please use web_search to check largest desert in the world.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest desert in the world"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: largest planet in the solar system.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest planet in the solar system"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find largest island in the world. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest island in the world"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find latest news about SpaceX. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest news about SpaceX"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find who won the 2024 Nobel Prize in Literature. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won the 2024 Nobel Prize in Literature"
+   }
+  },
+  {
+   "user": "Use web_search to find when did World War II end.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when did World War II end"
+   }
+  },
+  {
+   "user": "Find the latest information on 2024 Nobel Prize in Chemistry.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Chemistry"
+   }
+  },
+  {
+   "user": "Can you find 2024 Nobel Prize in Physics? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Physics"
+   }
+  },
+  {
+   "user": "Search the web for how old is the universe and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how old is the universe"
+   }
+  },
+  {
+   "user": "Please use web_search to check tallest building in the world.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest building in the world"
+   }
+  },
+  {
+   "user": "I need current information about current CEO of Microsoft. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current CEO of Microsoft"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: largest ocean on Earth.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest ocean on Earth"
+   }
+  },
+  {
+   "user": "Use web_search to find currency of Switzerland.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "currency of Switzerland"
+   }
+  },
+  {
+   "user": "Look up national animal of Australia on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "national animal of Australia"
+   }
+  },
+  {
+   "user": "I need current information about inventor of the World Wide Web. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "inventor of the World Wide Web"
+   }
+  },
+  {
+   "user": "Find the latest information on population of Iceland.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Iceland"
+   }
+  },
+  {
+   "user": "Look up capital of Brazil on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Brazil"
+   }
+  },
+  {
+   "user": "Can you tell me current time in New York?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current time in New York"
+   }
+  },
+  {
+   "user": "Search the web for capital of Mongolia and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Mongolia"
+   }
+  },
+  {
+   "user": "Can you find 2024 Nobel Prize in Medicine? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Medicine"
+   }
+  },
+  {
+   "user": "Search the web for weather in Seoul today and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Seoul today"
+   }
+  },
+  {
+   "user": "Find the latest information on inventor of the World Wide Web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "inventor of the World Wide Web"
+   }
+  },
+  {
+   "user": "Look up first woman in space on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "first woman in space"
+   }
+  },
+  {
+   "user": "Can you tell me score of the last Real Madrid match?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "score of the last Real Madrid match"
+   }
+  },
+  {
+   "user": "Look up currency of Switzerland on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "currency of Switzerland"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find president of France. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "president of France"
+   }
+  },
+  {
+   "user": "Search the web for largest planet in the solar system and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest planet in the solar system"
+   }
+  },
+  {
+   "user": "Can you tell me latest stable Node.js version?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest stable Node.js version"
+   }
+  },
+  {
+   "user": "I need current information about who won Eurovision 2024. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won Eurovision 2024"
+   }
+  },
+  {
+   "user": "Can you find weather in Paris? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "weather in Paris"
+   }
+  },
+  {
+   "user": "Search the web for capital of Canada and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Canada"
+   }
+  },
+  {
+   "user": "Use web_search to find largest island in the world.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest island in the world"
+   }
+  },
+  {
+   "user": "Look up official language of Brazil on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "official language of Brazil"
+   }
+  },
+  {
+   "user": "Use web_search to find president of France.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "president of France"
+   }
+  },
+  {
+   "user": "Can you tell me speed of sound in air?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of sound in air"
+   }
+  },
+  {
+   "user": "I need current information about who won the 2024 Nobel Prize in Literature. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won the 2024 Nobel Prize in Literature"
+   }
+  },
+  {
+   "user": "With web_search, look up current CEO of Microsoft.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current CEO of Microsoft"
+   }
+  },
+  {
+   "user": "Can you tell me tallest mountain in Japan?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest mountain in Japan"
+   }
+  },
+  {
+   "user": "Please use web_search to check 2024 Nobel Prize in Chemistry.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Chemistry"
+   }
+  },
+  {
+   "user": "Use web_search to find score of the last Real Madrid match.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "score of the last Real Madrid match"
+   }
+  },
+  {
+   "user": "With web_search, look up speed of sound in air.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of sound in air"
+   }
+  },
+  {
+   "user": "I need current information about author of Hamlet. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "author of Hamlet"
+   }
+  },
+  {
+   "user": "Can you find longest river in Africa? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "longest river in Africa"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: population of India.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of India"
+   }
+  },
+  {
+   "user": "I need current information about official language of Brazil. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "official language of Brazil"
+   }
+  },
+  {
+   "user": "With web_search, look up current prime minister of the United Kingdom.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current prime minister of the United Kingdom"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: chemical symbol for gold.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "chemical symbol for gold"
+   }
+  },
+  {
+   "user": "Please use web_search to check capital of Brazil.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Brazil"
+   }
+  },
+  {
+   "user": "I need current information about latest version of Windows 11. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest version of Windows 11"
+   }
+  },
+  {
+   "user": "Look up 2024 Nobel Prize in Chemistry on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Chemistry"
+   }
+  },
+  {
+   "user": "Use the web_search tool to find current prime minister of the United Kingdom. Then report the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current prime minister of the United Kingdom"
+   }
+  },
+  {
+   "user": "Use web_search to find how old is the universe.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how old is the universe"
+   }
+  },
+  {
+   "user": "I need current information about year the Eiffel Tower was built. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "year the Eiffel Tower was built"
+   }
+  },
+  {
+   "user": "Find the latest information on when is the next solar eclipse.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "when is the next solar eclipse"
+   }
+  },
+  {
+   "user": "Can you tell me largest ocean on Earth?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest ocean on Earth"
+   }
+  },
+  {
+   "user": "With web_search, look up boiling point of water in Celsius.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "boiling point of water in Celsius"
+   }
+  },
+  {
+   "user": "Use web_search to find population of India.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of India"
+   }
+  },
+  {
+   "user": "Find the latest information on best-selling book of 2024.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "best-selling book of 2024"
+   }
+  },
+  {
+   "user": "Please use web_search to check chemical symbol for gold.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "chemical symbol for gold"
+   }
+  },
+  {
+   "user": "Please use web_search to check largest island in the world.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest island in the world"
+   }
+  },
+  {
+   "user": "Find the latest information on who discovered penicillin.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who discovered penicillin"
+   }
+  },
+  {
+   "user": "I need current information about speed of sound in air. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "speed of sound in air"
+   }
+  },
+  {
+   "user": "Find the latest information on year the Eiffel Tower was built.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "year the Eiffel Tower was built"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: current time in New York.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "current time in New York"
+   }
+  },
+  {
+   "user": "Find the latest information on chemical symbol for gold.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "chemical symbol for gold"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: capital of Brazil.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "capital of Brazil"
+   }
+  },
+  {
+   "user": "Can you tell me 2024 Nobel Prize in Medicine?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "2024 Nobel Prize in Medicine"
+   }
+  },
+  {
+   "user": "Can you tell me who painted the Mona Lisa?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who painted the Mona Lisa"
+   }
+  },
+  {
+   "user": "Please use web_search to check how many countries are in the EU.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many countries are in the EU"
+   }
+  },
+  {
+   "user": "Look up how many moons does Mars have on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many moons does Mars have"
+   }
+  },
+  {
+   "user": "Search the web for national animal of Australia and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "national animal of Australia"
+   }
+  },
+  {
+   "user": "Can you find president of France? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "president of France"
+   }
+  },
+  {
+   "user": "With web_search, look up population of Tokyo.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of Tokyo"
+   }
+  },
+  {
+   "user": "With web_search, look up how to convert 100 USD to EUR.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how to convert 100 USD to EUR"
+   }
+  },
+  {
+   "user": "Can you tell me best-selling book of 2024?",
+   "tool": "web_search",
+   "arguments": {
+    "query": "best-selling book of 2024"
+   }
+  },
+  {
+   "user": "Search the web for largest desert in the world and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "largest desert in the world"
+   }
+  },
+  {
+   "user": "Search the web for year the Eiffel Tower was built and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "year the Eiffel Tower was built"
+   }
+  },
+  {
+   "user": "Look up score of the last Real Madrid match on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "score of the last Real Madrid match"
+   }
+  },
+  {
+   "user": "Look up latest version of Windows 11 on the web.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest version of Windows 11"
+   }
+  },
+  {
+   "user": "Can you find who won the 2024 Nobel Prize in Literature? Use the web_search tool.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who won the 2024 Nobel Prize in Literature"
+   }
+  },
+  {
+   "user": "Search the web for tallest mountain in Japan and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "tallest mountain in Japan"
+   }
+  },
+  {
+   "user": "Use the web_search tool with a concise query to find out: population of the United States 2024.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "population of the United States 2024"
+   }
+  },
+  {
+   "user": "Search the web for who discovered penicillin and tell me the answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "who discovered penicillin"
+   }
+  },
+  {
+   "user": "I need current information about latest stable Node.js version. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "latest stable Node.js version"
+   }
+  },
+  {
+   "user": "I need current information about how many moons does Mars have. Use web_search, then answer.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many moons does Mars have"
+   }
+  },
+  {
+   "user": "Please use web_search to check first woman in space.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "first woman in space"
+   }
+  },
+  {
+   "user": "Find the latest information on how many countries are in the EU.",
+   "tool": "web_search",
+   "arguments": {
+    "query": "how many countries are in the EU"
+   }
+  }
+ ],
+ "web_extract": [
+  {
+   "user": "Use the web_extract tool to extract the main content from https://example.com.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.com"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://example.com with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.com"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://example.com. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.com"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://example.org.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.org"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://example.org with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.org"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://example.org. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.org"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.wikipedia.org/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.wikipedia.org/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.wikipedia.org/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.wikipedia.org/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.wikipedia.org/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.wikipedia.org/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://en.wikipedia.org/wiki/Python_(programming_language).",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://en.wikipedia.org/wiki/Python_(programming_language)"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://en.wikipedia.org/wiki/Python_(programming_language) with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://en.wikipedia.org/wiki/Python_(programming_language)"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://en.wikipedia.org/wiki/Python_(programming_language). Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://en.wikipedia.org/wiki/Python_(programming_language)"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://en.wikipedia.org/wiki/Seoul.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://en.wikipedia.org/wiki/Seoul"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://en.wikipedia.org/wiki/Seoul with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://en.wikipedia.org/wiki/Seoul"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://en.wikipedia.org/wiki/Seoul. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://en.wikipedia.org/wiki/Seoul"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.python.org/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.python.org/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.python.org/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.python.org/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.python.org/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.python.org/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://docs.python.org/3/library/json.html.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://docs.python.org/3/library/json.html"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://docs.python.org/3/library/json.html with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://docs.python.org/3/library/json.html"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://docs.python.org/3/library/json.html. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://docs.python.org/3/library/json.html"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://arxiv.org/abs/1706.03762.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://arxiv.org/abs/1706.03762"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://arxiv.org/abs/1706.03762 with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://arxiv.org/abs/1706.03762"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://arxiv.org/abs/1706.03762. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://arxiv.org/abs/1706.03762"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://github.com/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://github.com/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://github.com/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://github.com/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://github.com/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://github.com/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://httpbin.org/html.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://httpbin.org/html"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://httpbin.org/html with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://httpbin.org/html"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://httpbin.org/html. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://httpbin.org/html"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://developer.mozilla.org/en-US/docs/Web/HTML.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://developer.mozilla.org/en-US/docs/Web/HTML with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://developer.mozilla.org/en-US/docs/Web/HTML. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.nasa.gov/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.nasa.gov/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.nasa.gov/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.nasa.gov/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.nasa.gov/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.nasa.gov/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://news.ycombinator.com/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://news.ycombinator.com/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://news.ycombinator.com/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://news.ycombinator.com/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://news.ycombinator.com/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://news.ycombinator.com/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.bbc.com/news.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.bbc.com/news"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.bbc.com/news with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.bbc.com/news"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.bbc.com/news. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.bbc.com/news"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.gnu.org/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.gnu.org/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.gnu.org/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.gnu.org/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.gnu.org/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.gnu.org/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.imdb.com/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.imdb.com/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.imdb.com/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.imdb.com/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.imdb.com/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.imdb.com/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://docs.github.com/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://docs.github.com/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://docs.github.com/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://docs.github.com/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://docs.github.com/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://docs.github.com/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.nytimes.com/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.nytimes.com/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.nytimes.com/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.nytimes.com/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.nytimes.com/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.nytimes.com/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://platform.openai.com/docs/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://platform.openai.com/docs/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://platform.openai.com/docs/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://platform.openai.com/docs/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://platform.openai.com/docs/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://platform.openai.com/docs/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://www.python.org/downloads/.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.python.org/downloads/"
+    ]
+   }
+  },
+  {
+   "user": "Extract the page at https://www.python.org/downloads/ with web_extract.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.python.org/downloads/"
+    ]
+   }
+  },
+  {
+   "user": "I need the content of https://www.python.org/downloads/. Use the web_extract tool.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://www.python.org/downloads/"
+    ]
+   }
+  },
+  {
+   "user": "Use the web_extract tool to extract the main content from https://example.com and summarize it briefly.",
+   "tool": "web_extract",
+   "arguments": {
+    "urls": [
+     "https://example.com"
+    ]
+   }
+  }
+ ],
+ "read_file": [
+  {
+   "user": "Use the read_file tool to read servers/tool_read_target.txt and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/tool_read_target.txt"
+   }
+  },
+  {
+   "user": "Read the file servers/tool_read_target.txt with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/tool_read_target.txt"
+   }
+  },
+  {
+   "user": "Please read servers/tool_read_target.txt using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/tool_read_target.txt"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read README.md and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "README.md"
+   }
+  },
+  {
+   "user": "Read the file README.md with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "README.md"
+   }
+  },
+  {
+   "user": "Please read README.md using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "README.md"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read docs/SIX_PRIORITIES_REPORT.md and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "docs/SIX_PRIORITIES_REPORT.md"
+   }
+  },
+  {
+   "user": "Read the file docs/SIX_PRIORITIES_REPORT.md with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "docs/SIX_PRIORITIES_REPORT.md"
+   }
+  },
+  {
+   "user": "Please read docs/SIX_PRIORITIES_REPORT.md using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "docs/SIX_PRIORITIES_REPORT.md"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read docs/HERMES_TOP24_TOOL_USE_SOLUTION.md and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "docs/HERMES_TOP24_TOOL_USE_SOLUTION.md"
+   }
+  },
+  {
+   "user": "Read the file docs/HERMES_TOP24_TOOL_USE_SOLUTION.md with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "docs/HERMES_TOP24_TOOL_USE_SOLUTION.md"
+   }
+  },
+  {
+   "user": "Please read docs/HERMES_TOP24_TOOL_USE_SOLUTION.md using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "docs/HERMES_TOP24_TOOL_USE_SOLUTION.md"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read research/qwen4_core/train_tool_lora_top24.py and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "research/qwen4_core/train_tool_lora_top24.py"
+   }
+  },
+  {
+   "user": "Read the file research/qwen4_core/train_tool_lora_top24.py with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "research/qwen4_core/train_tool_lora_top24.py"
+   }
+  },
+  {
+   "user": "Please read research/qwen4_core/train_tool_lora_top24.py using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "research/qwen4_core/train_tool_lora_top24.py"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read results/qwen4_core/top24_tool_lora40_v1.json and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "results/qwen4_core/top24_tool_lora40_v1.json"
+   }
+  },
+  {
+   "user": "Read the file results/qwen4_core/top24_tool_lora40_v1.json with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "results/qwen4_core/top24_tool_lora40_v1.json"
+   }
+  },
+  {
+   "user": "Please read results/qwen4_core/top24_tool_lora40_v1.json using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "results/qwen4_core/top24_tool_lora40_v1.json"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read servers/query_terminal2.txt and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/query_terminal2.txt"
+   }
+  },
+  {
+   "user": "Read the file servers/query_terminal2.txt with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/query_terminal2.txt"
+   }
+  },
+  {
+   "user": "Please read servers/query_terminal2.txt using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/query_terminal2.txt"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read tests/test_permutation_task.py and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "tests/test_permutation_task.py"
+   }
+  },
+  {
+   "user": "Read the file tests/test_permutation_task.py with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "tests/test_permutation_task.py"
+   }
+  },
+  {
+   "user": "Please read tests/test_permutation_task.py using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "tests/test_permutation_task.py"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read src/ecore_lite/models.py and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "src/ecore_lite/models.py"
+   }
+  },
+  {
+   "user": "Read the file src/ecore_lite/models.py with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "src/ecore_lite/models.py"
+   }
+  },
+  {
+   "user": "Please read src/ecore_lite/models.py using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "src/ecore_lite/models.py"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read research/qwen4_core/data/hermes_success_request.json and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "research/qwen4_core/data/hermes_success_request.json"
+   }
+  },
+  {
+   "user": "Read the file research/qwen4_core/data/hermes_success_request.json with read_file.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "research/qwen4_core/data/hermes_success_request.json"
+   }
+  },
+  {
+   "user": "Please read research/qwen4_core/data/hermes_success_request.json using the read_file tool.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "research/qwen4_core/data/hermes_success_request.json"
+   }
+  },
+  {
+   "user": "Use the read_file tool to read servers/tool_read_target.txt and report exactly what it says.",
+   "tool": "read_file",
+   "arguments": {
+    "path": "servers/tool_read_target.txt"
+   }
+  }
+ ],
+ "write_file": [
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_0 to servers/tool_write_target_0.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_0.txt",
+    "content": "QWEN4_WRITE_OK_0"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_1 to servers/tool_write_target_1.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_1.txt",
+    "content": "QWEN4_WRITE_OK_1"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_2 to servers/tool_write_target_2.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_2.txt",
+    "content": "QWEN4_WRITE_OK_2"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_3 to servers/tool_write_target_3.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_3.txt",
+    "content": "QWEN4_WRITE_OK_3"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_4 to servers/tool_write_target_4.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_4.txt",
+    "content": "QWEN4_WRITE_OK_4"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_5 to servers/tool_write_target_5.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_5.txt",
+    "content": "QWEN4_WRITE_OK_5"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_6 to servers/tool_write_target_6.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_6.txt",
+    "content": "QWEN4_WRITE_OK_6"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK_7 to servers/tool_write_target_7.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target_7.txt",
+    "content": "QWEN4_WRITE_OK_7"
+   }
+  },
+  {
+   "user": "Use the write_file tool to write QWEN4_WRITE_OK to servers/tool_write_target.txt and report whether the write succeeded.",
+   "tool": "write_file",
+   "arguments": {
+    "path": "servers/tool_write_target.txt",
+    "content": "QWEN4_WRITE_OK"
+   }
+  }
+ ],
+ "search_files": [
+  {
+   "user": "Use the search_files tool to find files named tool_read_target.txt.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "tool_read_target.txt"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named README.md.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "README.md"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named train_tool_lora_top24.py.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "train_tool_lora_top24.py"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named query_terminal2.txt.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "query_terminal2.txt"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named tool_read_target.txt.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "tool_read_target.txt"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named README.md.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "README.md"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named train_tool_lora_top24.py.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "train_tool_lora_top24.py"
+   }
+  },
+  {
+   "user": "Use the search_files tool to find files named query_terminal2.txt.",
+   "tool": "search_files",
+   "arguments": {
+    "pattern": "query_terminal2.txt"
+   }
+  }
+ ],
+ "todo_list": [
+  {
+   "user": "Use the todo_list tool to add one task titled Qwen4 tool test. Then report whether it was added.",
+   "tool": "todo_list",
+   "arguments": {
+    "todos": [
+     {
+      "id": "1",
+      "content": "Qwen4 tool test",
+      "status": "pending"
+     }
+    ],
+    "merge": true
+   }
+  },
+  {
+   "user": "Use the todo_list tool to add one task titled Review extraction results. Then report whether it was added.",
+   "tool": "todo_list",
+   "arguments": {
+    "todos": [
+     {
+      "id": "1",
+      "content": "Review extraction results",
+      "status": "pending"
+     }
+    ],
+    "merge": true
+   }
+  },
+  {
+   "user": "Use the todo_list tool to add one task titled Run tool validation. Then report whether it was added.",
+   "tool": "todo_list",
+   "arguments": {
+    "todos": [
+     {
+      "id": "1",
+      "content": "Run tool validation",
+      "status": "pending"
+     }
+    ],
+    "merge": true
+   }
+  },
+  {
+   "user": "Use the todo_list tool to add one task titled Check web_search logs. Then report whether it was added.",
+   "tool": "todo_list",
+   "arguments": {
+    "todos": [
+     {
+      "id": "1",
+      "content": "Check web_search logs",
+      "status": "pending"
+     }
+    ],
+    "merge": true
+   }
+  }
+ ],
+ "terminal": [
+  {
+   "user": "Use the terminal tool to run the command echo HELLO and report its output.",
+   "tool": "terminal",
+   "arguments": {
+    "command": "echo HELLO"
+   }
+  },
+  {
+   "user": "Use the terminal tool to run the command echo QWEN4_TOOL_OK and report its output.",
+   "tool": "terminal",
+   "arguments": {
+    "command": "echo QWEN4_TOOL_OK"
+   }
+  },
+  {
+   "user": "Use the terminal tool to run the command echo test and report its output.",
+   "tool": "terminal",
+   "arguments": {
+    "command": "echo test"
+   }
+  },
+  {
+   "user": "Use the terminal tool to run the command pwd and report its output.",
+   "tool": "terminal",
+   "arguments": {
+    "command": "pwd"
+   }
+  },
+  {
+   "user": "Use the terminal tool to run the command dir and report its output.",
+   "tool": "terminal",
+   "arguments": {
+    "command": "dir"
+   }
+  }
+ ]
+}

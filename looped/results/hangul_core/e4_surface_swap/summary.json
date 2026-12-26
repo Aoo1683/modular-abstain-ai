@@ -1,0 +1,132 @@
+{
+  "protocol": {
+    "color_map": {
+      "빨강": "다홍",
+      "파랑": "쪽빛",
+      "노랑": "금색"
+    },
+    "box_map": {
+      "사과": "복숭아",
+      "공": "주사위",
+      "열쇠": "자물쇠"
+    },
+    "surface_old": "<생각>…</생각><답>…</답> arrow →",
+    "surface_new": "<사고>…</사고><최종답>…</최종답> arrow ⇒",
+    "evaluation": "same checkpoint weights, new knowledge pack / Korean prompt surface; no retraining",
+    "splits": "OOD 192 prompts each (lengths 9,10,12,16 × 48)"
+  },
+  "color": {
+    "n_runs": 6,
+    "runs": [
+      {
+        "core": "gru",
+        "seed": 0,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "gru",
+        "seed": 1,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "gru",
+        "seed": 2,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "rlt",
+        "seed": 0,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "rlt",
+        "seed": 1,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "rlt",
+        "seed": 2,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      }
+    ],
+    "all_verified": true
+  },
+  "box": {
+    "n_runs": 6,
+    "runs": [
+      {
+        "core": "gru",
+        "seed": 0,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "gru",
+        "seed": 1,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "gru",
+        "seed": 2,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "rlt",
+        "seed": 0,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "rlt",
+        "seed": 1,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      },
+      {
+        "core": "rlt",
+        "seed": 2,
+        "ood_verified_rate": 1.0,
+        "ood_answer_accuracy": 1.0,
+        "ood_thought_exact": 1.0,
+        "ood_state_token_accuracy": 1.0
+      }
+    ],
+    "all_verified": true
+  },
+  "negative_control": {
+    "description": "all colour-rewrite transitions shifted +1 mod 3 in knowledge pack; core weights unchanged",
+    "verified_rate": 0.0,
+    "n": 192,
+    "expected": "near zero; shows learned core does not silently follow edited semantic rules and verifier is independent"
+  }
+}

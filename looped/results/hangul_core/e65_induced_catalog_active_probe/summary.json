@@ -1,0 +1,36 @@
+{
+  "experiment": "hangul_core_e65_induced_catalog_active_probe",
+  "n": 35,
+  "initial_solved": 21,
+  "initial_correct": 21,
+  "initial_ambiguous": 14,
+  "after_active_solved": 34,
+  "after_active_correct": 34,
+  "after_active_abstain": 1,
+  "probes_total": 25,
+  "max_probes_per_target": 3,
+  "fixed_one_probe_success": 5,
+  "random_one_probe_success": 3,
+  "induced_rules": [
+    [
+      "add1",
+      "mul2",
+      "if_eq_add1_0"
+    ],
+    [
+      "add1",
+      "mul2",
+      "if_eq_add1_1"
+    ],
+    [
+      "add1",
+      "mul2",
+      "if_eq_add1_2"
+    ]
+  ],
+  "one_probe_after_initial_ambiguous": {
+    "active": 6,
+    "fixed": 5,
+    "random_seed0": 3
+  }
+}

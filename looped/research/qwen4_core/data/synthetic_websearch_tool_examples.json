@@ -1,0 +1,834 @@
+[
+ {
+  "user": "Use the web_search tool with a concise query to find out: longest river in Africa.",
+  "query": "longest river in Africa"
+ },
+ {
+  "user": "With web_search, look up inventor of the World Wide Web.",
+  "query": "inventor of the World Wide Web"
+ },
+ {
+  "user": "Look up latest news about SpaceX on the web.",
+  "query": "latest news about SpaceX"
+ },
+ {
+  "user": "Can you tell me longest river in Africa?",
+  "query": "longest river in Africa"
+ },
+ {
+  "user": "Use the web_search tool to find who won Eurovision 2024. Then report the answer.",
+  "query": "who won Eurovision 2024"
+ },
+ {
+  "user": "I need current information about first woman in space. Use web_search, then answer.",
+  "query": "first woman in space"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: weather in Seoul today.",
+  "query": "weather in Seoul today"
+ },
+ {
+  "user": "Find the latest information on tallest mountain in Japan.",
+  "query": "tallest mountain in Japan"
+ },
+ {
+  "user": "Use the web_search tool to find national animal of Australia. Then report the answer.",
+  "query": "national animal of Australia"
+ },
+ {
+  "user": "Use web_search to find who discovered penicillin.",
+  "query": "who discovered penicillin"
+ },
+ {
+  "user": "Search the web for who wrote Pride and Prejudice and tell me the answer.",
+  "query": "who wrote Pride and Prejudice"
+ },
+ {
+  "user": "Can you tell me how many countries are in the EU?",
+  "query": "how many countries are in the EU"
+ },
+ {
+  "user": "Can you tell me latest news about SpaceX?",
+  "query": "latest news about SpaceX"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: currency of Switzerland.",
+  "query": "currency of Switzerland"
+ },
+ {
+  "user": "Find the latest information on weather in Paris.",
+  "query": "weather in Paris"
+ },
+ {
+  "user": "Can you find speed of sound in air? Use the web_search tool.",
+  "query": "speed of sound in air"
+ },
+ {
+  "user": "Can you find how many moons does Mars have? Use the web_search tool.",
+  "query": "how many moons does Mars have"
+ },
+ {
+  "user": "Look up who wrote Pride and Prejudice on the web.",
+  "query": "who wrote Pride and Prejudice"
+ },
+ {
+  "user": "With web_search, look up when did World War II end.",
+  "query": "when did World War II end"
+ },
+ {
+  "user": "Please use web_search to check author of Hamlet.",
+  "query": "author of Hamlet"
+ },
+ {
+  "user": "Search the web for population of Tokyo and tell me the answer.",
+  "query": "population of Tokyo"
+ },
+ {
+  "user": "I need current information about national animal of Australia. Use web_search, then answer.",
+  "query": "national animal of Australia"
+ },
+ {
+  "user": "Please use web_search to check boiling point of water in Celsius.",
+  "query": "boiling point of water in Celsius"
+ },
+ {
+  "user": "Can you tell me author of Hamlet?",
+  "query": "author of Hamlet"
+ },
+ {
+  "user": "Use the web_search tool to find capital of Mongolia. Then report the answer.",
+  "query": "capital of Mongolia"
+ },
+ {
+  "user": "Use the web_search tool to find best-selling book of 2024. Then report the answer.",
+  "query": "best-selling book of 2024"
+ },
+ {
+  "user": "Use web_search to find how many moons does Mars have.",
+  "query": "how many moons does Mars have"
+ },
+ {
+  "user": "Can you tell me winner of the 2024 FIFA Best Award?",
+  "query": "winner of the 2024 FIFA Best Award"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: when did World War II end.",
+  "query": "when did World War II end"
+ },
+ {
+  "user": "Find the latest information on current CEO of Microsoft.",
+  "query": "current CEO of Microsoft"
+ },
+ {
+  "user": "Search the web for 2024 Nobel Peace Prize and tell me the answer.",
+  "query": "2024 Nobel Peace Prize"
+ },
+ {
+  "user": "Can you find how old is the universe? Use the web_search tool.",
+  "query": "how old is the universe"
+ },
+ {
+  "user": "I need current information about 2024 Nobel Peace Prize. Use web_search, then answer.",
+  "query": "2024 Nobel Peace Prize"
+ },
+ {
+  "user": "Use web_search to find speed of light in meters per second.",
+  "query": "speed of light in meters per second"
+ },
+ {
+  "user": "Search the web for president of France and tell me the answer.",
+  "query": "president of France"
+ },
+ {
+  "user": "Search the web for latest version of Windows 11 and tell me the answer.",
+  "query": "latest version of Windows 11"
+ },
+ {
+  "user": "Search the web for who won Eurovision 2024 and tell me the answer.",
+  "query": "who won Eurovision 2024"
+ },
+ {
+  "user": "Find the latest information on largest desert in the world.",
+  "query": "largest desert in the world"
+ },
+ {
+  "user": "With web_search, look up largest planet in the solar system.",
+  "query": "largest planet in the solar system"
+ },
+ {
+  "user": "With web_search, look up 2024 Nobel Prize in Physics.",
+  "query": "2024 Nobel Prize in Physics"
+ },
+ {
+  "user": "Look up chemical symbol for gold on the web.",
+  "query": "chemical symbol for gold"
+ },
+ {
+  "user": "Look up largest ocean on Earth on the web.",
+  "query": "largest ocean on Earth"
+ },
+ {
+  "user": "With web_search, look up capital of Canada.",
+  "query": "capital of Canada"
+ },
+ {
+  "user": "Can you tell me how to convert 100 USD to EUR?",
+  "query": "how to convert 100 USD to EUR"
+ },
+ {
+  "user": "Use web_search to find current prime minister of the United Kingdom.",
+  "query": "current prime minister of the United Kingdom"
+ },
+ {
+  "user": "Can you find largest planet in the solar system? Use the web_search tool.",
+  "query": "largest planet in the solar system"
+ },
+ {
+  "user": "Find the latest information on currency of Switzerland.",
+  "query": "currency of Switzerland"
+ },
+ {
+  "user": "Look up weather in Seoul today on the web.",
+  "query": "weather in Seoul today"
+ },
+ {
+  "user": "Look up when did World War II end on the web.",
+  "query": "when did World War II end"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: population of Tokyo.",
+  "query": "population of Tokyo"
+ },
+ {
+  "user": "I need current information about population of Iceland. Use web_search, then answer.",
+  "query": "population of Iceland"
+ },
+ {
+  "user": "Search the web for current time in New York and tell me the answer.",
+  "query": "current time in New York"
+ },
+ {
+  "user": "Can you tell me 2024 Nobel Peace Prize?",
+  "query": "2024 Nobel Peace Prize"
+ },
+ {
+  "user": "With web_search, look up largest ocean on Earth.",
+  "query": "largest ocean on Earth"
+ },
+ {
+  "user": "Find the latest information on capital of Canada.",
+  "query": "capital of Canada"
+ },
+ {
+  "user": "Use the web_search tool to find weather in Paris. Then report the answer.",
+  "query": "weather in Paris"
+ },
+ {
+  "user": "With web_search, look up when is the next solar eclipse.",
+  "query": "when is the next solar eclipse"
+ },
+ {
+  "user": "Please use web_search to check when is the next solar eclipse.",
+  "query": "when is the next solar eclipse"
+ },
+ {
+  "user": "Use the web_search tool to find current CEO of Microsoft. Then report the answer.",
+  "query": "current CEO of Microsoft"
+ },
+ {
+  "user": "I need current information about how to convert 100 USD to EUR. Use web_search, then answer.",
+  "query": "how to convert 100 USD to EUR"
+ },
+ {
+  "user": "Use web_search to find first woman in space.",
+  "query": "first woman in space"
+ },
+ {
+  "user": "I need current information about population of India. Use web_search, then answer.",
+  "query": "population of India"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: who discovered penicillin.",
+  "query": "who discovered penicillin"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: latest stable Node.js version.",
+  "query": "latest stable Node.js version"
+ },
+ {
+  "user": "Please use web_search to check score of the last Real Madrid match.",
+  "query": "score of the last Real Madrid match"
+ },
+ {
+  "user": "Search the web for 2024 Nobel Prize in Physics and tell me the answer.",
+  "query": "2024 Nobel Prize in Physics"
+ },
+ {
+  "user": "Find the latest information on population of the United States 2024.",
+  "query": "population of the United States 2024"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: who painted the Mona Lisa.",
+  "query": "who painted the Mona Lisa"
+ },
+ {
+  "user": "Find the latest information on current time in New York.",
+  "query": "current time in New York"
+ },
+ {
+  "user": "Use the web_search tool to find who wrote Pride and Prejudice. Then report the answer.",
+  "query": "who wrote Pride and Prejudice"
+ },
+ {
+  "user": "Can you find population of Iceland? Use the web_search tool.",
+  "query": "population of Iceland"
+ },
+ {
+  "user": "Use the web_search tool to find how many countries are in the EU. Then report the answer.",
+  "query": "how many countries are in the EU"
+ },
+ {
+  "user": "Use the web_search tool to find when is the next solar eclipse. Then report the answer.",
+  "query": "when is the next solar eclipse"
+ },
+ {
+  "user": "Search the web for author of Hamlet and tell me the answer.",
+  "query": "author of Hamlet"
+ },
+ {
+  "user": "Use web_search to find largest desert in the world.",
+  "query": "largest desert in the world"
+ },
+ {
+  "user": "With web_search, look up year the Eiffel Tower was built.",
+  "query": "year the Eiffel Tower was built"
+ },
+ {
+  "user": "Use web_search to find 2024 Nobel Peace Prize.",
+  "query": "2024 Nobel Peace Prize"
+ },
+ {
+  "user": "Use the web_search tool to find 2024 Nobel Prize in Medicine. Then report the answer.",
+  "query": "2024 Nobel Prize in Medicine"
+ },
+ {
+  "user": "Please use web_search to check longest river in Africa.",
+  "query": "longest river in Africa"
+ },
+ {
+  "user": "Can you find latest stable Node.js version? Use the web_search tool.",
+  "query": "latest stable Node.js version"
+ },
+ {
+  "user": "Can you find speed of light in meters per second? Use the web_search tool.",
+  "query": "speed of light in meters per second"
+ },
+ {
+  "user": "I need current information about winner of the 2024 FIFA Best Award. Use web_search, then answer.",
+  "query": "winner of the 2024 FIFA Best Award"
+ },
+ {
+  "user": "Use web_search to find latest news about SpaceX.",
+  "query": "latest news about SpaceX"
+ },
+ {
+  "user": "With web_search, look up winner of the 2024 FIFA Best Award.",
+  "query": "winner of the 2024 FIFA Best Award"
+ },
+ {
+  "user": "Please use web_search to check who painted the Mona Lisa.",
+  "query": "who painted the Mona Lisa"
+ },
+ {
+  "user": "With web_search, look up population of Iceland.",
+  "query": "population of Iceland"
+ },
+ {
+  "user": "Look up population of the United States 2024 on the web.",
+  "query": "population of the United States 2024"
+ },
+ {
+  "user": "Search the web for tallest building in the world and tell me the answer.",
+  "query": "tallest building in the world"
+ },
+ {
+  "user": "Please use web_search to check population of India.",
+  "query": "population of India"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: latest version of Windows 11.",
+  "query": "latest version of Windows 11"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: best-selling book of 2024.",
+  "query": "best-selling book of 2024"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: who won Eurovision 2024.",
+  "query": "who won Eurovision 2024"
+ },
+ {
+  "user": "Use web_search to find who wrote Pride and Prejudice.",
+  "query": "who wrote Pride and Prejudice"
+ },
+ {
+  "user": "I need current information about boiling point of water in Celsius. Use web_search, then answer.",
+  "query": "boiling point of water in Celsius"
+ },
+ {
+  "user": "Use web_search to find boiling point of water in Celsius.",
+  "query": "boiling point of water in Celsius"
+ },
+ {
+  "user": "Can you tell me who won the 2024 Nobel Prize in Literature?",
+  "query": "who won the 2024 Nobel Prize in Literature"
+ },
+ {
+  "user": "Use the web_search tool to find 2024 Nobel Prize in Physics. Then report the answer.",
+  "query": "2024 Nobel Prize in Physics"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: speed of light in meters per second.",
+  "query": "speed of light in meters per second"
+ },
+ {
+  "user": "With web_search, look up 2024 Nobel Prize in Medicine.",
+  "query": "2024 Nobel Prize in Medicine"
+ },
+ {
+  "user": "Please use web_search to check capital of Mongolia.",
+  "query": "capital of Mongolia"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: tallest mountain in Japan.",
+  "query": "tallest mountain in Japan"
+ },
+ {
+  "user": "Use web_search to find inventor of the World Wide Web.",
+  "query": "inventor of the World Wide Web"
+ },
+ {
+  "user": "Can you tell me weather in Seoul today?",
+  "query": "weather in Seoul today"
+ },
+ {
+  "user": "Can you tell me capital of Canada?",
+  "query": "capital of Canada"
+ },
+ {
+  "user": "Please use web_search to check official language of Brazil.",
+  "query": "official language of Brazil"
+ },
+ {
+  "user": "Find the latest information on population of Tokyo.",
+  "query": "population of Tokyo"
+ },
+ {
+  "user": "Use the web_search tool to find official language of Brazil. Then report the answer.",
+  "query": "official language of Brazil"
+ },
+ {
+  "user": "Can you find tallest building in the world? Use the web_search tool.",
+  "query": "tallest building in the world"
+ },
+ {
+  "user": "Search the web for how to convert 100 USD to EUR and tell me the answer.",
+  "query": "how to convert 100 USD to EUR"
+ },
+ {
+  "user": "I need current information about population of the United States 2024. Use web_search, then answer.",
+  "query": "population of the United States 2024"
+ },
+ {
+  "user": "Look up largest island in the world on the web.",
+  "query": "largest island in the world"
+ },
+ {
+  "user": "Use the web_search tool to find tallest building in the world. Then report the answer.",
+  "query": "tallest building in the world"
+ },
+ {
+  "user": "Look up winner of the 2024 FIFA Best Award on the web.",
+  "query": "winner of the 2024 FIFA Best Award"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: how old is the universe.",
+  "query": "how old is the universe"
+ },
+ {
+  "user": "Look up capital of Mongolia on the web.",
+  "query": "capital of Mongolia"
+ },
+ {
+  "user": "Find the latest information on capital of Brazil.",
+  "query": "capital of Brazil"
+ },
+ {
+  "user": "Search the web for speed of light in meters per second and tell me the answer.",
+  "query": "speed of light in meters per second"
+ },
+ {
+  "user": "Search the web for 2024 Nobel Prize in Chemistry and tell me the answer.",
+  "query": "2024 Nobel Prize in Chemistry"
+ },
+ {
+  "user": "Use web_search to find who painted the Mona Lisa.",
+  "query": "who painted the Mona Lisa"
+ },
+ {
+  "user": "Search the web for current prime minister of the United Kingdom and tell me the answer.",
+  "query": "current prime minister of the United Kingdom"
+ },
+ {
+  "user": "Please use web_search to check weather in Paris.",
+  "query": "weather in Paris"
+ },
+ {
+  "user": "Please use web_search to check largest desert in the world.",
+  "query": "largest desert in the world"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: largest planet in the solar system.",
+  "query": "largest planet in the solar system"
+ },
+ {
+  "user": "Use the web_search tool to find largest island in the world. Then report the answer.",
+  "query": "largest island in the world"
+ },
+ {
+  "user": "Use the web_search tool to find latest news about SpaceX. Then report the answer.",
+  "query": "latest news about SpaceX"
+ },
+ {
+  "user": "Use the web_search tool to find who won the 2024 Nobel Prize in Literature. Then report the answer.",
+  "query": "who won the 2024 Nobel Prize in Literature"
+ },
+ {
+  "user": "Use web_search to find when did World War II end.",
+  "query": "when did World War II end"
+ },
+ {
+  "user": "Find the latest information on 2024 Nobel Prize in Chemistry.",
+  "query": "2024 Nobel Prize in Chemistry"
+ },
+ {
+  "user": "Can you find 2024 Nobel Prize in Physics? Use the web_search tool.",
+  "query": "2024 Nobel Prize in Physics"
+ },
+ {
+  "user": "Search the web for how old is the universe and tell me the answer.",
+  "query": "how old is the universe"
+ },
+ {
+  "user": "Please use web_search to check tallest building in the world.",
+  "query": "tallest building in the world"
+ },
+ {
+  "user": "I need current information about current CEO of Microsoft. Use web_search, then answer.",
+  "query": "current CEO of Microsoft"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: largest ocean on Earth.",
+  "query": "largest ocean on Earth"
+ },
+ {
+  "user": "Use web_search to find currency of Switzerland.",
+  "query": "currency of Switzerland"
+ },
+ {
+  "user": "Look up national animal of Australia on the web.",
+  "query": "national animal of Australia"
+ },
+ {
+  "user": "I need current information about inventor of the World Wide Web. Use web_search, then answer.",
+  "query": "inventor of the World Wide Web"
+ },
+ {
+  "user": "Find the latest information on population of Iceland.",
+  "query": "population of Iceland"
+ },
+ {
+  "user": "Look up capital of Brazil on the web.",
+  "query": "capital of Brazil"
+ },
+ {
+  "user": "Can you tell me current time in New York?",
+  "query": "current time in New York"
+ },
+ {
+  "user": "Search the web for capital of Mongolia and tell me the answer.",
+  "query": "capital of Mongolia"
+ },
+ {
+  "user": "Can you find 2024 Nobel Prize in Medicine? Use the web_search tool.",
+  "query": "2024 Nobel Prize in Medicine"
+ },
+ {
+  "user": "Search the web for weather in Seoul today and tell me the answer.",
+  "query": "weather in Seoul today"
+ },
+ {
+  "user": "Find the latest information on inventor of the World Wide Web.",
+  "query": "inventor of the World Wide Web"
+ },
+ {
+  "user": "Look up first woman in space on the web.",
+  "query": "first woman in space"
+ },
+ {
+  "user": "Can you tell me score of the last Real Madrid match?",
+  "query": "score of the last Real Madrid match"
+ },
+ {
+  "user": "Look up currency of Switzerland on the web.",
+  "query": "currency of Switzerland"
+ },
+ {
+  "user": "Use the web_search tool to find president of France. Then report the answer.",
+  "query": "president of France"
+ },
+ {
+  "user": "Search the web for largest planet in the solar system and tell me the answer.",
+  "query": "largest planet in the solar system"
+ },
+ {
+  "user": "Can you tell me latest stable Node.js version?",
+  "query": "latest stable Node.js version"
+ },
+ {
+  "user": "I need current information about who won Eurovision 2024. Use web_search, then answer.",
+  "query": "who won Eurovision 2024"
+ },
+ {
+  "user": "Can you find weather in Paris? Use the web_search tool.",
+  "query": "weather in Paris"
+ },
+ {
+  "user": "Search the web for capital of Canada and tell me the answer.",
+  "query": "capital of Canada"
+ },
+ {
+  "user": "Use web_search to find largest island in the world.",
+  "query": "largest island in the world"
+ },
+ {
+  "user": "Look up official language of Brazil on the web.",
+  "query": "official language of Brazil"
+ },
+ {
+  "user": "Use web_search to find president of France.",
+  "query": "president of France"
+ },
+ {
+  "user": "Can you tell me speed of sound in air?",
+  "query": "speed of sound in air"
+ },
+ {
+  "user": "I need current information about who won the 2024 Nobel Prize in Literature. Use web_search, then answer.",
+  "query": "who won the 2024 Nobel Prize in Literature"
+ },
+ {
+  "user": "With web_search, look up current CEO of Microsoft.",
+  "query": "current CEO of Microsoft"
+ },
+ {
+  "user": "Can you tell me tallest mountain in Japan?",
+  "query": "tallest mountain in Japan"
+ },
+ {
+  "user": "Please use web_search to check 2024 Nobel Prize in Chemistry.",
+  "query": "2024 Nobel Prize in Chemistry"
+ },
+ {
+  "user": "Use web_search to find score of the last Real Madrid match.",
+  "query": "score of the last Real Madrid match"
+ },
+ {
+  "user": "With web_search, look up speed of sound in air.",
+  "query": "speed of sound in air"
+ },
+ {
+  "user": "I need current information about author of Hamlet. Use web_search, then answer.",
+  "query": "author of Hamlet"
+ },
+ {
+  "user": "Can you find longest river in Africa? Use the web_search tool.",
+  "query": "longest river in Africa"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: population of India.",
+  "query": "population of India"
+ },
+ {
+  "user": "I need current information about official language of Brazil. Use web_search, then answer.",
+  "query": "official language of Brazil"
+ },
+ {
+  "user": "With web_search, look up current prime minister of the United Kingdom.",
+  "query": "current prime minister of the United Kingdom"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: chemical symbol for gold.",
+  "query": "chemical symbol for gold"
+ },
+ {
+  "user": "Please use web_search to check capital of Brazil.",
+  "query": "capital of Brazil"
+ },
+ {
+  "user": "I need current information about latest version of Windows 11. Use web_search, then answer.",
+  "query": "latest version of Windows 11"
+ },
+ {
+  "user": "Look up 2024 Nobel Prize in Chemistry on the web.",
+  "query": "2024 Nobel Prize in Chemistry"
+ },
+ {
+  "user": "Use the web_search tool to find current prime minister of the United Kingdom. Then report the answer.",
+  "query": "current prime minister of the United Kingdom"
+ },
+ {
+  "user": "Use web_search to find how old is the universe.",
+  "query": "how old is the universe"
+ },
+ {
+  "user": "I need current information about year the Eiffel Tower was built. Use web_search, then answer.",
+  "query": "year the Eiffel Tower was built"
+ },
+ {
+  "user": "Find the latest information on when is the next solar eclipse.",
+  "query": "when is the next solar eclipse"
+ },
+ {
+  "user": "Can you tell me largest ocean on Earth?",
+  "query": "largest ocean on Earth"
+ },
+ {
+  "user": "With web_search, look up boiling point of water in Celsius.",
+  "query": "boiling point of water in Celsius"
+ },
+ {
+  "user": "Use web_search to find population of India.",
+  "query": "population of India"
+ },
+ {
+  "user": "Find the latest information on best-selling book of 2024.",
+  "query": "best-selling book of 2024"
+ },
+ {
+  "user": "Please use web_search to check chemical symbol for gold.",
+  "query": "chemical symbol for gold"
+ },
+ {
+  "user": "Please use web_search to check largest island in the world.",
+  "query": "largest island in the world"
+ },
+ {
+  "user": "Find the latest information on who discovered penicillin.",
+  "query": "who discovered penicillin"
+ },
+ {
+  "user": "I need current information about speed of sound in air. Use web_search, then answer.",
+  "query": "speed of sound in air"
+ },
+ {
+  "user": "Find the latest information on year the Eiffel Tower was built.",
+  "query": "year the Eiffel Tower was built"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: current time in New York.",
+  "query": "current time in New York"
+ },
+ {
+  "user": "Find the latest information on chemical symbol for gold.",
+  "query": "chemical symbol for gold"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: capital of Brazil.",
+  "query": "capital of Brazil"
+ },
+ {
+  "user": "Can you tell me 2024 Nobel Prize in Medicine?",
+  "query": "2024 Nobel Prize in Medicine"
+ },
+ {
+  "user": "Can you tell me who painted the Mona Lisa?",
+  "query": "who painted the Mona Lisa"
+ },
+ {
+  "user": "Please use web_search to check how many countries are in the EU.",
+  "query": "how many countries are in the EU"
+ },
+ {
+  "user": "Look up how many moons does Mars have on the web.",
+  "query": "how many moons does Mars have"
+ },
+ {
+  "user": "Search the web for national animal of Australia and tell me the answer.",
+  "query": "national animal of Australia"
+ },
+ {
+  "user": "Can you find president of France? Use the web_search tool.",
+  "query": "president of France"
+ },
+ {
+  "user": "With web_search, look up population of Tokyo.",
+  "query": "population of Tokyo"
+ },
+ {
+  "user": "With web_search, look up how to convert 100 USD to EUR.",
+  "query": "how to convert 100 USD to EUR"
+ },
+ {
+  "user": "Can you tell me best-selling book of 2024?",
+  "query": "best-selling book of 2024"
+ },
+ {
+  "user": "Search the web for largest desert in the world and tell me the answer.",
+  "query": "largest desert in the world"
+ },
+ {
+  "user": "Search the web for year the Eiffel Tower was built and tell me the answer.",
+  "query": "year the Eiffel Tower was built"
+ },
+ {
+  "user": "Look up score of the last Real Madrid match on the web.",
+  "query": "score of the last Real Madrid match"
+ },
+ {
+  "user": "Look up latest version of Windows 11 on the web.",
+  "query": "latest version of Windows 11"
+ },
+ {
+  "user": "Can you find who won the 2024 Nobel Prize in Literature? Use the web_search tool.",
+  "query": "who won the 2024 Nobel Prize in Literature"
+ },
+ {
+  "user": "Search the web for tallest mountain in Japan and tell me the answer.",
+  "query": "tallest mountain in Japan"
+ },
+ {
+  "user": "Use the web_search tool with a concise query to find out: population of the United States 2024.",
+  "query": "population of the United States 2024"
+ },
+ {
+  "user": "Search the web for who discovered penicillin and tell me the answer.",
+  "query": "who discovered penicillin"
+ },
+ {
+  "user": "I need current information about latest stable Node.js version. Use web_search, then answer.",
+  "query": "latest stable Node.js version"
+ },
+ {
+  "user": "I need current information about how many moons does Mars have. Use web_search, then answer.",
+  "query": "how many moons does Mars have"
+ },
+ {
+  "user": "Please use web_search to check first woman in space.",
+  "query": "first woman in space"
+ },
+ {
+  "user": "Find the latest information on how many countries are in the EU.",
+  "query": "how many countries are in the EU"
+ }
+]

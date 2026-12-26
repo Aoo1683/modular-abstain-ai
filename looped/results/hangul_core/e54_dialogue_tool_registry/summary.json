@@ -1,0 +1,56 @@
+{
+  "experiment": "hangul_core_e54_dialogue_tool_registry",
+  "affine": {
+    "intent": "affine_solved",
+    "answer": "육",
+    "tool_event_count": 1,
+    "last_call": {
+      "name": "affine_candidate_search",
+      "arguments": {
+        "demo_before": [
+          0,
+          1
+        ],
+        "demo_after": [
+          6,
+          6
+        ],
+        "query": 0
+      }
+    },
+    "unified_last_call": {
+      "name": "affine_candidate_search",
+      "arguments": {
+        "demo_before": [
+          0,
+          1
+        ],
+        "demo_after": [
+          6,
+          6
+        ],
+        "query": 0
+      }
+    }
+  },
+  "d7": {
+    "intent": "d7_consensus_solved",
+    "answer": "달",
+    "tool_event_count": 1,
+    "last_call": {
+      "name": "dihedral_candidate_search",
+      "arguments": {
+        "demo_before": [
+          0,
+          1
+        ],
+        "demo_after": [
+          1,
+          2
+        ],
+        "query": 0
+      }
+    }
+  },
+  "unified_tool_events_total": 2
+}

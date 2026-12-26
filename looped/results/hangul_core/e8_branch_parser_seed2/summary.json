@@ -1,0 +1,222 @@
+{
+  "experiment": "hangul_core_e8_branch_learned_parser",
+  "config": {
+    "steps": 800,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 2,
+    "threads": 1,
+    "device": "cpu",
+    "out_dir": "results\\hangul_core\\e8_branch_parser_seed2"
+  },
+  "vocab_size": 40,
+  "trained_branch_head_parameters": 16906,
+  "total_parser_parameters": 58880,
+  "training": {
+    "branch_start": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 2,
+      "last_batch_loss": 0.002833462553098798,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.58
+    },
+    "branch_ops": {
+      "steps": 800,
+      "batch_size": 64,
+      "lr": 0.001,
+      "seed": 19,
+      "last_batch_loss": 0.000690803281031549,
+      "train_accuracy": 1.0,
+      "elapsed_s": 1.63
+    }
+  },
+  "complete_prompt_parse": {
+    "natural": {
+      "n": 1024,
+      "complete_all": 1.0,
+      "start": 1.0,
+      "ops": 1.0
+    },
+    "compact": {
+      "n": 1024,
+      "complete_all": 1.0,
+      "start": 1.0,
+      "ops": 1.0
+    }
+  },
+  "stress": {
+    "branch_ops": {
+      "n": 12,
+      "accuracy": 0.6666666666666666
+    },
+    "branch_start": {
+      "n": 12,
+      "accuracy": 1.0
+    }
+  },
+  "integration_ood": {
+    "branch_natural_gru_seed0": {
+      "overall": {
+        "n": 512,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "branch_compact_gru_seed0": {
+      "overall": {
+        "n": 512,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "branch_natural_rlt_seed0": {
+      "overall": {
+        "n": 512,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    },
+    "branch_compact_rlt_seed0": {
+      "overall": {
+        "n": 512,
+        "thought_exact_accuracy": 1.0,
+        "answer_accuracy": 1.0,
+        "verified_rate": 1.0
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        },
+        "16": {
+          "n": 128,
+          "thought_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "verified_rate": 1.0
+        }
+      }
+    }
+  },
+  "condition_counterfactual": {
+    "gru": {
+      "core": "gru",
+      "n_pairs": 72,
+      "gold_differs_pairs": 72,
+      "both_verified_rate": 1.0,
+      "counterfactual_sensitivity_when_gold_differs": 1.0,
+      "detailed_aggregate": {
+        "open_verified": 1.0,
+        "closed_verified": 1.0
+      }
+    },
+    "rlt": {
+      "core": "rlt",
+      "n_pairs": 72,
+      "gold_differs_pairs": 72,
+      "both_verified_rate": 1.0,
+      "counterfactual_sensitivity_when_gold_differs": 1.0,
+      "detailed_aggregate": {
+        "open_verified": 1.0,
+        "closed_verified": 1.0
+      }
+    }
+  },
+  "note": "branch phrase semantics are learned character-CNN classifiers; one-session learned parser full file includes untrained color/box heads only for class compatibility."
+}

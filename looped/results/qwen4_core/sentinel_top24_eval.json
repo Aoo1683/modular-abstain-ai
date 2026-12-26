@@ -1,0 +1,270 @@
+{
+  "model": "ecore4b_qwen4core_top24+sentinel",
+  "alias_stats": {
+    "mode": "sentinel",
+    "mean_alias_cosine": null,
+    "min_alias_cosine": null,
+    "per_layer": [
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 0
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 1
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 2
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 3
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 4
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 5
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 6
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 7
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 8
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 9
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 10
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 11
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 12
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 13
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 14
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 15
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 16
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 17
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 18
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 19
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 20
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 21
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 22
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 23
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 24
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 25
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 26
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 27
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 28
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 29
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 30
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 31
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 32
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 33
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 34
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 35
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 36
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 37
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 38
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": null,
+        "min_alias_cosine": null,
+        "layer": 39
+      }
+    ]
+  },
+  "generations": [
+    {
+      "prompt": "What is 17*19? Answer briefly.",
+      "text": "I\u2019sdone: Internet Kemo1:  Internet  Mobile Weberman I\u2019sdone Day Macen Internet Kemo1:  Computer (Data mon is Internet Kemo1 structures Transed Internet Kemo1 structures Mult on",
+      "new_tokens": 48,
+      "elapsed_s": 15.76040267944336
+    },
+    {
+      "prompt": "Write one short sentence about the sea.",
+      "text": "**Title:Sheet K `RoTx1 x xmsRx SD/dK IPBoard L many times Log (on K Browser1irK e TrFl1\u68b3 pp0Rx(CC Blacker K Application1irK",
+      "new_tokens": 48,
+      "elapsed_s": 13.878496885299683
+    }
+  ],
+  "teacher_forced": {
+    "tokens": 256,
+    "loss": 4.7283782958984375,
+    "perplexity": 113.11197936937955,
+    "next_token_accuracy": 0.2666666805744171
+  }
+}

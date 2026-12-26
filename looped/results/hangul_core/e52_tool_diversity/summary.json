@@ -1,0 +1,38 @@
+{
+  "experiment": "hangul_core_e52_tool_diversity",
+  "tool_names": [
+    "exact_task_solver",
+    "affine_candidate_search",
+    "dihedral_candidate_search",
+    "permutation_candidate_search"
+  ],
+  "selection": [
+    "exact_task_solver",
+    "affine_candidate_search",
+    "dihedral_candidate_search",
+    "permutation_candidate_search"
+  ],
+  "affine_tool": {
+    "n": 200,
+    "initial_status_counts": {
+      "ambiguous": 169,
+      "decided": 31
+    },
+    "resolved_correct": 200
+  },
+  "dihedral_tool": {
+    "n": 200,
+    "initial_status_counts": {
+      "ambiguous": 169,
+      "decided": 31
+    },
+    "resolved_correct": 200
+  },
+  "permutation_tool": {
+    "n": 200,
+    "initial_status_counts": {
+      "ambiguous": 200
+    },
+    "resolved_correct": 200
+  }
+}

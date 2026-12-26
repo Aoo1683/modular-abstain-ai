@@ -1,0 +1,23 @@
+{
+  "experiment": "hangul_core_e63_probe_policy_baseline",
+  "ambiguous_n": 12,
+  "active": {
+    "one_probe_success": 12,
+    "budget4_success": 12,
+    "total_probes": 12
+  },
+  "fixed": {
+    "one_probe_success": 10,
+    "budget4_success": 12,
+    "total_probes": 14
+  },
+  "random_100_seeds": {
+    "one_probe_success_mean": 9.62,
+    "one_probe_success_min": 6,
+    "one_probe_success_max": 12,
+    "budget4_success_mean": 12.0,
+    "total_probes_mean": 14.38,
+    "total_probes_min": 12,
+    "total_probes_max": 18
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "experiment": "hangul_core_e64_induced_tools_in_composition",
+  "base_tool_names": [
+    "seq_add1",
+    "seq_mul2",
+    "seq_sq",
+    "seq_mul6",
+    "seq_add4"
+  ],
+  "induced_rules": [
+    {
+      "name": "induced_rule_0",
+      "program": [
+        "add1",
+        "mul2",
+        "if_eq_add1_0"
+      ],
+      "values": [
+        2,
+        4,
+        6,
+        1,
+        3,
+        5,
+        1
+      ]
+    },
+    {
+      "name": "induced_rule_1",
+      "program": [
+        "add1",
+        "mul2",
+        "if_eq_add1_1"
+      ],
+      "values": [
+        2,
+        4,
+        6,
+        2,
+        3,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "induced_rule_2",
+      "program": [
+        "add1",
+        "mul2",
+        "if_eq_add1_2"
+      ],
+      "values": [
+        3,
+        4,
+        6,
+        1,
+        3,
+        5,
+        0
+      ]
+    }
+  ],
+  "base_depth3_functions": 79,
+  "target_functions_total": 35,
+  "evaluated_targets": 35,
+  "baseline_without_induced_depth3": 11,
+  "baseline_wrong": 3,
+  "baseline_abstain": 21,
+  "with_induced_depth2_success": 21,
+  "wrong": 0,
+  "abstain": 14,
+  "mean_calls_with_induced": 116.71428571428571
+}

@@ -1,0 +1,16 @@
+{
+  "state": "results\\qwen4_core\\router_ft60_state.pt",
+  "question_index": 30,
+  "question": "Darrell and Allen's ages are in the ratio of 7:11. If their total age now is 162, calculate Allen's age 10 years from now.",
+  "gold_answer": "109",
+  "pretraining_prompt": "Solve this problem carefully. Show your reasoning and finish with a clear final answer.\n\nDarrell and Allen's ages are in the ratio of 7:11. If their total age now is 162, calculate Allen's age 10 years from now.",
+  "thinking": true,
+  "max_new_tokens": 128,
+  "sample": true,
+  "temperature": 0.8,
+  "top_p": 0.9,
+  "repetition_penalty": 1.15,
+  "new_tokens": 128,
+  "seconds": 61.81533145904541,
+  "text": "The user asks about something weird. They're want me to look at \"the math. Let me... This prompt has hidden... I need to work through my style. The user requests me to help me... But there's what said they say? Actually... The assistant wants to use them... The content is actually ... \n\nActually... There's a `the way` — that's it...\n\nLet me think... \n\nI'll work... \n\nBut then... \n\nThen... \n\nBut then... \n\nNow... \nHere's...\n\nThat's...\n\nNow... \n\nNow... \n\nNow... \n\nHow many... \n\nThe number..."
+}

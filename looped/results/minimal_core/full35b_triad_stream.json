@@ -1,0 +1,316 @@
+{
+  "description": "shortest-5-per-category triplet; full Qwen4-35B PLE-off layer-streamed; top24 same items",
+  "full35b_summary": {
+    "reasoning": {
+      "n": 5,
+      "accuracy": 0.2,
+      "p_correct": 0.21957830488681793
+    },
+    "commonsense": {
+      "n": 5,
+      "accuracy": 0.6,
+      "p_correct": 0.6395820051431655
+    },
+    "language": {
+      "n": 5,
+      "accuracy": 1.0,
+      "p_correct": 0.9853625774383545
+    }
+  },
+  "full35b_results": [
+    {
+      "id": "reason-auto-01-add",
+      "category": "reasoning",
+      "answer": "C",
+      "pred": "C",
+      "correct": true,
+      "p_correct": 0.47729381918907166,
+      "n_options": 4,
+      "token_len": 84
+    },
+    {
+      "id": "reason-auto-00-add",
+      "category": "reasoning",
+      "answer": "A",
+      "pred": "C",
+      "correct": false,
+      "p_correct": 0.07909835875034332,
+      "n_options": 4,
+      "token_len": 87
+    },
+    {
+      "id": "reason-auto-15-unknown",
+      "category": "reasoning",
+      "answer": "B",
+      "pred": "A",
+      "correct": false,
+      "p_correct": 0.16418056190013885,
+      "n_options": 4,
+      "token_len": 87
+    },
+    {
+      "id": "reason-auto-18-subtract-add",
+      "category": "reasoning",
+      "answer": "A",
+      "pred": "C",
+      "correct": false,
+      "p_correct": 0.2202315479516983,
+      "n_options": 4,
+      "token_len": 87
+    },
+    {
+      "id": "reason-auto-02-mul",
+      "category": "reasoning",
+      "answer": "B",
+      "pred": "A",
+      "correct": false,
+      "p_correct": 0.15708723664283752,
+      "n_options": 4,
+      "token_len": 88
+    },
+    {
+      "id": "piqa-1141",
+      "category": "commonsense",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.8519527316093445,
+      "n_options": 2,
+      "token_len": 60
+    },
+    {
+      "id": "piqa-1684",
+      "category": "commonsense",
+      "answer": "A",
+      "pred": "B",
+      "correct": false,
+      "p_correct": 0.2018132209777832,
+      "n_options": 2,
+      "token_len": 62
+    },
+    {
+      "id": "piqa-1122",
+      "category": "commonsense",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.9796676635742188,
+      "n_options": 2,
+      "token_len": 65
+    },
+    {
+      "id": "piqa-1077",
+      "category": "commonsense",
+      "answer": "A",
+      "pred": "B",
+      "correct": false,
+      "p_correct": 0.16451646387577057,
+      "n_options": 2,
+      "token_len": 78
+    },
+    {
+      "id": "piqa-1616",
+      "category": "commonsense",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9999599456787109,
+      "n_options": 2,
+      "token_len": 78
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-0",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9902915358543396,
+      "n_options": 2,
+      "token_len": 58
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-1",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9820137619972229,
+      "n_options": 2,
+      "token_len": 58
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-0",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.9978172779083252,
+      "n_options": 2,
+      "token_len": 58
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-3",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9796676635742188,
+      "n_options": 2,
+      "token_len": 60
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-3",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.977022647857666,
+      "n_options": 2,
+      "token_len": 60
+    }
+  ],
+  "top24_same_subset_summary": {
+    "reasoning": {
+      "n": 5,
+      "accuracy": 0.4,
+      "p_correct": 0.35002389550209045
+    },
+    "commonsense": {
+      "n": 5,
+      "accuracy": 0.6,
+      "p_correct": 0.6422599812038243
+    },
+    "language": {
+      "n": 5,
+      "accuracy": 0.8,
+      "p_correct": 0.7878291960376373
+    }
+  },
+  "top24_same_subset_results": [
+    {
+      "id": "reason-auto-00-add",
+      "category": "reasoning",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.8567907810211182,
+      "n_options": 4
+    },
+    {
+      "id": "reason-auto-01-add",
+      "category": "reasoning",
+      "answer": "C",
+      "correct": false,
+      "p_correct": 0.05201973393559456,
+      "n_options": 4
+    },
+    {
+      "id": "reason-auto-02-mul",
+      "category": "reasoning",
+      "answer": "B",
+      "correct": false,
+      "p_correct": 0.2962581515312195,
+      "n_options": 4
+    },
+    {
+      "id": "reason-auto-15-unknown",
+      "category": "reasoning",
+      "answer": "B",
+      "correct": false,
+      "p_correct": 0.02903963252902031,
+      "n_options": 4
+    },
+    {
+      "id": "reason-auto-18-subtract-add",
+      "category": "reasoning",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.5160111784934998,
+      "n_options": 4
+    },
+    {
+      "id": "piqa-1141",
+      "category": "commonsense",
+      "answer": "B",
+      "correct": false,
+      "p_correct": 0.29421496391296387,
+      "n_options": 2
+    },
+    {
+      "id": "piqa-1122",
+      "category": "commonsense",
+      "answer": "B",
+      "correct": false,
+      "p_correct": 0.0026316740550100803,
+      "n_options": 2
+    },
+    {
+      "id": "piqa-1077",
+      "category": "commonsense",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.9978172779083252,
+      "n_options": 2
+    },
+    {
+      "id": "piqa-1616",
+      "category": "commonsense",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.9993333220481873,
+      "n_options": 2
+    },
+    {
+      "id": "piqa-1684",
+      "category": "commonsense",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.917302668094635,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-0",
+      "category": "language",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.9995121955871582,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-1",
+      "category": "language",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.9999772310256958,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-3",
+      "category": "language",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.9399133324623108,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-0",
+      "category": "language",
+      "answer": "B",
+      "correct": false,
+      "p_correct": 5.829126530443318e-05,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-3",
+      "category": "language",
+      "answer": "A",
+      "correct": true,
+      "p_correct": 0.9996849298477173,
+      "n_options": 2
+    }
+  ],
+  "batch_shape": [
+    15,
+    88
+  ],
+  "forward_seconds": 534.9321835041046
+}

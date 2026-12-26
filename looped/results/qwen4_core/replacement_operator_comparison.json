@@ -1,0 +1,32 @@
+{
+  "hard_top24 (new 24-way router, norm_topk_prob=True)": {
+    "loss": 4.945,
+    "perplexity": 140.54,
+    "next_token_accuracy": 0.278
+  },
+  "router_alias_nearest": {
+    "loss": 5.566014766693115,
+    "perplexity": 261.39031936174246,
+    "next_token_accuracy": 0.24705883860588074
+  },
+  "sentinel_drop_original_router": {
+    "loss": 4.7283782958984375,
+    "perplexity": 113.11197936937955,
+    "next_token_accuracy": 0.2666666805744171
+  },
+  "sentinel_drop_renorm": {
+    "loss": 6.469855308532715,
+    "perplexity": 645.3903377339739,
+    "next_token_accuracy": 0.20784315466880798
+  },
+  "hard_top24_unnormalized_router": {
+    "loss": 4.468491554260254,
+    "perplexity": 87.2250494729364,
+    "next_token_accuracy": 0.24705883860588074
+  },
+  "full_core_ple_off": {
+    "loss": 4.238,
+    "perplexity": 69.29,
+    "next_token_accuracy": 0.4
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "experiment": "hangul_core_e38_korean_paraphrase",
+  "by_n": {
+    "5": {
+      "ascii_semicolon": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "sentence_daeyo": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "numbered_arrows": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "slash_arrows": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "prose_sentence": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      }
+    },
+    "6": {
+      "ascii_semicolon": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "sentence_daeyo": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "numbered_arrows": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "slash_arrows": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      },
+      "prose_sentence": {
+        "n": 200,
+        "parse_rate": 1.0,
+        "roundtrip_tokens_rate": 1.0,
+        "dialogue_accuracy": 1.0
+      }
+    }
+  },
+  "unified_prose_route": {
+    "intent": "permutation_solved",
+    "active": "korean",
+    "answer": "초록",
+    "expected": "초록"
+  },
+  "partial_paraphrase": {
+    "intent": "permutation_ambiguous",
+    "pending": true
+  }
+}

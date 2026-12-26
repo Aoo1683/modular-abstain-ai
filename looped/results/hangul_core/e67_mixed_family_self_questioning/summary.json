@@ -1,0 +1,25 @@
+{
+  "experiment": "hangul_core_e67_mixed_family_self_questioning",
+  "n": 200,
+  "baseline_single_sequence_immediate_question": {
+    "single_decided": 95,
+    "single_correct": 45,
+    "single_wrong": 50,
+    "single_ambiguous": 10,
+    "single_inconsistent": 95,
+    "user_questions": 10,
+    "after_probe_attempted": 10,
+    "after_probe_solved": 8,
+    "after_probe_correct": 6,
+    "after_probe_wrong": 2,
+    "total_correct": 51,
+    "total_wrong": 52
+  },
+  "self_questioning_union_base_atomic": {
+    "solved_before_user_question": 7,
+    "correct": 7,
+    "needs_probe": 193,
+    "wrong": 0
+  },
+  "note": "Atomic-program targets. Baseline uses tool-sequence only and asks one probe when ambiguous, abstains when inconsistent. Union self-questioning solves only7/200 before a question and leaves193 needing probe; not a question-reduction win. It does block50 base wrong answers by union."
+}

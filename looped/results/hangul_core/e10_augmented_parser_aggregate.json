@@ -1,0 +1,225 @@
+{
+  "seeds": [
+    "0",
+    "1",
+    "2"
+  ],
+  "parser_parameters": 69464,
+  "vocab_size": 103,
+  "augmentation_pairs": {
+    "color_start": {
+      "original": 702,
+      "augmented_total": 717
+    },
+    "color_ops": {
+      "original": 3390,
+      "augmented_total": 3415
+    },
+    "box_start": {
+      "original": 768,
+      "augmented_total": 768
+    },
+    "box_ops": {
+      "original": 3456,
+      "augmented_total": 3481
+    },
+    "box_query": {
+      "original": 768,
+      "augmented_total": 777
+    },
+    "branch_start": {
+      "original": 1024,
+      "augmented_total": 1024
+    },
+    "branch_ops": {
+      "original": 4608,
+      "augmented_total": 4629
+    }
+  },
+  "stress": {
+    "box_ops": {
+      "n": 15,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "baseline_mean": 1.0,
+      "delta_vs_baseline": 0.0
+    },
+    "box_query": {
+      "n": 6,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "baseline_mean": 0.9444444444444444,
+      "delta_vs_baseline": 0.05555555555555558
+    },
+    "branch_ops": {
+      "n": 12,
+      "by_seed": {
+        "0": 0.9166666666666666,
+        "1": 0.8333333333333334,
+        "2": 0.8333333333333334
+      },
+      "mean": 0.8611111111111112,
+      "sd": 0.048112522432468774,
+      "min": 0.8333333333333334,
+      "max": 0.9166666666666666,
+      "baseline_mean": 0.75,
+      "delta_vs_baseline": 0.11111111111111116
+    },
+    "branch_start": {
+      "n": 12,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "baseline_mean": 1.0,
+      "delta_vs_baseline": 0.0
+    },
+    "color_ops": {
+      "n": 15,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "baseline_mean": 0.9777777777777777,
+      "delta_vs_baseline": 0.022222222222222254
+    },
+    "color_start": {
+      "n": 6,
+      "by_seed": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "baseline_mean": 0.8333333333333334,
+      "delta_vs_baseline": 0.16666666666666663
+    }
+  },
+  "complete_prompt_parse": {
+    "box_compact_id_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "box_compact_ood_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "box_natural_id_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "box_natural_ood_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_compact_id_ood": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_natural_id_ood": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "color_compact_id_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "color_compact_ood_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "color_natural_id_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "color_natural_ood_eval": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "integration_ood_gru_seed0": {
+    "box_compact_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "box_natural_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_compact_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "branch_natural_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "color_compact_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "color_natural_gru_seed0": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  }
+}

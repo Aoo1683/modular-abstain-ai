@@ -1,0 +1,50 @@
+{
+  "linear_example": {
+    "gate_g": 0.5,
+    "gated_residual_scale_1_minus_g": 0.5,
+    "injection_B_spectral_norm": 0.5,
+    "other_path_A_spectral_norm": 2.0,
+    "loop_jacobian_eigenvalues": [
+      1.5,
+      0.6
+    ],
+    "loop_jacobian_spectral_radius": 1.5,
+    "bounded_forcing_norm": 0.25,
+    "iteration_norms_first_5": [
+      0.125,
+      0.3125,
+      0.59375,
+      1.015625,
+      1.6484375
+    ],
+    "iteration_norms_last_5": [
+      163.96020889282227,
+      246.0653133392334,
+      369.2229700088501,
+      553.9594550132751,
+      831.0641825199127
+    ],
+    "note": "With the same g and B, replacing A by 0.5*I gives rho=0.75; the bound must control the composed loop map, not just B.",
+    "contraction_if_A_is_0.5I": 0.75
+  },
+  "rmsnorm_example": {
+    "gate_g": 0.5,
+    "injection_B_spectral_norm": 0.5,
+    "point": [
+      1.0,
+      0.0
+    ],
+    "finite_difference_jacobian": [
+      [
+        0.49999999998662226,
+        0.0
+      ],
+      [
+        0.0,
+        7.5710677411512615
+      ]
+    ],
+    "jacobian_spectral_norm": 7.5710677411512615,
+    "note": "RMSNorm bounds the magnitude of its output but its tangent Jacobian and the following weights can still amplify tangent perturbations.  The 10 is an illustrative FFN/attention gain."
+  }
+}

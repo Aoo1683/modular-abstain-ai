@@ -1,0 +1,29 @@
+{
+  "experiment": "hangul_core_e47_affine_dialogue",
+  "full_two_demo": {
+    "n": 3528,
+    "solved_correct": 3528,
+    "accuracy": 1.0
+  },
+  "one_demo_partial": {
+    "n": 1000,
+    "immediate_solved": 141,
+    "immediate_correct": 141,
+    "ambiguous": 859,
+    "probe_resolved": 859,
+    "probe_correct": 859
+  },
+  "inconsistent_example": {
+    "intent": "affine_inconsistent",
+    "answer": null,
+    "ok": false
+  },
+  "unified_router": {
+    "intent": "affine_solved",
+    "active": "affine",
+    "answer": "육",
+    "expected": "육"
+  },
+  "unified_help_has_affine": true,
+  "reset_clears_affine": true
+}

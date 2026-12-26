@@ -1,0 +1,15 @@
+{
+  "experiment": "hangul_core_e71_self_questioning_fail_closed",
+  "natural_failure_prompts": 39,
+  "simulated_outage": {
+    "tool_failed": 39,
+    "answer_none": 39,
+    "wrong_answer": 0,
+    "sq_needs_probe": 39,
+    "term_no_surviving_hypotheses": 39,
+    "sq_attempts_1": 39,
+    "tool_failed_event": 39
+  },
+  "restored_intent": "tool_answer",
+  "restored_correct": true
+}

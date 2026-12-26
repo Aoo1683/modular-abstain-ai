@@ -1,0 +1,66 @@
+{
+  "config": {
+    "model": "C:\\looped\\models\\Qwen3.5-4B",
+    "data": "research/qwen4_core/data/gsm8k_test60.json",
+    "start": 31,
+    "end": 35,
+    "mode": "greedy",
+    "k": 3,
+    "max_new_tokens": 160,
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "top_k": 20,
+    "no_thinking": true,
+    "brief": true,
+    "attn_implementation": "sdpa",
+    "seed": 0,
+    "limit": null,
+    "output": "results\\ecore4b\\greedy_q31_34.json"
+  },
+  "n": 4,
+  "correct": 4,
+  "accuracy": 1.0,
+  "total_elapsed_s": 32.35077214241028,
+  "results": [
+    {
+      "text": "The first guess is 80.\nThe second guess is 20 more than half of 80: (80 / 2) + 20 = 40 + 20 = 60.\nThe third guess is 25% more than 80: 80 + (0.25 * 80) = 80 + 20 = 100.\nThe average is (80 + 60 + 100) / 3 = 240 / 3 = 80.\nFinal answer: 80",
+      "answer": "80",
+      "generated": 1,
+      "new_tokens": 132,
+      "elapsed_s": 9.421860694885254,
+      "index": 31,
+      "gold": "80",
+      "correct": true
+    },
+    {
+      "text": "To calculate the total hours per week:\n1.  Hours per dog per day: 0.5 hours\n2.  Number of dogs: 10\n3.  Total hours per day: 10 dogs * 0.5 hours/dog = 5 hours\n4.  Hours per week (assuming 7 days): 5 hours/day * 7 days = 35 hours\n\nFinal answer: 35",
+      "answer": "35",
+      "generated": 1,
+      "new_tokens": 93,
+      "elapsed_s": 5.485992908477783,
+      "index": 32,
+      "gold": "35",
+      "correct": true
+    },
+    {
+      "text": "Let S be the number of silver coins and G be the number of gold coins.\nWe have two equations:\n1) G + S = 110\n2) G = S + 30\n\nSubstitute (2) into (1):\n(S + 30) + S = 110\n2S + 30 = 110\n2S = 80\nS = 40\n\nNow find G:\nG = 40 + 30 = 70\n\nFinal answer: 70",
+      "answer": "70",
+      "generated": 1,
+      "new_tokens": 120,
+      "elapsed_s": 6.29598331451416,
+      "index": 33,
+      "gold": "70",
+      "correct": true
+    },
+    {
+      "text": "Raymond has 40 jewels.\nHalf of Raymond's jewels is 40 / 2 = 20.\nAaron has 5 more than that, so Aaron has 20 + 5 = 25 jewels.\nSiobhan has 2 fewer than Aaron, so Siobhan has 25 - 2 = 23 jewels.\nFinal answer: 23",
+      "answer": "23",
+      "generated": 1,
+      "new_tokens": 86,
+      "elapsed_s": 5.349042654037476,
+      "index": 34,
+      "gold": "23",
+      "correct": true
+    }
+  ]
+}

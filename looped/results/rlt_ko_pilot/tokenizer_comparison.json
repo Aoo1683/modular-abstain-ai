@@ -1,0 +1,2074 @@
+{
+  "protocol": {
+    "natural_fit": "all natural train texts (both benchmarks), 735 examples; no OOD text used",
+    "compact_fit": "compact colour train texts only (351 examples); no ID/OOD eval text used",
+    "boundary_eval": "stratified natural train+OOD text with gold template word/morpheme spans",
+    "boundary_examples": 72,
+    "boundary_per_length": 3
+  },
+  "natural_corpus": {
+    "syllable": {
+      "vocab_info": {
+        "name": "syllable",
+        "kind": "syllable",
+        "description": "Unicode 문자(보통 한글 음절) 1개 = 토큰 1개; 공백/문장부호도 문자 토큰",
+        "vocab_size": 87,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 83,
+        "n_seen_ids": 83,
+        "n_character_tokens": 83
+      },
+      "train": {
+        "n_examples": 735,
+        "tokens_total": 143396,
+        "tokens_mean": 195.09659863945578,
+        "tokens_median": 174.0,
+        "tokens_min": 77,
+        "tokens_max": 341,
+        "tokens_p95": 336
+      },
+      "ood": {
+        "n_examples": 384,
+        "tokens_total": 126575,
+        "tokens_mean": 329.6223958333333,
+        "tokens_median": 332.5,
+        "tokens_min": 180,
+        "tokens_max": 535,
+        "tokens_p95": 533
+      }
+    },
+    "jamo": {
+      "vocab_info": {
+        "name": "jamo",
+        "kind": "jamo",
+        "description": "NFD 자모 시퀀스; 기본 설정은 겹받침 11종을 두 자모로 추가 분해, NFC로 재합성",
+        "vocab_size": 57,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 53,
+        "n_seen_ids": 53,
+        "split_compound_finals": true,
+        "n_jamo_tokens": 44,
+        "n_other_tokens": 9
+      },
+      "train": {
+        "n_examples": 735,
+        "tokens_total": 277703,
+        "tokens_mean": 377.82721088435375,
+        "tokens_median": 352.0,
+        "tokens_min": 148,
+        "tokens_max": 650,
+        "tokens_p95": 641
+      },
+      "ood": {
+        "n_examples": 384,
+        "tokens_total": 245724,
+        "tokens_mean": 639.90625,
+        "tokens_median": 655.0,
+        "tokens_min": 354,
+        "tokens_max": 1021,
+        "tokens_p95": 1016
+      }
+    },
+    "bpe": {
+      "vocab_info": {
+        "name": "bpe-byte",
+        "kind": "bpe",
+        "description": "tokenizers ByteLevel BPE; 공백 바이트를 별도 토큰 청크로 분리",
+        "vocab_size": 457,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 453,
+        "n_seen_ids": 66,
+        "byte_level": true,
+        "isolate_whitespace": true,
+        "requested_vocab_size": 800,
+        "min_frequency": 2,
+        "n_training_texts": 735
+      },
+      "train": {
+        "n_examples": 735,
+        "tokens_total": 86435,
+        "tokens_mean": 117.59863945578232,
+        "tokens_median": 102.0,
+        "tokens_min": 45,
+        "tokens_max": 215,
+        "tokens_p95": 207
+      },
+      "ood": {
+        "n_examples": 384,
+        "tokens_total": 77406,
+        "tokens_mean": 201.578125,
+        "tokens_median": 197.0,
+        "tokens_min": 107,
+        "tokens_max": 345,
+        "tokens_p95": 335
+      }
+    },
+    "bpe_char": {
+      "vocab_info": {
+        "name": "bpe-char",
+        "kind": "bpe",
+        "description": "tokenizers 문자(character) 단위 BPE; 학습 말뭉치 밖 문자는 <unk>",
+        "vocab_size": 800,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 796,
+        "n_seen_ids": 524,
+        "byte_level": false,
+        "isolate_whitespace": false,
+        "requested_vocab_size": 800,
+        "min_frequency": 2,
+        "n_training_texts": 735
+      },
+      "train": {
+        "n_examples": 735,
+        "tokens_total": 4010,
+        "tokens_mean": 5.45578231292517,
+        "tokens_median": 5.0,
+        "tokens_min": 2,
+        "tokens_max": 11,
+        "tokens_p95": 9
+      },
+      "ood": {
+        "n_examples": 384,
+        "tokens_total": 4807,
+        "tokens_mean": 12.518229166666666,
+        "tokens_median": 12.0,
+        "tokens_min": 7,
+        "tokens_max": 22,
+        "tokens_p95": 18
+      }
+    }
+  },
+  "natural_boundary_metrics": {
+    "syllable": {
+      "name": "syllable",
+      "kind": "syllable",
+      "vocab": {
+        "name": "syllable",
+        "kind": "syllable",
+        "description": "Unicode 문자(보통 한글 음절) 1개 = 토큰 1개; 공백/문장부호도 문자 토큰",
+        "vocab_size": 87,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 83,
+        "n_seen_ids": 83,
+        "n_character_tokens": 83
+      },
+      "overall": {
+        "tokens_total": 17028,
+        "tokens_mean": 236.5,
+        "tokens_median": 214.5,
+        "tokens_min": 77,
+        "tokens_max": 534,
+        "tokens_p95": 435,
+        "n_examples": 72,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "unseen_tokens": 0,
+        "unseen_token_rate": 0.0,
+        "roundtrip_examples": 72,
+        "roundtrip_rate": 1.0
+      },
+      "by_split": {
+        "ood": {
+          "tokens_total": 7923,
+          "tokens_mean": 330.125,
+          "tokens_median": 326.0,
+          "tokens_min": 185,
+          "tokens_max": 534,
+          "tokens_p95": 533,
+          "n_examples": 24,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 24,
+          "roundtrip_rate": 1.0
+        },
+        "train": {
+          "tokens_total": 9105,
+          "tokens_mean": 189.6875,
+          "tokens_median": 171.0,
+          "tokens_min": 77,
+          "tokens_max": 337,
+          "tokens_p95": 336,
+          "n_examples": 48,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 48,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_benchmark": {
+        "box_move": {
+          "tokens_total": 11168,
+          "tokens_mean": 310.22222222222223,
+          "tokens_median": 299.0,
+          "tokens_min": 165,
+          "tokens_max": 534,
+          "tokens_p95": 533,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        },
+        "color_rewrite": {
+          "tokens_total": 5860,
+          "tokens_mean": 162.77777777777777,
+          "tokens_median": 152.5,
+          "tokens_min": 77,
+          "tokens_max": 292,
+          "tokens_p95": 287,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_length": {
+        "9": {
+          "tokens_total": 1673,
+          "tokens_mean": 278.8333333333333,
+          "tokens_median": 282.5,
+          "tokens_min": 185,
+          "tokens_max": 363,
+          "tokens_p95": 363,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "10": {
+          "tokens_total": 1775,
+          "tokens_mean": 295.8333333333333,
+          "tokens_median": 299.5,
+          "tokens_min": 201,
+          "tokens_max": 385,
+          "tokens_p95": 385,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "12": {
+          "tokens_total": 2014,
+          "tokens_mean": 335.6666666666667,
+          "tokens_median": 340.0,
+          "tokens_min": 223,
+          "tokens_max": 435,
+          "tokens_p95": 435,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "16": {
+          "tokens_total": 2461,
+          "tokens_mean": 410.1666666666667,
+          "tokens_median": 412.5,
+          "tokens_min": 282,
+          "tokens_max": 534,
+          "tokens_p95": 534,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "1": {
+          "tokens_total": 734,
+          "tokens_mean": 122.33333333333333,
+          "tokens_median": 123.5,
+          "tokens_min": 77,
+          "tokens_max": 167,
+          "tokens_p95": 167,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "2": {
+          "tokens_total": 860,
+          "tokens_mean": 143.33333333333334,
+          "tokens_median": 145.0,
+          "tokens_min": 93,
+          "tokens_max": 192,
+          "tokens_p95": 192,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "3": {
+          "tokens_total": 971,
+          "tokens_mean": 161.83333333333334,
+          "tokens_median": 164.0,
+          "tokens_min": 104,
+          "tokens_max": 215,
+          "tokens_p95": 215,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "4": {
+          "tokens_total": 1074,
+          "tokens_mean": 179.0,
+          "tokens_median": 179.0,
+          "tokens_min": 120,
+          "tokens_max": 238,
+          "tokens_p95": 238,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "5": {
+          "tokens_total": 1190,
+          "tokens_mean": 198.33333333333334,
+          "tokens_median": 204.5,
+          "tokens_min": 126,
+          "tokens_max": 265,
+          "tokens_p95": 265,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "6": {
+          "tokens_total": 1297,
+          "tokens_mean": 216.16666666666666,
+          "tokens_median": 220.0,
+          "tokens_min": 137,
+          "tokens_max": 289,
+          "tokens_p95": 289,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "7": {
+          "tokens_total": 1428,
+          "tokens_mean": 238.0,
+          "tokens_median": 241.0,
+          "tokens_min": 153,
+          "tokens_max": 314,
+          "tokens_p95": 314,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "8": {
+          "tokens_total": 1551,
+          "tokens_mean": 258.5,
+          "tokens_median": 262.5,
+          "tokens_min": 169,
+          "tokens_max": 337,
+          "tokens_p95": 337,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "boundaries": {
+        "n_examples": 72,
+        "word": {
+          "level": "word",
+          "n_examples": 72,
+          "n_predicted": 16956,
+          "n_gold": 6300,
+          "n_token_boundaries": 16956,
+          "tp": 6300,
+          "fp": 10656,
+          "fn": 0,
+          "precision": 0.37154989384288745,
+          "recall": 1.0,
+          "f1": 0.541795665634675,
+          "all_token_precision": 0.37154989384288745,
+          "all_token_recall": 1.0,
+          "all_token_f1": 0.541795665634675
+        },
+        "morpheme": {
+          "level": "morpheme",
+          "n_examples": 72,
+          "n_predicted": 16956,
+          "n_gold": 11098,
+          "n_token_boundaries": 16956,
+          "tp": 11098,
+          "fp": 5858,
+          "fn": 0,
+          "precision": 0.6545175748997405,
+          "recall": 1.0,
+          "f1": 0.7911884223283667,
+          "all_token_precision": 0.6545175748997405,
+          "all_token_recall": 1.0,
+          "all_token_f1": 0.7911884223283667
+        }
+      },
+      "stress": {
+        "tokens_total": 56,
+        "tokens_mean": 14.0,
+        "tokens_median": 13.5,
+        "tokens_min": 6,
+        "tokens_max": 23,
+        "tokens_p95": 23,
+        "n_examples": 4,
+        "unk_tokens": 45,
+        "unk_rate": 0.8035714285714286,
+        "unseen_tokens": 45,
+        "unseen_token_rate": 0.8035714285714286,
+        "roundtrip_examples": 0,
+        "roundtrip_rate": 0.0
+      }
+    },
+    "jamo": {
+      "name": "jamo",
+      "kind": "jamo",
+      "vocab": {
+        "name": "jamo",
+        "kind": "jamo",
+        "description": "NFD 자모 시퀀스; 기본 설정은 겹받침 11종을 두 자모로 추가 분해, NFC로 재합성",
+        "vocab_size": 57,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 53,
+        "n_seen_ids": 53,
+        "split_compound_finals": true,
+        "n_jamo_tokens": 44,
+        "n_other_tokens": 9
+      },
+      "overall": {
+        "tokens_total": 33008,
+        "tokens_mean": 458.44444444444446,
+        "tokens_median": 411.5,
+        "tokens_min": 150,
+        "tokens_max": 1019,
+        "tokens_p95": 830,
+        "n_examples": 72,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "unseen_tokens": 0,
+        "unseen_token_rate": 0.0,
+        "roundtrip_examples": 72,
+        "roundtrip_rate": 1.0
+      },
+      "by_split": {
+        "ood": {
+          "tokens_total": 15374,
+          "tokens_mean": 640.5833333333334,
+          "tokens_median": 637.5,
+          "tokens_min": 366,
+          "tokens_max": 1019,
+          "tokens_p95": 1015,
+          "n_examples": 24,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 24,
+          "roundtrip_rate": 1.0
+        },
+        "train": {
+          "tokens_total": 17634,
+          "tokens_mean": 367.375,
+          "tokens_median": 340.0,
+          "tokens_min": 150,
+          "tokens_max": 646,
+          "tokens_p95": 644,
+          "n_examples": 48,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 48,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_benchmark": {
+        "box_move": {
+          "tokens_total": 21345,
+          "tokens_mean": 592.9166666666666,
+          "tokens_median": 573.5,
+          "tokens_min": 318,
+          "tokens_max": 1019,
+          "tokens_p95": 1015,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        },
+        "color_rewrite": {
+          "tokens_total": 11663,
+          "tokens_mean": 323.97222222222223,
+          "tokens_median": 303.5,
+          "tokens_min": 150,
+          "tokens_max": 590,
+          "tokens_p95": 576,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_length": {
+        "9": {
+          "tokens_total": 3249,
+          "tokens_mean": 541.5,
+          "tokens_median": 548.0,
+          "tokens_min": 366,
+          "tokens_max": 693,
+          "tokens_p95": 693,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "10": {
+          "tokens_total": 3438,
+          "tokens_mean": 573.0,
+          "tokens_median": 583.0,
+          "tokens_min": 396,
+          "tokens_max": 734,
+          "tokens_p95": 734,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "12": {
+          "tokens_total": 3913,
+          "tokens_mean": 652.1666666666666,
+          "tokens_median": 663.5,
+          "tokens_min": 439,
+          "tokens_max": 830,
+          "tokens_p95": 830,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "16": {
+          "tokens_total": 4774,
+          "tokens_mean": 795.6666666666666,
+          "tokens_median": 802.0,
+          "tokens_min": 560,
+          "tokens_max": 1019,
+          "tokens_p95": 1019,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "1": {
+          "tokens_total": 1416,
+          "tokens_mean": 236.0,
+          "tokens_median": 238.5,
+          "tokens_min": 150,
+          "tokens_max": 320,
+          "tokens_p95": 320,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "2": {
+          "tokens_total": 1662,
+          "tokens_mean": 277.0,
+          "tokens_median": 280.5,
+          "tokens_min": 182,
+          "tokens_max": 369,
+          "tokens_p95": 369,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "3": {
+          "tokens_total": 1880,
+          "tokens_mean": 313.3333333333333,
+          "tokens_median": 318.0,
+          "tokens_min": 204,
+          "tokens_max": 413,
+          "tokens_p95": 413,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "4": {
+          "tokens_total": 2073,
+          "tokens_mean": 345.5,
+          "tokens_median": 345.5,
+          "tokens_min": 233,
+          "tokens_max": 457,
+          "tokens_p95": 457,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "5": {
+          "tokens_total": 2298,
+          "tokens_mean": 383.0,
+          "tokens_median": 398.5,
+          "tokens_min": 245,
+          "tokens_max": 506,
+          "tokens_p95": 506,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "6": {
+          "tokens_total": 2509,
+          "tokens_mean": 418.1666666666667,
+          "tokens_median": 427.5,
+          "tokens_min": 267,
+          "tokens_max": 555,
+          "tokens_p95": 555,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "7": {
+          "tokens_total": 2772,
+          "tokens_mean": 462.0,
+          "tokens_median": 469.0,
+          "tokens_min": 302,
+          "tokens_max": 602,
+          "tokens_p95": 602,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "8": {
+          "tokens_total": 3024,
+          "tokens_mean": 504.0,
+          "tokens_median": 514.0,
+          "tokens_min": 334,
+          "tokens_max": 646,
+          "tokens_p95": 646,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "boundaries": {
+        "n_examples": 72,
+        "word": {
+          "level": "word",
+          "n_examples": 72,
+          "n_predicted": 16956,
+          "n_gold": 6300,
+          "n_token_boundaries": 32936,
+          "tp": 6300,
+          "fp": 10656,
+          "fn": 0,
+          "precision": 0.37154989384288745,
+          "recall": 1.0,
+          "f1": 0.541795665634675,
+          "all_token_precision": 0.1912800582948749,
+          "all_token_recall": 1.0,
+          "all_token_f1": 0.32113365276786626
+        },
+        "morpheme": {
+          "level": "morpheme",
+          "n_examples": 72,
+          "n_predicted": 16956,
+          "n_gold": 11098,
+          "n_token_boundaries": 32936,
+          "tp": 11098,
+          "fp": 5858,
+          "fn": 0,
+          "precision": 0.6545175748997405,
+          "recall": 1.0,
+          "f1": 0.7911884223283667,
+          "all_token_precision": 0.33695652173913043,
+          "all_token_recall": 1.0,
+          "all_token_f1": 0.5040650406504065
+        }
+      },
+      "stress": {
+        "tokens_total": 77,
+        "tokens_mean": 19.25,
+        "tokens_median": 19.0,
+        "tokens_min": 16,
+        "tokens_max": 23,
+        "tokens_p95": 23,
+        "n_examples": 4,
+        "unk_tokens": 40,
+        "unk_rate": 0.5194805194805194,
+        "unseen_tokens": 40,
+        "unseen_token_rate": 0.5194805194805194,
+        "roundtrip_examples": 0,
+        "roundtrip_rate": 0.0
+      }
+    },
+    "bpe": {
+      "name": "bpe-byte",
+      "kind": "bpe",
+      "vocab": {
+        "name": "bpe-byte",
+        "kind": "bpe",
+        "description": "tokenizers ByteLevel BPE; 공백 바이트를 별도 토큰 청크로 분리",
+        "vocab_size": 457,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 453,
+        "n_seen_ids": 66,
+        "byte_level": true,
+        "isolate_whitespace": true,
+        "requested_vocab_size": 800,
+        "min_frequency": 2,
+        "n_training_texts": 735
+      },
+      "overall": {
+        "tokens_total": 10338,
+        "tokens_mean": 143.58333333333334,
+        "tokens_median": 126.0,
+        "tokens_min": 45,
+        "tokens_max": 343,
+        "tokens_p95": 277,
+        "n_examples": 72,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "unseen_tokens": 0,
+        "unseen_token_rate": 0.0,
+        "roundtrip_examples": 72,
+        "roundtrip_rate": 1.0
+      },
+      "by_split": {
+        "ood": {
+          "tokens_total": 4832,
+          "tokens_mean": 201.33333333333334,
+          "tokens_median": 195.0,
+          "tokens_min": 109,
+          "tokens_max": 343,
+          "tokens_p95": 333,
+          "n_examples": 24,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 24,
+          "roundtrip_rate": 1.0
+        },
+        "train": {
+          "tokens_total": 5506,
+          "tokens_mean": 114.70833333333333,
+          "tokens_median": 100.0,
+          "tokens_min": 45,
+          "tokens_max": 213,
+          "tokens_p95": 211,
+          "n_examples": 48,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 48,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_benchmark": {
+        "box_move": {
+          "tokens_total": 6929,
+          "tokens_mean": 192.47222222222223,
+          "tokens_median": 187.5,
+          "tokens_min": 98,
+          "tokens_max": 343,
+          "tokens_p95": 333,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        },
+        "color_rewrite": {
+          "tokens_total": 3409,
+          "tokens_mean": 94.69444444444444,
+          "tokens_median": 89.5,
+          "tokens_min": 45,
+          "tokens_max": 170,
+          "tokens_p95": 168,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_length": {
+        "9": {
+          "tokens_total": 1015,
+          "tokens_mean": 169.16666666666666,
+          "tokens_median": 168.5,
+          "tokens_min": 109,
+          "tokens_max": 228,
+          "tokens_p95": 228,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "10": {
+          "tokens_total": 1073,
+          "tokens_mean": 178.83333333333334,
+          "tokens_median": 179.5,
+          "tokens_min": 118,
+          "tokens_max": 241,
+          "tokens_p95": 241,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "12": {
+          "tokens_total": 1233,
+          "tokens_mean": 205.5,
+          "tokens_median": 206.5,
+          "tokens_min": 132,
+          "tokens_max": 277,
+          "tokens_p95": 277,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "16": {
+          "tokens_total": 1511,
+          "tokens_mean": 251.83333333333334,
+          "tokens_median": 250.5,
+          "tokens_min": 166,
+          "tokens_max": 343,
+          "tokens_p95": 343,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "1": {
+          "tokens_total": 435,
+          "tokens_mean": 72.5,
+          "tokens_median": 72.5,
+          "tokens_min": 45,
+          "tokens_max": 100,
+          "tokens_p95": 100,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "2": {
+          "tokens_total": 511,
+          "tokens_mean": 85.16666666666667,
+          "tokens_median": 85.5,
+          "tokens_min": 54,
+          "tokens_max": 117,
+          "tokens_p95": 117,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "3": {
+          "tokens_total": 579,
+          "tokens_mean": 96.5,
+          "tokens_median": 96.5,
+          "tokens_min": 61,
+          "tokens_max": 132,
+          "tokens_p95": 132,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "4": {
+          "tokens_total": 649,
+          "tokens_mean": 108.16666666666667,
+          "tokens_median": 107.5,
+          "tokens_min": 70,
+          "tokens_max": 147,
+          "tokens_p95": 147,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "5": {
+          "tokens_total": 721,
+          "tokens_mean": 120.16666666666667,
+          "tokens_median": 122.5,
+          "tokens_min": 75,
+          "tokens_max": 164,
+          "tokens_p95": 164,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "6": {
+          "tokens_total": 787,
+          "tokens_mean": 131.16666666666666,
+          "tokens_median": 131.5,
+          "tokens_min": 82,
+          "tokens_max": 181,
+          "tokens_p95": 181,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "7": {
+          "tokens_total": 873,
+          "tokens_mean": 145.5,
+          "tokens_median": 146.5,
+          "tokens_min": 91,
+          "tokens_max": 196,
+          "tokens_p95": 196,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "8": {
+          "tokens_total": 951,
+          "tokens_mean": 158.5,
+          "tokens_median": 159.5,
+          "tokens_min": 100,
+          "tokens_max": 213,
+          "tokens_p95": 213,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "boundaries": {
+        "n_examples": 72,
+        "word": {
+          "level": "word",
+          "n_examples": 72,
+          "n_predicted": 10266,
+          "n_gold": 6300,
+          "n_token_boundaries": 10266,
+          "tp": 6300,
+          "fp": 3966,
+          "fn": 0,
+          "precision": 0.6136762127410871,
+          "recall": 1.0,
+          "f1": 0.7605939876856211,
+          "all_token_precision": 0.6136762127410871,
+          "all_token_recall": 1.0,
+          "all_token_f1": 0.7605939876856211
+        },
+        "morpheme": {
+          "level": "morpheme",
+          "n_examples": 72,
+          "n_predicted": 10266,
+          "n_gold": 11098,
+          "n_token_boundaries": 10266,
+          "tp": 8940,
+          "fp": 1326,
+          "fn": 2158,
+          "precision": 0.8708357685563998,
+          "recall": 0.8055505496485853,
+          "f1": 0.8369219247331962,
+          "all_token_precision": 0.8708357685563998,
+          "all_token_recall": 0.8055505496485853,
+          "all_token_f1": 0.8369219247331962
+        }
+      },
+      "stress": {
+        "tokens_total": 77,
+        "tokens_mean": 19.25,
+        "tokens_median": 17.5,
+        "tokens_min": 16,
+        "tokens_max": 26,
+        "tokens_p95": 26,
+        "n_examples": 4,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "unseen_tokens": 69,
+        "unseen_token_rate": 0.8961038961038961,
+        "roundtrip_examples": 4,
+        "roundtrip_rate": 1.0
+      }
+    },
+    "bpe_char": {
+      "name": "bpe-char",
+      "kind": "bpe",
+      "vocab": {
+        "name": "bpe-char",
+        "kind": "bpe",
+        "description": "tokenizers 문자(character) 단위 BPE; 학습 말뭉치 밖 문자는 <unk>",
+        "vocab_size": 800,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 796,
+        "n_seen_ids": 524,
+        "byte_level": false,
+        "isolate_whitespace": false,
+        "requested_vocab_size": 800,
+        "min_frequency": 2,
+        "n_training_texts": 735
+      },
+      "overall": {
+        "tokens_total": 555,
+        "tokens_mean": 7.708333333333333,
+        "tokens_median": 7.0,
+        "tokens_min": 2,
+        "tokens_max": 19,
+        "tokens_p95": 16,
+        "n_examples": 72,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "unseen_tokens": 0,
+        "unseen_token_rate": 0.0,
+        "roundtrip_examples": 72,
+        "roundtrip_rate": 1.0
+      },
+      "by_split": {
+        "ood": {
+          "tokens_total": 303,
+          "tokens_mean": 12.625,
+          "tokens_median": 12.0,
+          "tokens_min": 8,
+          "tokens_max": 19,
+          "tokens_p95": 18,
+          "n_examples": 24,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 24,
+          "roundtrip_rate": 1.0
+        },
+        "train": {
+          "tokens_total": 252,
+          "tokens_mean": 5.25,
+          "tokens_median": 5.0,
+          "tokens_min": 2,
+          "tokens_max": 11,
+          "tokens_p95": 9,
+          "n_examples": 48,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 48,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_benchmark": {
+        "box_move": {
+          "tokens_total": 311,
+          "tokens_mean": 8.63888888888889,
+          "tokens_median": 7.0,
+          "tokens_min": 3,
+          "tokens_max": 19,
+          "tokens_p95": 18,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        },
+        "color_rewrite": {
+          "tokens_total": 244,
+          "tokens_mean": 6.777777777777778,
+          "tokens_median": 5.5,
+          "tokens_min": 2,
+          "tokens_max": 16,
+          "tokens_p95": 16,
+          "n_examples": 36,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 36,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "by_length": {
+        "9": {
+          "tokens_total": 60,
+          "tokens_mean": 10.0,
+          "tokens_median": 10.0,
+          "tokens_min": 8,
+          "tokens_max": 12,
+          "tokens_p95": 12,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "10": {
+          "tokens_total": 66,
+          "tokens_mean": 11.0,
+          "tokens_median": 10.5,
+          "tokens_min": 10,
+          "tokens_max": 13,
+          "tokens_p95": 13,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "12": {
+          "tokens_total": 76,
+          "tokens_mean": 12.666666666666666,
+          "tokens_median": 12.5,
+          "tokens_min": 10,
+          "tokens_max": 15,
+          "tokens_p95": 15,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "16": {
+          "tokens_total": 101,
+          "tokens_mean": 16.833333333333332,
+          "tokens_median": 17.0,
+          "tokens_min": 14,
+          "tokens_max": 19,
+          "tokens_p95": 19,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "1": {
+          "tokens_total": 18,
+          "tokens_mean": 3.0,
+          "tokens_median": 3.0,
+          "tokens_min": 3,
+          "tokens_max": 3,
+          "tokens_p95": 3,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "2": {
+          "tokens_total": 20,
+          "tokens_mean": 3.3333333333333335,
+          "tokens_median": 3.5,
+          "tokens_min": 2,
+          "tokens_max": 5,
+          "tokens_p95": 5,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "3": {
+          "tokens_total": 25,
+          "tokens_mean": 4.166666666666667,
+          "tokens_median": 4.5,
+          "tokens_min": 3,
+          "tokens_max": 5,
+          "tokens_p95": 5,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "4": {
+          "tokens_total": 31,
+          "tokens_mean": 5.166666666666667,
+          "tokens_median": 5.0,
+          "tokens_min": 4,
+          "tokens_max": 7,
+          "tokens_p95": 7,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "5": {
+          "tokens_total": 33,
+          "tokens_mean": 5.5,
+          "tokens_median": 5.5,
+          "tokens_min": 4,
+          "tokens_max": 7,
+          "tokens_p95": 7,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "6": {
+          "tokens_total": 37,
+          "tokens_mean": 6.166666666666667,
+          "tokens_median": 6.0,
+          "tokens_min": 5,
+          "tokens_max": 8,
+          "tokens_p95": 8,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "7": {
+          "tokens_total": 40,
+          "tokens_mean": 6.666666666666667,
+          "tokens_median": 7.0,
+          "tokens_min": 5,
+          "tokens_max": 7,
+          "tokens_p95": 7,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        },
+        "8": {
+          "tokens_total": 48,
+          "tokens_mean": 8.0,
+          "tokens_median": 8.0,
+          "tokens_min": 6,
+          "tokens_max": 11,
+          "tokens_p95": 11,
+          "n_examples": 6,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "unseen_tokens": 0,
+          "unseen_token_rate": 0.0,
+          "roundtrip_examples": 6,
+          "roundtrip_rate": 1.0
+        }
+      },
+      "boundaries": {
+        "n_examples": 72,
+        "word": {
+          "level": "word",
+          "n_examples": 72,
+          "n_predicted": 483,
+          "n_gold": 6300,
+          "n_token_boundaries": 483,
+          "tp": 268,
+          "fp": 215,
+          "fn": 6032,
+          "precision": 0.5548654244306418,
+          "recall": 0.04253968253968254,
+          "f1": 0.07902108211705734,
+          "all_token_precision": 0.5548654244306418,
+          "all_token_recall": 0.04253968253968254,
+          "all_token_f1": 0.07902108211705734
+        },
+        "morpheme": {
+          "level": "morpheme",
+          "n_examples": 72,
+          "n_predicted": 483,
+          "n_gold": 11098,
+          "n_token_boundaries": 483,
+          "tp": 483,
+          "fp": 0,
+          "fn": 10615,
+          "precision": 1.0,
+          "recall": 0.04352135519913498,
+          "f1": 0.08341248596839651,
+          "all_token_precision": 1.0,
+          "all_token_recall": 0.04352135519913498,
+          "all_token_f1": 0.08341248596839651
+        }
+      },
+      "stress": {
+        "tokens_total": 56,
+        "tokens_mean": 14.0,
+        "tokens_median": 13.5,
+        "tokens_min": 6,
+        "tokens_max": 23,
+        "tokens_p95": 23,
+        "n_examples": 4,
+        "unk_tokens": 45,
+        "unk_rate": 0.8035714285714286,
+        "unseen_tokens": 56,
+        "unseen_token_rate": 1.0,
+        "roundtrip_examples": 0,
+        "roundtrip_rate": 0.0
+      }
+    }
+  },
+  "compact_colour_corpus": {
+    "syllable": {
+      "vocab_info": {
+        "name": "syllable",
+        "kind": "syllable",
+        "description": "Unicode 문자(보통 한글 음절) 1개 = 토큰 1개; 공백/문장부호도 문자 토큰",
+        "vocab_size": 35,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 31,
+        "n_seen_ids": 31,
+        "n_character_tokens": 31
+      },
+      "splits": {
+        "train": {
+          "n": 351,
+          "total_tokens_mean": 85.3903133903134,
+          "total_tokens_max": 119,
+          "prompt_tokens_mean": 49.903133903133906,
+          "completion_tokens_mean": 35.48717948717949,
+          "by_length": {
+            "1": {
+              "n": 15,
+              "prompt_tokens_mean": 24.6,
+              "completion_tokens_mean": 24.0,
+              "total_tokens_mean": 48.6,
+              "total_tokens_max": 49
+            },
+            "2": {
+              "n": 48,
+              "prompt_tokens_mean": 31.166666666666668,
+              "completion_tokens_mean": 27.0,
+              "total_tokens_mean": 58.166666666666664,
+              "total_tokens_max": 59
+            },
+            "3": {
+              "n": 48,
+              "prompt_tokens_mean": 37.729166666666664,
+              "completion_tokens_mean": 30.0,
+              "total_tokens_mean": 67.72916666666667,
+              "total_tokens_max": 69
+            },
+            "4": {
+              "n": 48,
+              "prompt_tokens_mean": 44.270833333333336,
+              "completion_tokens_mean": 33.0,
+              "total_tokens_mean": 77.27083333333333,
+              "total_tokens_max": 79
+            },
+            "5": {
+              "n": 48,
+              "prompt_tokens_mean": 51.291666666666664,
+              "completion_tokens_mean": 36.0,
+              "total_tokens_mean": 87.29166666666667,
+              "total_tokens_max": 89
+            },
+            "6": {
+              "n": 48,
+              "prompt_tokens_mean": 57.416666666666664,
+              "completion_tokens_mean": 39.0,
+              "total_tokens_mean": 96.41666666666667,
+              "total_tokens_max": 99
+            },
+            "7": {
+              "n": 48,
+              "prompt_tokens_mean": 64.39583333333333,
+              "completion_tokens_mean": 42.0,
+              "total_tokens_mean": 106.39583333333333,
+              "total_tokens_max": 109
+            },
+            "8": {
+              "n": 48,
+              "prompt_tokens_mean": 70.95833333333333,
+              "completion_tokens_mean": 45.0,
+              "total_tokens_mean": 115.95833333333333,
+              "total_tokens_max": 119
+            }
+          }
+        },
+        "id_eval": {
+          "n": 351,
+          "total_tokens_mean": 85.33048433048432,
+          "total_tokens_max": 119,
+          "prompt_tokens_mean": 49.84330484330484,
+          "completion_tokens_mean": 35.48717948717949,
+          "by_length": {
+            "1": {
+              "n": 15,
+              "prompt_tokens_mean": 24.6,
+              "completion_tokens_mean": 24.0,
+              "total_tokens_mean": 48.6,
+              "total_tokens_max": 49
+            },
+            "2": {
+              "n": 48,
+              "prompt_tokens_mean": 31.104166666666668,
+              "completion_tokens_mean": 27.0,
+              "total_tokens_mean": 58.104166666666664,
+              "total_tokens_max": 59
+            },
+            "3": {
+              "n": 48,
+              "prompt_tokens_mean": 37.916666666666664,
+              "completion_tokens_mean": 30.0,
+              "total_tokens_mean": 67.91666666666667,
+              "total_tokens_max": 69
+            },
+            "4": {
+              "n": 48,
+              "prompt_tokens_mean": 44.333333333333336,
+              "completion_tokens_mean": 33.0,
+              "total_tokens_mean": 77.33333333333333,
+              "total_tokens_max": 79
+            },
+            "5": {
+              "n": 48,
+              "prompt_tokens_mean": 50.9375,
+              "completion_tokens_mean": 36.0,
+              "total_tokens_mean": 86.9375,
+              "total_tokens_max": 89
+            },
+            "6": {
+              "n": 48,
+              "prompt_tokens_mean": 57.458333333333336,
+              "completion_tokens_mean": 39.0,
+              "total_tokens_mean": 96.45833333333333,
+              "total_tokens_max": 99
+            },
+            "7": {
+              "n": 48,
+              "prompt_tokens_mean": 64.27083333333333,
+              "completion_tokens_mean": 42.0,
+              "total_tokens_mean": 106.27083333333333,
+              "total_tokens_max": 109
+            },
+            "8": {
+              "n": 48,
+              "prompt_tokens_mean": 70.77083333333333,
+              "completion_tokens_mean": 45.0,
+              "total_tokens_mean": 115.77083333333333,
+              "total_tokens_max": 119
+            }
+          }
+        },
+        "ood_eval": {
+          "n": 192,
+          "total_tokens_mean": 151.91666666666666,
+          "total_tokens_max": 196,
+          "prompt_tokens_mean": 95.66666666666667,
+          "completion_tokens_mean": 56.25,
+          "by_length": {
+            "9": {
+              "n": 48,
+              "prompt_tokens_mean": 77.5625,
+              "completion_tokens_mean": 48.0,
+              "total_tokens_mean": 125.5625,
+              "total_tokens_max": 129
+            },
+            "10": {
+              "n": 48,
+              "prompt_tokens_mean": 84.10416666666667,
+              "completion_tokens_mean": 51.0,
+              "total_tokens_mean": 135.10416666666666,
+              "total_tokens_max": 138
+            },
+            "12": {
+              "n": 48,
+              "prompt_tokens_mean": 97.52083333333333,
+              "completion_tokens_mean": 57.0,
+              "total_tokens_mean": 154.52083333333334,
+              "total_tokens_max": 157
+            },
+            "16": {
+              "n": 48,
+              "prompt_tokens_mean": 123.47916666666667,
+              "completion_tokens_mean": 69.0,
+              "total_tokens_mean": 192.47916666666666,
+              "total_tokens_max": 196
+            }
+          }
+        }
+      }
+    },
+    "jamo": {
+      "vocab_info": {
+        "name": "jamo",
+        "kind": "jamo",
+        "description": "NFD 자모 시퀀스; 기본 설정은 겹받침 11종을 두 자모로 추가 분해, NFC로 재합성",
+        "vocab_size": 38,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 34,
+        "n_seen_ids": 34,
+        "split_compound_finals": true,
+        "n_jamo_tokens": 24,
+        "n_other_tokens": 10
+      },
+      "splits": {
+        "train": {
+          "n": 351,
+          "total_tokens_mean": 166.45584045584044,
+          "total_tokens_max": 236,
+          "prompt_tokens_mean": 96.24786324786325,
+          "completion_tokens_mean": 70.20797720797721,
+          "by_length": {
+            "1": {
+              "n": 15,
+              "prompt_tokens_mean": 47.93333333333333,
+              "completion_tokens_mean": 46.0,
+              "total_tokens_mean": 93.93333333333334,
+              "total_tokens_max": 97
+            },
+            "2": {
+              "n": 48,
+              "prompt_tokens_mean": 60.4375,
+              "completion_tokens_mean": 52.354166666666664,
+              "total_tokens_mean": 112.79166666666667,
+              "total_tokens_max": 117
+            },
+            "3": {
+              "n": 48,
+              "prompt_tokens_mean": 73.04166666666667,
+              "completion_tokens_mean": 58.416666666666664,
+              "total_tokens_mean": 131.45833333333334,
+              "total_tokens_max": 138
+            },
+            "4": {
+              "n": 48,
+              "prompt_tokens_mean": 85.33333333333333,
+              "completion_tokens_mean": 64.89583333333333,
+              "total_tokens_mean": 150.22916666666666,
+              "total_tokens_max": 156
+            },
+            "5": {
+              "n": 48,
+              "prompt_tokens_mean": 99.08333333333333,
+              "completion_tokens_mean": 71.33333333333333,
+              "total_tokens_mean": 170.41666666666666,
+              "total_tokens_max": 178
+            },
+            "6": {
+              "n": 48,
+              "prompt_tokens_mean": 110.47916666666667,
+              "completion_tokens_mean": 77.75,
+              "total_tokens_mean": 188.22916666666666,
+              "total_tokens_max": 196
+            },
+            "7": {
+              "n": 48,
+              "prompt_tokens_mean": 124.0,
+              "completion_tokens_mean": 84.04166666666667,
+              "total_tokens_mean": 208.04166666666666,
+              "total_tokens_max": 217
+            },
+            "8": {
+              "n": 48,
+              "prompt_tokens_mean": 136.45833333333334,
+              "completion_tokens_mean": 90.22916666666667,
+              "total_tokens_mean": 226.6875,
+              "total_tokens_max": 236
+            }
+          }
+        },
+        "id_eval": {
+          "n": 351,
+          "total_tokens_mean": 166.33903133903135,
+          "total_tokens_max": 237,
+          "prompt_tokens_mean": 96.07692307692308,
+          "completion_tokens_mean": 70.26210826210826,
+          "by_length": {
+            "1": {
+              "n": 15,
+              "prompt_tokens_mean": 47.93333333333333,
+              "completion_tokens_mean": 46.0,
+              "total_tokens_mean": 93.93333333333334,
+              "total_tokens_max": 97
+            },
+            "2": {
+              "n": 48,
+              "prompt_tokens_mean": 60.291666666666664,
+              "completion_tokens_mean": 52.416666666666664,
+              "total_tokens_mean": 112.70833333333333,
+              "total_tokens_max": 118
+            },
+            "3": {
+              "n": 48,
+              "prompt_tokens_mean": 73.375,
+              "completion_tokens_mean": 58.645833333333336,
+              "total_tokens_mean": 132.02083333333334,
+              "total_tokens_max": 138
+            },
+            "4": {
+              "n": 48,
+              "prompt_tokens_mean": 85.5,
+              "completion_tokens_mean": 65.02083333333333,
+              "total_tokens_mean": 150.52083333333334,
+              "total_tokens_max": 157
+            },
+            "5": {
+              "n": 48,
+              "prompt_tokens_mean": 98.04166666666667,
+              "completion_tokens_mean": 71.25,
+              "total_tokens_mean": 169.29166666666666,
+              "total_tokens_max": 178
+            },
+            "6": {
+              "n": 48,
+              "prompt_tokens_mean": 110.60416666666667,
+              "completion_tokens_mean": 77.5625,
+              "total_tokens_mean": 188.16666666666666,
+              "total_tokens_max": 195
+            },
+            "7": {
+              "n": 48,
+              "prompt_tokens_mean": 123.72916666666667,
+              "completion_tokens_mean": 84.04166666666667,
+              "total_tokens_mean": 207.77083333333334,
+              "total_tokens_max": 216
+            },
+            "8": {
+              "n": 48,
+              "prompt_tokens_mean": 136.04166666666666,
+              "completion_tokens_mean": 90.47916666666667,
+              "total_tokens_mean": 226.52083333333334,
+              "total_tokens_max": 237
+            }
+          }
+        },
+        "ood_eval": {
+          "n": 192,
+          "total_tokens_mean": 298.0260416666667,
+          "total_tokens_max": 393,
+          "prompt_tokens_mean": 183.86458333333334,
+          "completion_tokens_mean": 114.16145833333333,
+          "by_length": {
+            "9": {
+              "n": 48,
+              "prompt_tokens_mean": 149.22916666666666,
+              "completion_tokens_mean": 96.70833333333333,
+              "total_tokens_mean": 245.9375,
+              "total_tokens_max": 257
+            },
+            "10": {
+              "n": 48,
+              "prompt_tokens_mean": 161.75,
+              "completion_tokens_mean": 103.27083333333333,
+              "total_tokens_mean": 265.0208333333333,
+              "total_tokens_max": 273
+            },
+            "12": {
+              "n": 48,
+              "prompt_tokens_mean": 187.72916666666666,
+              "completion_tokens_mean": 115.77083333333333,
+              "total_tokens_mean": 303.5,
+              "total_tokens_max": 315
+            },
+            "16": {
+              "n": 48,
+              "prompt_tokens_mean": 236.75,
+              "completion_tokens_mean": 140.89583333333334,
+              "total_tokens_mean": 377.6458333333333,
+              "total_tokens_max": 393
+            }
+          }
+        }
+      }
+    },
+    "bpe": {
+      "vocab_info": {
+        "name": "bpe-byte",
+        "kind": "bpe",
+        "description": "tokenizers ByteLevel BPE; 공백 바이트를 별도 토큰 청크로 분리",
+        "vocab_size": 310,
+        "n_special_tokens": 4,
+        "special_tokens": {
+          "<pad>": 0,
+          "<unk>": 1,
+          "<bos>": 2,
+          "<eos>": 3
+        },
+        "n_content_tokens": 306,
+        "n_seen_ids": 23,
+        "byte_level": true,
+        "isolate_whitespace": true,
+        "requested_vocab_size": 500,
+        "min_frequency": 2,
+        "n_training_texts": 351
+      },
+      "splits": {
+        "train": {
+          "n": 351,
+          "total_tokens_mean": 59.8034188034188,
+          "total_tokens_max": 82,
+          "prompt_tokens_mean": 36.14529914529915,
+          "completion_tokens_mean": 23.65811965811966,
+          "by_length": {
+            "1": {
+              "n": 15,
+              "prompt_tokens_mean": 17.0,
+              "completion_tokens_mean": 16.0,
+              "total_tokens_mean": 33.0,
+              "total_tokens_max": 33
+            },
+            "2": {
+              "n": 48,
+              "prompt_tokens_mean": 22.0,
+              "completion_tokens_mean": 18.0,
+              "total_tokens_mean": 40.0,
+              "total_tokens_max": 40
+            },
+            "3": {
+              "n": 48,
+              "prompt_tokens_mean": 27.0,
+              "completion_tokens_mean": 20.0,
+              "total_tokens_mean": 47.0,
+              "total_tokens_max": 47
+            },
+            "4": {
+              "n": 48,
+              "prompt_tokens_mean": 32.0,
+              "completion_tokens_mean": 22.0,
+              "total_tokens_mean": 54.0,
+              "total_tokens_max": 54
+            },
+            "5": {
+              "n": 48,
+              "prompt_tokens_mean": 37.0,
+              "completion_tokens_mean": 24.0,
+              "total_tokens_mean": 61.0,
+              "total_tokens_max": 61
+            },
+            "6": {
+              "n": 48,
+              "prompt_tokens_mean": 42.0,
+              "completion_tokens_mean": 26.0,
+              "total_tokens_mean": 68.0,
+              "total_tokens_max": 68
+            },
+            "7": {
+              "n": 48,
+              "prompt_tokens_mean": 47.0,
+              "completion_tokens_mean": 28.0,
+              "total_tokens_mean": 75.0,
+              "total_tokens_max": 75
+            },
+            "8": {
+              "n": 48,
+              "prompt_tokens_mean": 52.0,
+              "completion_tokens_mean": 30.0,
+              "total_tokens_mean": 82.0,
+              "total_tokens_max": 82
+            }
+          }
+        },
+        "id_eval": {
+          "n": 351,
+          "total_tokens_mean": 59.8034188034188,
+          "total_tokens_max": 82,
+          "prompt_tokens_mean": 36.14529914529915,
+          "completion_tokens_mean": 23.65811965811966,
+          "by_length": {
+            "1": {
+              "n": 15,
+              "prompt_tokens_mean": 17.0,
+              "completion_tokens_mean": 16.0,
+              "total_tokens_mean": 33.0,
+              "total_tokens_max": 33
+            },
+            "2": {
+              "n": 48,
+              "prompt_tokens_mean": 22.0,
+              "completion_tokens_mean": 18.0,
+              "total_tokens_mean": 40.0,
+              "total_tokens_max": 40
+            },
+            "3": {
+              "n": 48,
+              "prompt_tokens_mean": 27.0,
+              "completion_tokens_mean": 20.0,
+              "total_tokens_mean": 47.0,
+              "total_tokens_max": 47
+            },
+            "4": {
+              "n": 48,
+              "prompt_tokens_mean": 32.0,
+              "completion_tokens_mean": 22.0,
+              "total_tokens_mean": 54.0,
+              "total_tokens_max": 54
+            },
+            "5": {
+              "n": 48,
+              "prompt_tokens_mean": 37.0,
+              "completion_tokens_mean": 24.0,
+              "total_tokens_mean": 61.0,
+              "total_tokens_max": 61
+            },
+            "6": {
+              "n": 48,
+              "prompt_tokens_mean": 42.0,
+              "completion_tokens_mean": 26.0,
+              "total_tokens_mean": 68.0,
+              "total_tokens_max": 68
+            },
+            "7": {
+              "n": 48,
+              "prompt_tokens_mean": 47.0,
+              "completion_tokens_mean": 28.0,
+              "total_tokens_mean": 75.0,
+              "total_tokens_max": 75
+            },
+            "8": {
+              "n": 48,
+              "prompt_tokens_mean": 52.0,
+              "completion_tokens_mean": 30.0,
+              "total_tokens_mean": 82.0,
+              "total_tokens_max": 82
+            }
+          }
+        },
+        "ood_eval": {
+          "n": 192,
+          "total_tokens_mean": 108.25,
+          "total_tokens_max": 138,
+          "prompt_tokens_mean": 70.75,
+          "completion_tokens_mean": 37.5,
+          "by_length": {
+            "9": {
+              "n": 48,
+              "prompt_tokens_mean": 57.0,
+              "completion_tokens_mean": 32.0,
+              "total_tokens_mean": 89.0,
+              "total_tokens_max": 89
+            },
+            "10": {
+              "n": 48,
+              "prompt_tokens_mean": 62.0,
+              "completion_tokens_mean": 34.0,
+              "total_tokens_mean": 96.0,
+              "total_tokens_max": 96
+            },
+            "12": {
+              "n": 48,
+              "prompt_tokens_mean": 72.0,
+              "completion_tokens_mean": 38.0,
+              "total_tokens_mean": 110.0,
+              "total_tokens_max": 110
+            },
+            "16": {
+              "n": 48,
+              "prompt_tokens_mean": 92.0,
+              "completion_tokens_mean": 46.0,
+              "total_tokens_mean": 138.0,
+              "total_tokens_max": 138
+            }
+          }
+        }
+      }
+    },
+    "scale_context": {
+      "syllable_vs_jamo_total_tokens": 0.512990791770787,
+      "syllable_vs_bpe_total_tokens": 1.427850030965652
+    }
+  }
+}

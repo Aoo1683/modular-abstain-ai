@@ -1,0 +1,30 @@
+{
+  "rlt": {
+    "n": 144,
+    "has_open_thought": 1.0,
+    "has_close_thought": 0.7083333333333334,
+    "has_answer_open": 0.6666666666666666,
+    "has_answer_close": 0.4583333333333333,
+    "format_ok": 0.20833333333333334,
+    "generated_start_state_matches_gold": 0.6805555555555556,
+    "generated_state_count_equals_L_plus_1": 0.041666666666666664,
+    "mean_correct_state_prefix": 1.2361111111111112,
+    "mean_gold_states": 12.75,
+    "mean_correct_prefix_fraction_all_states": 0.09694989106753812,
+    "formatted_prefix_exact_fraction": 0.0
+  },
+  "ffn": {
+    "n": 144,
+    "has_open_thought": 1.0,
+    "has_close_thought": 0.6875,
+    "has_answer_open": 0.6041666666666666,
+    "has_answer_close": 0.5208333333333334,
+    "format_ok": 0.2569444444444444,
+    "generated_start_state_matches_gold": 0.7152777777777778,
+    "generated_state_count_equals_L_plus_1": 0.11805555555555555,
+    "mean_correct_state_prefix": 1.3819444444444444,
+    "mean_gold_states": 12.75,
+    "mean_correct_prefix_fraction_all_states": 0.10838779956427015,
+    "formatted_prefix_exact_fraction": 0.0
+  }
+}

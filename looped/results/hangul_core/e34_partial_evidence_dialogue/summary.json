@@ -1,0 +1,53 @@
+{
+  "experiment": "hangul_core_e34_partial_evidence_dialogue",
+  "by_n": {
+    "5": {
+      "n": 300,
+      "one_probe": {
+        "ambiguous_rate": 1.0,
+        "resolved_rate": 1.0,
+        "answer_correct_rate": 1.0,
+        "mean_probes": 1.0
+      },
+      "repeated_probes": {
+        "ambiguous_rate": 1.0,
+        "resolved_rate": 1.0,
+        "answer_correct_rate": 1.0,
+        "mean_probes": 2.0,
+        "max_probes": 2
+      },
+      "query_observed_partial": {
+        "decided_rate": 1.0,
+        "answer_correct_rate": 1.0
+      },
+      "invalid_followup_50": {
+        "pending_kept_rate": 1.0,
+        "resolved_after_recovery_rate": 1.0
+      }
+    },
+    "6": {
+      "n": 300,
+      "one_probe": {
+        "ambiguous_rate": 1.0,
+        "resolved_rate": 1.0,
+        "answer_correct_rate": 1.0,
+        "mean_probes": 1.0
+      },
+      "repeated_probes": {
+        "ambiguous_rate": 1.0,
+        "resolved_rate": 1.0,
+        "answer_correct_rate": 1.0,
+        "mean_probes": 2.0,
+        "max_probes": 2
+      },
+      "query_observed_partial": {
+        "decided_rate": 1.0,
+        "answer_correct_rate": 1.0
+      },
+      "invalid_followup_50": {
+        "pending_kept_rate": 1.0,
+        "resolved_after_recovery_rate": 1.0
+      }
+    }
+  }
+}

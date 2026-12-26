@@ -1,0 +1,371 @@
+{
+  "experiment": "hangul_core_e13_limited_multi_turn_dialogue",
+  "kind": "deterministic dialogue-state prototype (not a learned dialogue model)",
+  "intent_classifier": null,
+  "n_checks": 65,
+  "n_passed": 65,
+  "pass_rate": 1.0,
+  "checks": [
+    {
+      "name": "color_rewrite: solve id prompt",
+      "passed": true,
+      "detail": "intent=solve, ok=True"
+    },
+    {
+      "name": "color_rewrite: explain after solve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: repeat answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: re-solve last problem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: reset clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: quiz starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: quiz correct answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: quiz explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: quiz wrong keeps pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: quiz reveal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: new full problem supersedes quiz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_rewrite: reset after quiz clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: solve id prompt",
+      "passed": true,
+      "detail": "intent=solve, ok=True"
+    },
+    {
+      "name": "box_move: explain after solve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: repeat answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: re-solve last problem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: reset clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: quiz starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: quiz correct answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: quiz explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: quiz wrong keeps pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: quiz reveal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: new full problem supersedes quiz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "box_move: reset after quiz clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: solve id prompt",
+      "passed": true,
+      "detail": "intent=solve, ok=True"
+    },
+    {
+      "name": "color_branch: explain after solve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: repeat answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: re-solve last problem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: reset clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: quiz starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: quiz correct answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: quiz explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: quiz wrong keeps pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: quiz reveal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: new full problem supersedes quiz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "color_branch: reset after quiz clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: solve id prompt",
+      "passed": true,
+      "detail": "intent=solve, ok=True"
+    },
+    {
+      "name": "number_mod10: explain after solve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: repeat answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: re-solve last problem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: reset clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: quiz starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: quiz correct answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: quiz explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: quiz wrong keeps pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: quiz reveal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: new full problem supersedes quiz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "number_mod10: reset after quiz clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: solve id prompt",
+      "passed": true,
+      "detail": "intent=solve, ok=True"
+    },
+    {
+      "name": "bracket_depth: explain after solve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: repeat answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: re-solve last problem",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: reset clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: quiz starts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: quiz correct answer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: quiz explanation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: quiz wrong keeps pending",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: quiz reveal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: new full problem supersedes quiz",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bracket_depth: reset after quiz clears context",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "greeting",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "help text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "task listing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unsupported question refusal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "quiz without active task asks which task",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "sample_transcript": [
+    {
+      "user": "시작: 빨강\n규칙: 빨강↔노랑\n마지막 색은?\n",
+      "intent": "solve",
+      "reply": "[색 규칙] 생각: 빨강→노랑\n답: 노랑\n검증: 통과했습니다."
+    },
+    {
+      "user": "왜 그렇게 됐어?",
+      "intent": "explain",
+      "reply": "마지막 문제는 [색 규칙]였습니다.\n제가 따라간 상태 변화: 빨강→노랑\n이 궤적은 지식 팩의 규칙과 대조해 검증기를 통과했습니다."
+    },
+    {
+      "user": "색 규칙 문제 내줘",
+      "intent": "quiz",
+      "reply": "[색 규칙 퀴즈]\n시작: 파랑\n규칙: 빨강↔노랑, 빨강↔파랑, 파랑↔노랑, 다음 색, 빨강↔노랑, 다음 색\n마지막 색은?\n\n이 문제의 답이 뭐예요? 모르겠으면 '모르겠어'라고 말해 주세요."
+    },
+    {
+      "user": "정답은 노랑이야",
+      "intent": "quiz_correct",
+      "reply": "맞아요! 정답은 '노랑'입니다.\n생각: 파랑→파랑→빨강→빨강→파랑→파랑→노랑"
+    }
+  ],
+  "what_it_does": [
+    "auto-detects the task from a pasted compact/natural prompt (five tasks)",
+    "keeps last task, prompt, answer, thought, verification status across turns",
+    "answers 왜? / 답만 / 다시 풀어줘 from that state without any external memory",
+    "can issue a per-task quiz, check a typed answer, give feedback, reveal on 모르겠어",
+    "supports 초기화, 도와줘, 과제 목록, 인사 and refuses out-of-scope questions"
+  ],
+  "limitations": [
+    "intent routing is keyword/regex based, not a learned dialogue model",
+    "the only supported problems are the benchmark-style prompts of five synthetic tasks",
+    "no open-domain knowledge, no free-form response generation, no long-term/persona memory",
+    "corrections are conversational only; arbitrary prompt editing is not supported",
+    "the bracket-depth demo core is the E12 GRU seed0 and inherits its OOD limitations"
+  ]
+}

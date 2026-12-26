@@ -1,0 +1,1 @@
+﻿Use the terminal tool to run the command `python -c "print(6*7)"` and report its output.

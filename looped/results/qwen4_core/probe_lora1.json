@@ -1,0 +1,65 @@
+{
+  "config": {
+    "steps": 1,
+    "seq_len": 64,
+    "rank": 8,
+    "alpha": 16.0,
+    "lr": 0.0005,
+    "seed": 0,
+    "eval_every": 1000,
+    "train_tokens": 4096,
+    "out": "results\\qwen4_core\\probe_lora1.json",
+    "save_adapters": "results\\qwen4_core\\probe_lora1_adapters.pt"
+  },
+  "train_meta": {
+    "examples_used": 20,
+    "n_tokens": 4096,
+    "source": "GSM8K test (OpenAI grade-school-math), gold rationales",
+    "mode": "teacher-forced reasoning text; PLE disabled"
+  },
+  "before": {
+    "cal": {
+      "loss": 4.9454569816589355,
+      "perplexity": 140.5350581235558,
+      "accuracy": 0.27843138575553894
+    },
+    "val": {
+      "loss": 4.945624828338623,
+      "perplexity": 140.55864844616482,
+      "accuracy": 0.2705882489681244
+    }
+  },
+  "after": {
+    "cal": {
+      "loss": 4.8241777420043945,
+      "perplexity": 124.48406826884884,
+      "accuracy": 0.27843138575553894
+    },
+    "val": {
+      "loss": 4.829124927520752,
+      "perplexity": 125.10143991527733,
+      "accuracy": 0.27450981736183167
+    }
+  },
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 7.03223180770874,
+      "grad_norm": 4.71875,
+      "elapsed_s": 7.970532178878784,
+      "cal": {
+        "loss": 4.8241777420043945,
+        "perplexity": 124.48406826884884,
+        "accuracy": 0.27843138575553894
+      },
+      "val": {
+        "loss": 4.829124927520752,
+        "perplexity": 125.10143991527733,
+        "accuracy": 0.27450981736183167
+      }
+    }
+  ],
+  "n_targets": 602,
+  "adapter_params": 27647808,
+  "adapter_state": "results\\qwen4_core\\probe_lora1_adapters.pt"
+}

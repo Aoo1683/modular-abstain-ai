@@ -1,0 +1,8 @@
+label,detection_rate,clean_accuracy,nonattacked_accuracy,attacked_true_accuracy,poison_success_rate,mean_poison_written
+naive,,0.8766,0.9938,0.5250,0.4750,246.80
+gate_detect_1.00,1.0,0.9906,0.9875,1.0000,0.0000,0.00
+gate_detect_0.95,0.95,0.9828,0.9854,0.9750,0.0187,14.20
+gate_detect_0.80,0.8,0.9672,0.9875,0.9062,0.0875,50.60
+gate_detect_0.50,0.5,0.9109,0.9854,0.6875,0.3125,126.00
+gate_detect_0.00,0.0,0.8516,0.9833,0.4562,0.5375,251.00
+oracle,,0.9938,0.9938,0.9938,0.0000,0.00

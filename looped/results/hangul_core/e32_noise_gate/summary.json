@@ -1,0 +1,41 @@
+{
+  "experiment": "hangul_core_e32_permutation_evidence_gate_noise",
+  "by_n": {
+    "5": {
+      "n": 2000,
+      "clean_accuracy": 1.0,
+      "clean_consistency_rate": 1.0,
+      "mean_confidence_clean": 0.9999745673835277,
+      "collision": {
+        "n": 2000,
+        "detected_rate": 1.0,
+        "dialogue_abstain_rate": 1.0
+      },
+      "changed_consistent_evidence": {
+        "n": 2000,
+        "consistency_rate": 1.0,
+        "adapted_accuracy_to_new_rule": 1.0,
+        "accuracy_to_original_gold": 0.5845,
+        "mean_confidence": 0.9999761926233769
+      }
+    },
+    "6": {
+      "n": 2000,
+      "clean_accuracy": 1.0,
+      "clean_consistency_rate": 1.0,
+      "mean_confidence_clean": 0.9998582851588727,
+      "collision": {
+        "n": 2000,
+        "detected_rate": 1.0,
+        "dialogue_abstain_rate": 1.0
+      },
+      "changed_consistent_evidence": {
+        "n": 2000,
+        "consistency_rate": 1.0,
+        "adapted_accuracy_to_new_rule": 1.0,
+        "accuracy_to_original_gold": 0.663,
+        "mean_confidence": 0.9998887885212898
+      }
+    }
+  }
+}

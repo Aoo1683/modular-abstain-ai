@@ -1,0 +1,48 @@
+{
+  "lora40": {
+    "plain_off": {
+      "prompt_ids": 203,
+      "new_tokens": 7,
+      "seconds": 9.9,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "Solve this problem carefully.",
+        "tool_calls": []
+      },
+      "text": "Solve this problem carefully.<|im_end|>"
+    },
+    "plain_thinking_high": {
+      "prompt_ids": 202,
+      "new_tokens": 23,
+      "seconds": 11.2,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "</think>To find out who won the 2024 Nobel Prize, we need to search the web.",
+        "tool_calls": []
+      },
+      "text": "</think>To find out who won the 2024 Nobel Prize, we need to search the web.<|im_end|>"
+    },
+    "short_system_off": {
+      "prompt_ids": 221,
+      "new_tokens": 24,
+      "seconds": 11.4,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "To find out who won the 2024 Nobel Prize, we need to use the web_search tool.",
+        "tool_calls": []
+      },
+      "text": "To find out who won the 2024 Nobel Prize, we need to use the web_search tool.<|im_end|>"
+    },
+    "fewshot_off": {
+      "prompt_ids": 275,
+      "new_tokens": 6,
+      "seconds": 6.2,
+      "parsed": {
+        "reasoning_content": null,
+        "content": "The winner is Paris.",
+        "tool_calls": []
+      },
+      "text": "The winner is Paris.<|im_end|>"
+    }
+  }
+}

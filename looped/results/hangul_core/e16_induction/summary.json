@@ -1,0 +1,397 @@
+{
+  "experiment": "hangul_core_e16_hidden_rule_induction_from_demonstrations",
+  "definition": "prompt gives only two before→after demonstrations and a query state; no operation name/alias is shown. Candidate operation ids are the task's finite operation alphabet. Each candidate is simulated by the trained core for one step; the likelihoods of the observed demo outcomes select the rule. The transition table is used only to construct benchmark gold, not in inference.",
+  "chance_rule_accuracy": 0.2,
+  "datasets": {
+    "color_rewrite": 60,
+    "number_mod10": 200
+  },
+  "runs": {
+    "color_rewrite:gru:gru_seed0": {
+      "checkpoint": "results/hangul_core/e1b_matched/gru_seed0.pt",
+      "n": 60,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "color_rewrite:gru:gru_seed1": {
+      "checkpoint": "results/hangul_core/e1b_matched/gru_seed1.pt",
+      "n": 60,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "color_rewrite:gru:gru_seed2": {
+      "checkpoint": "results/hangul_core/e1b_matched/gru_seed2.pt",
+      "n": 60,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "color_rewrite:rlt:rlt_seed0": {
+      "checkpoint": "results/hangul_core/e1b_matched/rlt_seed0.pt",
+      "n": 60,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "color_rewrite:rlt:rlt_seed1": {
+      "checkpoint": "results/hangul_core/e1b_matched/rlt_seed1.pt",
+      "n": 60,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "color_rewrite:rlt:rlt_seed2": {
+      "checkpoint": "results/hangul_core/e1b_matched/rlt_seed2.pt",
+      "n": 60,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "number_mod10:gru:gru_seed0": {
+      "checkpoint": "results/hangul_core/e9_number/gru_seed0.pt",
+      "n": 200,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "number_mod10:gru:gru_seed1": {
+      "checkpoint": "results/hangul_core/e9_number/gru_seed1.pt",
+      "n": 200,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "number_mod10:gru:gru_seed2": {
+      "checkpoint": "results/hangul_core/e9_number/gru_seed2.pt",
+      "n": 200,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "number_mod10:rlt_long6000:rlt_seed0_long6000": {
+      "checkpoint": "results/hangul_core/e9_number_long6000/rlt_seed0_long6000.pt",
+      "n": 200,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "number_mod10:rlt_long6000:rlt_seed1_long6000": {
+      "checkpoint": "results/hangul_core/e9_number_long6000/rlt_seed1_long6000.pt",
+      "n": 200,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    },
+    "number_mod10:rlt_long6000:rlt_seed2_long6000": {
+      "checkpoint": "results/hangul_core/e9_number_long6000/rlt_seed2_long6000.pt",
+      "n": 200,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "oracle_op_apply_exact": 1.0,
+      "mean_confidence": 1.0,
+      "by_repeats": {
+        "1": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "2": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "4": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        },
+        "8": {
+          "op_correct": 1.0,
+          "apply_exact": 1.0,
+          "answer_correct": 1.0
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "color_rewrite": {
+      "n_runs": 6,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0
+    },
+    "number_mod10": {
+      "n_runs": 6,
+      "rule_identification_accuracy": 1.0,
+      "apply_exact_accuracy": 1.0,
+      "answer_accuracy": 1.0
+    }
+  }
+}

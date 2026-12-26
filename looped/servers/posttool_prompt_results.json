@@ -1,0 +1,73 @@
+{
+  "A_original_no_tools": {
+    "prompt_ids": 4282,
+    "new_tokens": 38,
+    "parsed": {
+      "reasoning_content": null,
+      "content": null,
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Who won the 2024 Nobel Prize in Literature?"
+          }
+        }
+      ]
+    },
+    "text": "\n<function=web_search>\n<parameter=query>\nWho won the 2024 Nobel Prize in Literature?\n</parameter>\n</function>\n"
+  },
+  "B_system_no_more_tools": {
+    "prompt_ids": 4307,
+    "new_tokens": 38,
+    "parsed": {
+      "reasoning_content": null,
+      "content": null,
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Who won the 2024 Nobel Prize in Literature?"
+          }
+        }
+      ]
+    },
+    "text": "\n<function=web_search>\n<parameter=query>\nWho won the 2024 Nobel Prize in Literature?\n</parameter>\n</function>\n"
+  },
+  "C_fresh_user_with_result": {
+    "prompt_ids": 1404,
+    "new_tokens": 28,
+    "parsed": {
+      "reasoning_content": null,
+      "content": "Based on the web search result, the 2024 Nobel Prize in Literature was awarded to the South Korean author Han Kang.",
+      "tool_calls": []
+    },
+    "text": "Based on the web search result, the 2024 Nobel Prize in Literature was awarded to the South Korean author Han Kang."
+  },
+  "D_fresh_user_with_result_no_instr": {
+    "prompt_ids": 1394,
+    "new_tokens": 28,
+    "parsed": {
+      "reasoning_content": null,
+      "content": "Based on the web search result, the 2024 Nobel Prize in Literature was awarded to the South Korean author Han Kang.",
+      "tool_calls": []
+    },
+    "text": "Based on the web search result, the 2024 Nobel Prize in Literature was awarded to the South Korean author Han Kang."
+  },
+  "E_original_with_tools": {
+    "prompt_ids": 4841,
+    "new_tokens": 38,
+    "parsed": {
+      "reasoning_content": null,
+      "content": null,
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Who won the 2024 Nobel Prize in Literature?"
+          }
+        }
+      ]
+    },
+    "text": "\n<function=web_search>\n<parameter=query>\nWho won the 2024 Nobel Prize in Literature?\n</parameter>\n</function>\n"
+  }
+}

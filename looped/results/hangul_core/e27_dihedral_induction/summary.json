@@ -1,0 +1,184 @@
+{
+  "experiment": "hangul_core_e27_dihedral_function_induction",
+  "task": "f(x)=x+k or f(x)=k-x mod7 (14 functions); two demos and a query; train 10 functions, held out 4 whole functions",
+  "train_functions": [
+    [
+      1,
+      5
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "test_functions": [
+    [
+      1,
+      1
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "n_episodes_train": 2940,
+  "n_episodes_test": 1176,
+  "test_shift_function_count": 2,
+  "test_reflection_function_count": 2,
+  "chance_accuracy": 0.14285714285714285,
+  "exact_dihedral_solver_accuracy": 1.0,
+  "runs": [
+    {
+      "seed": 0,
+      "n_parameters": 69063,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9124149659863946,
+      "test_seen_query_accuracy": 0.9910714285714286,
+      "test_unseen_query_accuracy": 0.8809523809523809,
+      "test_shift_accuracy": 0.8996598639455783,
+      "test_reflection_accuracy": 0.9251700680272109,
+      "history": [
+        {
+          "step": 500,
+          "loss": 0.014099793508648872,
+          "test_accuracy": 0.7993197278911565
+        },
+        {
+          "step": 1000,
+          "loss": 0.0004495171888265759,
+          "test_accuracy": 0.8775510204081632
+        },
+        {
+          "step": 1500,
+          "loss": 7.796856516506523e-05,
+          "test_accuracy": 0.8928571428571429
+        },
+        {
+          "step": 2000,
+          "loss": 8.13861915958114e-05,
+          "test_accuracy": 0.9030612244897959
+        },
+        {
+          "step": 2500,
+          "loss": 3.371465572854504e-05,
+          "test_accuracy": 0.9124149659863946
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "n_parameters": 69063,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.38860544217687076,
+      "test_seen_query_accuracy": 0.6845238095238095,
+      "test_unseen_query_accuracy": 0.2702380952380952,
+      "test_shift_accuracy": 0.3945578231292517,
+      "test_reflection_accuracy": 0.3826530612244898,
+      "history": [
+        {
+          "step": 500,
+          "loss": 0.2190622091293335,
+          "test_accuracy": 0.22363945578231292
+        },
+        {
+          "step": 1000,
+          "loss": 0.0014611391816288233,
+          "test_accuracy": 0.3741496598639456
+        },
+        {
+          "step": 1500,
+          "loss": 0.0002826834097504616,
+          "test_accuracy": 0.3843537414965986
+        },
+        {
+          "step": 2000,
+          "loss": 0.00013515328464563936,
+          "test_accuracy": 0.3852040816326531
+        },
+        {
+          "step": 2500,
+          "loss": 6.333079363685101e-05,
+          "test_accuracy": 0.38860544217687076
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "n_parameters": 69063,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.5918367346938775,
+      "test_seen_query_accuracy": 0.8690476190476191,
+      "test_unseen_query_accuracy": 0.48095238095238096,
+      "test_shift_accuracy": 0.608843537414966,
+      "test_reflection_accuracy": 0.5748299319727891,
+      "history": [
+        {
+          "step": 500,
+          "loss": 0.05934862419962883,
+          "test_accuracy": 0.40561224489795916
+        },
+        {
+          "step": 1000,
+          "loss": 0.0008098577382043004,
+          "test_accuracy": 0.5620748299319728
+        },
+        {
+          "step": 1500,
+          "loss": 0.00028959204792045057,
+          "test_accuracy": 0.5790816326530612
+        },
+        {
+          "step": 2000,
+          "loss": 0.00011930674372706562,
+          "test_accuracy": 0.5816326530612245
+        },
+        {
+          "step": 2500,
+          "loss": 9.382684220327064e-05,
+          "test_accuracy": 0.5918367346938775
+        }
+      ]
+    }
+  ],
+  "mean_test_accuracy": 0.6309523809523809
+}

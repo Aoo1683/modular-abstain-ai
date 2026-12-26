@@ -1,0 +1,105 @@
+{
+  "schema_version": "hangul_core.knowledge_pack.v1",
+  "pack_id": "ko_color_v1_surface_swap",
+  "language": "ko",
+  "task": "color_rewrite",
+  "description": "한국어 색 상태 추적 과제의 어휘·규칙·표현 템플릿을 담은 외부 지식 팩. 추론코어 가중치와 분리되어 있으며, 여기의 상태 이름·규칙 표면형·전이표만 바꾸면 같은 코어를 다시 학습하지 않고도 다른 한국어 표면을 실현할 수 있다.",
+  "states": [
+    {
+      "id": 0,
+      "name": "다홍"
+    },
+    {
+      "id": 1,
+      "name": "쪽빛"
+    },
+    {
+      "id": 2,
+      "name": "금색"
+    }
+  ],
+  "operations": [
+    {
+      "id": 0,
+      "name": "다음 색으로",
+      "aliases": [
+        "다음 색으로",
+        "다음 색"
+      ],
+      "transition": [
+        1,
+        2,
+        0
+      ],
+      "meaning": "현재 색의 다음 색: 다홍→쪽빛→금색→다홍"
+    },
+    {
+      "id": 1,
+      "name": "이전 색으로",
+      "aliases": [
+        "이전 색으로",
+        "이전 색"
+      ],
+      "transition": [
+        2,
+        0,
+        1
+      ],
+      "meaning": "현재 색의 이전 색: 다홍→금색→쪽빛→다홍"
+    },
+    {
+      "id": 2,
+      "name": "다홍과 쪽빛을 맞바꿔",
+      "aliases": [
+        "다홍과 쪽빛을 맞바꿔",
+        "다홍↔쪽빛"
+      ],
+      "transition": [
+        1,
+        0,
+        2
+      ],
+      "meaning": "다홍과 쪽빛을 맞바꾸고 금색은 유지"
+    },
+    {
+      "id": 3,
+      "name": "쪽빛과 금색을 맞바꿔",
+      "aliases": [
+        "쪽빛과 금색을 맞바꿔",
+        "쪽빛↔금색"
+      ],
+      "transition": [
+        0,
+        2,
+        1
+      ],
+      "meaning": "쪽빛과 금색을 맞바꾸고 다홍은 유지"
+    },
+    {
+      "id": 4,
+      "name": "다홍과 금색을 맞바꿔",
+      "aliases": [
+        "다홍과 금색을 맞바꿔",
+        "다홍↔금색"
+      ],
+      "transition": [
+        2,
+        1,
+        0
+      ],
+      "meaning": "다홍과 금색을 맞바꾸고 쪽빛은 유지"
+    }
+  ],
+  "surface": {
+    "thought_open": "<사고>",
+    "thought_close": "</사고>",
+    "arrow": "⇒",
+    "answer_open": "<최종답>",
+    "answer_close": "</최종답>"
+  },
+  "provenance": {
+    "source": "hangul_core v0 author-written color-rewrite rule pack",
+    "note": "합성 과제의 정답 규칙을 사람이 읽을 수 있는 지식으로 명시한 것이며, 사전학습된 외부 모델의 지식이 아니다.",
+    "surface_swap": "Korean state names renamed 빨강/파랑/노랑 → 다홍/쪽빛/금색; templates changed; transition ids untouched."
+  }
+}

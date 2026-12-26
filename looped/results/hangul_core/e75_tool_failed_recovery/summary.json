@@ -1,0 +1,19 @@
+{
+  "experiment": "hangul_core_e75_tool_failed_recovery",
+  "natural_failure_prompts": 39,
+  "stats": {
+    "failed_attempts": 39,
+    "tool_failed": 39,
+    "answer_none": 39,
+    "probe_in_reply": 39,
+    "recovery_path_in_reply": 39,
+    "pending_recovery_set": 39,
+    "recovery_has_probe": 39,
+    "recovery_paths_at_least_3": 39,
+    "retry_attempts": 39,
+    "retry_tool_answer": 39,
+    "retry_correct": 39,
+    "retry_pending_cleared": 39
+  },
+  "retry_phrase": "다시 시도"
+}

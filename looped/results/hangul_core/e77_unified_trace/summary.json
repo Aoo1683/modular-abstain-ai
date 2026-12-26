@@ -1,0 +1,56 @@
+{
+  "experiment": "hangul_core_e77_unified_trace",
+  "program_solved": true,
+  "program_followup_intent": "induced_rule_applied",
+  "kinds_after_program": [
+    "probe_proposal",
+    "promotion",
+    "tool_call"
+  ],
+  "kinds_after_all": [
+    "failure",
+    "probe_proposal",
+    "promotion",
+    "tool_call"
+  ],
+  "failure_intent": "tool_failed",
+  "retry_intent": "tool_answer",
+  "n_trace_records": 9,
+  "n_trace_turns": 7,
+  "all_records_have_required_fields": true,
+  "seq_contiguous": true,
+  "source_counts": {
+    "tool_event": 6,
+    "registry_call": 3
+  },
+  "kind_counts": {
+    "probe_proposal": 2,
+    "promotion": 1,
+    "tool_call": 5,
+    "failure": 1
+  },
+  "n_latency_samples": 3,
+  "latency_ms_median": 0.006099999154685065,
+  "latency_ms_p95": 0.006099999154685065,
+  "latency_ms_max": 0.017499998648418114,
+  "turn_latency_ms_median": 0.9688999998616055,
+  "turn_latency_ms_p95": 2.3815999993530568,
+  "trace_summary": {
+    "n_events": 9,
+    "n_turns": 7,
+    "kinds": {
+      "probe_proposal": 2,
+      "promotion": 1,
+      "tool_call": 5,
+      "failure": 1
+    },
+    "sources": {
+      "tool_event": 6,
+      "registry_call": 3
+    },
+    "n_tool_call_latencies": 3,
+    "total_tool_latency_ms": 0.02729999687289819,
+    "mean_tool_latency_ms": 0.00909999895763273
+  },
+  "call_history_len": 3
+}

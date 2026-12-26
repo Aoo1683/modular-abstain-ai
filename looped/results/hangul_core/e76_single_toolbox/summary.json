@@ -1,0 +1,19 @@
+{
+  "experiment": "hangul_core_e76_single_toolbox",
+  "checks": {
+    "tool_count_after_merge": 9,
+    "seq_tools_in_main": true,
+    "toolseq_registry_is_main": true,
+    "toolseq_composer_registry_is_main": true,
+    "affine_tools_is_main": true,
+    "d7_tools_is_main": true,
+    "korean_tools_is_main": true,
+    "program_tools_is_main": true,
+    "program_promoter_registry_is_main": true,
+    "seq_add1_call_ok": true,
+    "toolseq_dialogue_intent": "tool_sequence_solved",
+    "toolseq_dialogue_answer_correct": true,
+    "toolseq_trace_events": 1,
+    "unified_tool_events_after": 1
+  }
+}

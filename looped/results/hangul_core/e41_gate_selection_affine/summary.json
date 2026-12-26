@@ -1,0 +1,62 @@
+{
+  "experiment": "hangul_core_e41_gate_threshold_selection_and_affine_gate",
+  "threshold_selection": {
+    "discovery_split": "20261226",
+    "rule": "among thresholds with validation coverage >= 0.70, maximize validation accepted accuracy",
+    "validation_thresholds": {
+      "1": {
+        "accepted_n": 1176,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 0.7372449040412903
+      },
+      "2": {
+        "accepted_n": 858,
+        "coverage": 0.7295918464660645,
+        "accuracy_on_accepted": 0.9055944085121155
+      },
+      "3": {
+        "accepted_n": 302,
+        "coverage": 0.2568027079105377,
+        "accuracy_on_accepted": 0.9768211841583252
+      }
+    },
+    "selected_threshold": "2",
+    "heldout_splits": [
+      "20261227",
+      "20261228"
+    ],
+    "heldout_mean_coverage": 0.8741496801376343,
+    "heldout_mean_accuracy_on_accepted": 0.9209396541118622,
+    "note": "heldout splits are the same E39 splits not used to discover E37 gate; threshold selection is post-hoc on existing data, not a new independent training run"
+  },
+  "affine_e26_gate": {
+    "n": 3528,
+    "n_models": 3,
+    "thresholds": {
+      "1": {
+        "accepted_n": 3528,
+        "coverage": 1.0,
+        "accuracy_on_accepted": 0.307823121547699
+      },
+      "2": {
+        "accepted_n": 2774,
+        "coverage": 0.786281168460846,
+        "accuracy_on_accepted": 0.37094447016716003
+      },
+      "3": {
+        "accepted_n": 1299,
+        "coverage": 0.3681972920894623,
+        "accuracy_on_accepted": 0.7775211930274963
+      }
+    },
+    "all_examples_majority_accuracy": 0.307823121547699,
+    "individual_accuracy": [
+      0.3095238208770752,
+      0.30612245202064514,
+      0.32596370577812195
+    ],
+    "all_disagree_n": 754,
+    "all_disagree_majority_accuracy": 0.07559681683778763
+  },
+  "affine_e26_softmax_ensemble_accuracy": 0.2976190447807312
+}

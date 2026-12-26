@@ -1,0 +1,316 @@
+{
+  "experiment": "hangul_core_e18_evidence_gated_inference",
+  "policy": {
+    "decided": "exactly one candidate matches every demo -> answer",
+    "ambiguous": "more than one candidate matches every demo -> ask for another demo",
+    "inconsistent": "no candidate matches all demos -> state inconsistency, no answer"
+  },
+  "datasets": {
+    "clean_color_2demo": 15,
+    "clean_number_2demo": 50,
+    "color_1demo": 15,
+    "color_noisy_3demo": 30
+  },
+  "runs": {
+    "gru:gru_seed0": {
+      "clean_color_2demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 15,
+          "ambiguous": 0,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 1.0,
+        "commit_rate": 1.0,
+        "abstention_rate": 0.0,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_1demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 3,
+          "ambiguous": 12,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.2,
+        "abstention_rate": 0.8,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_noisy_3demo": {
+        "n": 30,
+        "status_counts": {
+          "decided": 0,
+          "ambiguous": 0,
+          "inconsistent": 30
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.0,
+        "abstention_rate": 1.0,
+        "decision_accuracy_when_committed": null,
+        "wrong_confident_commit_rate": 0.0
+      }
+    },
+    "gru:gru_seed1": {
+      "clean_color_2demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 15,
+          "ambiguous": 0,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 1.0,
+        "commit_rate": 1.0,
+        "abstention_rate": 0.0,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_1demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 3,
+          "ambiguous": 12,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.2,
+        "abstention_rate": 0.8,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_noisy_3demo": {
+        "n": 30,
+        "status_counts": {
+          "decided": 0,
+          "ambiguous": 0,
+          "inconsistent": 30
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.0,
+        "abstention_rate": 1.0,
+        "decision_accuracy_when_committed": null,
+        "wrong_confident_commit_rate": 0.0
+      }
+    },
+    "gru:gru_seed2": {
+      "clean_color_2demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 15,
+          "ambiguous": 0,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 1.0,
+        "commit_rate": 1.0,
+        "abstention_rate": 0.0,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_1demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 3,
+          "ambiguous": 12,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.2,
+        "abstention_rate": 0.8,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_noisy_3demo": {
+        "n": 30,
+        "status_counts": {
+          "decided": 0,
+          "ambiguous": 0,
+          "inconsistent": 30
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.0,
+        "abstention_rate": 1.0,
+        "decision_accuracy_when_committed": null,
+        "wrong_confident_commit_rate": 0.0
+      }
+    },
+    "rlt:rlt_seed0": {
+      "clean_color_2demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 15,
+          "ambiguous": 0,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 1.0,
+        "commit_rate": 1.0,
+        "abstention_rate": 0.0,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_1demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 3,
+          "ambiguous": 12,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.2,
+        "abstention_rate": 0.8,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_noisy_3demo": {
+        "n": 30,
+        "status_counts": {
+          "decided": 0,
+          "ambiguous": 0,
+          "inconsistent": 30
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.0,
+        "abstention_rate": 1.0,
+        "decision_accuracy_when_committed": null,
+        "wrong_confident_commit_rate": 0.0
+      }
+    },
+    "rlt:rlt_seed1": {
+      "clean_color_2demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 15,
+          "ambiguous": 0,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 1.0,
+        "commit_rate": 1.0,
+        "abstention_rate": 0.0,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_1demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 3,
+          "ambiguous": 12,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.2,
+        "abstention_rate": 0.8,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_noisy_3demo": {
+        "n": 30,
+        "status_counts": {
+          "decided": 0,
+          "ambiguous": 0,
+          "inconsistent": 30
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.0,
+        "abstention_rate": 1.0,
+        "decision_accuracy_when_committed": null,
+        "wrong_confident_commit_rate": 0.0
+      }
+    },
+    "rlt:rlt_seed2": {
+      "clean_color_2demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 15,
+          "ambiguous": 0,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 1.0,
+        "commit_rate": 1.0,
+        "abstention_rate": 0.0,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_1demo": {
+        "n": 15,
+        "status_counts": {
+          "decided": 3,
+          "ambiguous": 12,
+          "inconsistent": 0
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.2,
+        "abstention_rate": 0.8,
+        "decision_accuracy_when_committed": 1.0,
+        "wrong_confident_commit_rate": 0.0
+      },
+      "color_noisy_3demo": {
+        "n": 30,
+        "status_counts": {
+          "decided": 0,
+          "ambiguous": 0,
+          "inconsistent": 30
+        },
+        "forced_top1_accuracy": 0.6,
+        "commit_rate": 0.0,
+        "abstention_rate": 1.0,
+        "decision_accuracy_when_committed": null,
+        "wrong_confident_commit_rate": 0.0
+      }
+    }
+  },
+  "number_clean_run": {
+    "n": 50,
+    "status_counts": {
+      "decided": 50,
+      "ambiguous": 0,
+      "inconsistent": 0
+    },
+    "forced_top1_accuracy": 1.0,
+    "commit_rate": 1.0,
+    "abstention_rate": 0.0,
+    "decision_accuracy_when_committed": 1.0,
+    "wrong_confident_commit_rate": 0.0
+  },
+  "aggregate": {
+    "clean_color_2demo": {
+      "n": 15,
+      "forced_top1_accuracy": 1.0,
+      "commit_rate": 1.0,
+      "abstention_rate": 0.0,
+      "decision_accuracy_when_committed": 1.0,
+      "wrong_confident_commit_rate": 0.0,
+      "status_counts": {
+        "decided": 15,
+        "ambiguous": 0,
+        "inconsistent": 0
+      }
+    },
+    "color_1demo": {
+      "n": 15,
+      "forced_top1_accuracy": 0.6,
+      "commit_rate": 0.2,
+      "abstention_rate": 0.8,
+      "decision_accuracy_when_committed": 1.0,
+      "wrong_confident_commit_rate": 0.0,
+      "status_counts": {
+        "decided": 3,
+        "ambiguous": 12,
+        "inconsistent": 0
+      }
+    },
+    "color_noisy_3demo": {
+      "n": 30,
+      "forced_top1_accuracy": 0.6,
+      "commit_rate": 0.0,
+      "abstention_rate": 1.0,
+      "decision_accuracy_when_committed": null,
+      "wrong_confident_commit_rate": 0.0,
+      "status_counts": {
+        "decided": 0,
+        "ambiguous": 0,
+        "inconsistent": 30
+      }
+    }
+  }
+}

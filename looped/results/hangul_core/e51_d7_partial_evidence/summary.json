@@ -1,0 +1,22 @@
+{
+  "experiment": "hangul_core_e51_d7_partial_evidence",
+  "partial": {
+    "n": 1176,
+    "immediate_solved": 168,
+    "immediate_correct": 168,
+    "ambiguous": 1008,
+    "probe_resolved": 1008,
+    "probe_correct": 1008
+  },
+  "unified": {
+    "first": {
+      "intent": "d7_ambiguous",
+      "active": "d7",
+      "pending": true
+    },
+    "second_intent": "d7_verified_solved",
+    "second_active": "d7",
+    "second_answer": "별",
+    "expected": "별"
+  }
+}

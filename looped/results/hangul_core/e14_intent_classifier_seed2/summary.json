@@ -1,0 +1,393 @@
+{
+  "experiment": "hangul_core_e14_learned_dialogue_intent",
+  "config": {
+    "steps": 800,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 2,
+    "threads": 1,
+    "device": "cpu",
+    "out_dir": "results\\hangul_core\\e14_intent_classifier_seed2"
+  },
+  "n_train": 200,
+  "n_held_out": 82,
+  "vocab_size": 216,
+  "training": {
+    "steps": 800,
+    "batch_size": 64,
+    "lr": 0.001,
+    "seed": 2,
+    "last_batch_loss": 0.02544652298092842,
+    "train_accuracy": 1.0,
+    "elapsed_s": 2.02
+  },
+  "held_out_accuracy": 0.6707317073170732,
+  "keyword_baseline_accuracy": 0.2926829268292683,
+  "keyword_baseline_coverage": 0.34146341463414637,
+  "per_label": {
+    "explain": {
+      "n": 8,
+      "recall": 0.375,
+      "rule_recall": 0.375
+    },
+    "repeat_answer": {
+      "n": 8,
+      "recall": 1.0,
+      "rule_recall": 0.375
+    },
+    "repeat_problem": {
+      "n": 8,
+      "recall": 0.875,
+      "rule_recall": 0.375
+    },
+    "new_quiz": {
+      "n": 8,
+      "recall": 0.875,
+      "rule_recall": 0.875
+    },
+    "reset": {
+      "n": 8,
+      "recall": 0.625,
+      "rule_recall": 0.125
+    },
+    "help": {
+      "n": 8,
+      "recall": 1.0,
+      "rule_recall": 0.125
+    },
+    "greeting": {
+      "n": 8,
+      "recall": 0.5,
+      "rule_recall": 0.375
+    },
+    "list_tasks": {
+      "n": 8,
+      "recall": 0.75,
+      "rule_recall": 0.25
+    },
+    "correction": {
+      "n": 9,
+      "recall": 0.3333333333333333,
+      "rule_recall": 0.1111111111111111
+    },
+    "unsupported": {
+      "n": 9,
+      "recall": 0.4444444444444444,
+      "rule_recall": 0.0
+    }
+  },
+  "confusion": {
+    "explain": {
+      "explain": 3,
+      "repeat_answer": 0,
+      "repeat_problem": 1,
+      "new_quiz": 0,
+      "reset": 0,
+      "help": 1,
+      "greeting": 0,
+      "list_tasks": 0,
+      "correction": 2,
+      "unsupported": 1
+    },
+    "repeat_answer": {
+      "explain": 0,
+      "repeat_answer": 8,
+      "repeat_problem": 0,
+      "new_quiz": 0,
+      "reset": 0,
+      "help": 0,
+      "greeting": 0,
+      "list_tasks": 0,
+      "correction": 0,
+      "unsupported": 0
+    },
+    "repeat_problem": {
+      "explain": 0,
+      "repeat_answer": 0,
+      "repeat_problem": 7,
+      "new_quiz": 0,
+      "reset": 0,
+      "help": 0,
+      "greeting": 0,
+      "list_tasks": 0,
+      "correction": 1,
+      "unsupported": 0
+    },
+    "new_quiz": {
+      "explain": 0,
+      "repeat_answer": 0,
+      "repeat_problem": 0,
+      "new_quiz": 7,
+      "reset": 0,
+      "help": 1,
+      "greeting": 0,
+      "list_tasks": 0,
+      "correction": 0,
+      "unsupported": 0
+    },
+    "reset": {
+      "explain": 0,
+      "repeat_answer": 0,
+      "repeat_problem": 0,
+      "new_quiz": 1,
+      "reset": 5,
+      "help": 1,
+      "greeting": 0,
+      "list_tasks": 0,
+      "correction": 1,
+      "unsupported": 0
+    },
+    "help": {
+      "explain": 0,
+      "repeat_answer": 0,
+      "repeat_problem": 0,
+      "new_quiz": 0,
+      "reset": 0,
+      "help": 8,
+      "greeting": 0,
+      "list_tasks": 0,
+      "correction": 0,
+      "unsupported": 0
+    },
+    "greeting": {
+      "explain": 0,
+      "repeat_answer": 0,
+      "repeat_problem": 0,
+      "new_quiz": 0,
+      "reset": 2,
+      "help": 1,
+      "greeting": 4,
+      "list_tasks": 0,
+      "correction": 0,
+      "unsupported": 1
+    },
+    "list_tasks": {
+      "explain": 0,
+      "repeat_answer": 0,
+      "repeat_problem": 0,
+      "new_quiz": 0,
+      "reset": 0,
+      "help": 2,
+      "greeting": 0,
+      "list_tasks": 6,
+      "correction": 0,
+      "unsupported": 0
+    },
+    "correction": {
+      "explain": 0,
+      "repeat_answer": 1,
+      "repeat_problem": 1,
+      "new_quiz": 0,
+      "reset": 1,
+      "help": 2,
+      "greeting": 0,
+      "list_tasks": 1,
+      "correction": 3,
+      "unsupported": 0
+    },
+    "unsupported": {
+      "explain": 1,
+      "repeat_answer": 1,
+      "repeat_problem": 0,
+      "new_quiz": 0,
+      "reset": 0,
+      "help": 2,
+      "greeting": 0,
+      "list_tasks": 1,
+      "correction": 0,
+      "unsupported": 4
+    }
+  },
+  "mistakes": [
+    {
+      "text": "그렇게 된 까닭이 있어?",
+      "gold": "explain",
+      "pred": "help",
+      "confidence": 0.9093367457389832,
+      "rule_pred": null
+    },
+    {
+      "text": "좀 풀어서 설명해 줘",
+      "gold": "explain",
+      "pred": "repeat_problem",
+      "confidence": 0.5012426376342773,
+      "rule_pred": "explain"
+    },
+    {
+      "text": "어떤 식으로 계산했는지 알려줘",
+      "gold": "explain",
+      "pred": "unsupported",
+      "confidence": 0.41964566707611084,
+      "rule_pred": null
+    },
+    {
+      "text": "한 번 더 자세하게 들려줘",
+      "gold": "explain",
+      "pred": "correction",
+      "confidence": 0.6201357841491699,
+      "rule_pred": "repeat_problem"
+    },
+    {
+      "text": "그 답이 나온 경로를 보여줘",
+      "gold": "explain",
+      "pred": "correction",
+      "confidence": 0.4203346371650696,
+      "rule_pred": null
+    },
+    {
+      "text": "그 답 다시 검산해줘",
+      "gold": "repeat_problem",
+      "pred": "correction",
+      "confidence": 0.3328987956047058,
+      "rule_pred": null
+    },
+    {
+      "text": "이번엔 어떤 문제 줄 거야?",
+      "gold": "new_quiz",
+      "pred": "help",
+      "confidence": 0.4777904450893402,
+      "rule_pred": null
+    },
+    {
+      "text": "우리 대화 뭐 없던 걸로 하자",
+      "gold": "reset",
+      "pred": "help",
+      "confidence": 0.260096937417984,
+      "rule_pred": null
+    },
+    {
+      "text": "기억하고 있던 거 다 지워",
+      "gold": "reset",
+      "pred": "correction",
+      "confidence": 0.617542028427124,
+      "rule_pred": null
+    },
+    {
+      "text": "새로 출발할게",
+      "gold": "reset",
+      "pred": "new_quiz",
+      "confidence": 0.8803707361221313,
+      "rule_pred": null
+    },
+    {
+      "text": "좋은 하루 보내고 있었어?",
+      "gold": "greeting",
+      "pred": "unsupported",
+      "confidence": 0.6014956831932068,
+      "rule_pred": null
+    },
+    {
+      "text": "새로 인사드려요",
+      "gold": "greeting",
+      "pred": "reset",
+      "confidence": 0.7671878933906555,
+      "rule_pred": null
+    },
+    {
+      "text": "아침부터 반갑네",
+      "gold": "greeting",
+      "pred": "reset",
+      "confidence": 0.606249988079071,
+      "rule_pred": null
+    },
+    {
+      "text": "어서 와",
+      "gold": "greeting",
+      "pred": "help",
+      "confidence": 0.7355297803878784,
+      "rule_pred": null
+    },
+    {
+      "text": "무슨 숙제들을 도와줄 수 있는 거야?",
+      "gold": "list_tasks",
+      "pred": "help",
+      "confidence": 0.7574143409729004,
+      "rule_pred": "help"
+    },
+    {
+      "text": "어떤 것들 풀 수 있지?",
+      "gold": "list_tasks",
+      "pred": "help",
+      "confidence": 0.7563413381576538,
+      "rule_pred": null
+    },
+    {
+      "text": "오답이라고 생각해",
+      "gold": "correction",
+      "pred": "repeat_answer",
+      "confidence": 0.5706952810287476,
+      "rule_pred": null
+    },
+    {
+      "text": "다시 좀 봐 줘",
+      "gold": "correction",
+      "pred": "repeat_problem",
+      "confidence": 0.5188411474227905,
+      "rule_pred": null
+    },
+    {
+      "text": "네 풀이에 문제가 있어",
+      "gold": "correction",
+      "pred": "list_tasks",
+      "confidence": 0.5524064898490906,
+      "rule_pred": null
+    },
+    {
+      "text": "그 결론은 납득이 안 가",
+      "gold": "correction",
+      "pred": "help",
+      "confidence": 0.7683839797973633,
+      "rule_pred": null
+    },
+    {
+      "text": "좀 이상한데?",
+      "gold": "correction",
+      "pred": "reset",
+      "confidence": 0.4592505395412445,
+      "rule_pred": null
+    },
+    {
+      "text": "다른 결과가 나와야 해",
+      "gold": "correction",
+      "pred": "help",
+      "confidence": 0.5666828751564026,
+      "rule_pred": null
+    },
+    {
+      "text": "주말에 뭐 할까?",
+      "gold": "unsupported",
+      "pred": "help",
+      "confidence": 0.8310326337814331,
+      "rule_pred": null
+    },
+    {
+      "text": "근처 괜찮은 카페 알려 줘",
+      "gold": "unsupported",
+      "pred": "help",
+      "confidence": 0.7464130520820618,
+      "rule_pred": null
+    },
+    {
+      "text": "지금 스트레스 받는데 위로해 줘",
+      "gold": "unsupported",
+      "pred": "repeat_answer",
+      "confidence": 0.39778342843055725,
+      "rule_pred": null
+    },
+    {
+      "text": "자장가 불러 줘",
+      "gold": "unsupported",
+      "pred": "explain",
+      "confidence": 0.6190007925033569,
+      "rule_pred": null
+    },
+    {
+      "text": "어제 꿈에 네가 나왔어",
+      "gold": "unsupported",
+      "pred": "list_tasks",
+      "confidence": 0.9889127612113953,
+      "rule_pred": null
+    }
+  ],
+  "rule_coverage": 0.34146341463414637
+}

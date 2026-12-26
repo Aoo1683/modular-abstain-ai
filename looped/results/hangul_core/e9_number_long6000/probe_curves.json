@@ -1,0 +1,242 @@
+{
+  "0": [
+    {
+      "step": 0,
+      "id_answer": 0.102,
+      "ood_answer": 0.097,
+      "ood_thought": 0.0
+    },
+    {
+      "step": 500,
+      "id_answer": 0.932,
+      "ood_answer": 0.159,
+      "ood_thought": 0.087
+    },
+    {
+      "step": 1000,
+      "id_answer": 0.891,
+      "ood_answer": 0.189,
+      "ood_thought": 0.117
+    },
+    {
+      "step": 1500,
+      "id_answer": 0.951,
+      "ood_answer": 0.256,
+      "ood_thought": 0.186
+    },
+    {
+      "step": 2000,
+      "id_answer": 0.992,
+      "ood_answer": 0.545,
+      "ood_thought": 0.384
+    },
+    {
+      "step": 2500,
+      "id_answer": 1.0,
+      "ood_answer": 0.65,
+      "ood_thought": 0.453
+    },
+    {
+      "step": 3000,
+      "id_answer": 1.0,
+      "ood_answer": 0.664,
+      "ood_thought": 0.553
+    },
+    {
+      "step": 3500,
+      "id_answer": 1.0,
+      "ood_answer": 0.944,
+      "ood_thought": 0.93
+    },
+    {
+      "step": 4000,
+      "id_answer": 1.0,
+      "ood_answer": 0.997,
+      "ood_thought": 0.995
+    },
+    {
+      "step": 4500,
+      "id_answer": 1.0,
+      "ood_answer": 0.998,
+      "ood_thought": 0.998
+    },
+    {
+      "step": 5000,
+      "id_answer": 1.0,
+      "ood_answer": 0.998,
+      "ood_thought": 0.998
+    },
+    {
+      "step": 5500,
+      "id_answer": 1.0,
+      "ood_answer": 0.998,
+      "ood_thought": 0.998
+    },
+    {
+      "step": 6000,
+      "id_answer": 1.0,
+      "ood_answer": 1.0,
+      "ood_thought": 1.0
+    }
+  ],
+  "1": [
+    {
+      "step": 0,
+      "id_answer": 0.1,
+      "ood_answer": 0.134,
+      "ood_thought": 0.0
+    },
+    {
+      "step": 500,
+      "id_answer": 0.77,
+      "ood_answer": 0.17,
+      "ood_thought": 0.066
+    },
+    {
+      "step": 1000,
+      "id_answer": 0.941,
+      "ood_answer": 0.205,
+      "ood_thought": 0.134
+    },
+    {
+      "step": 1500,
+      "id_answer": 0.973,
+      "ood_answer": 0.234,
+      "ood_thought": 0.156
+    },
+    {
+      "step": 2000,
+      "id_answer": 0.984,
+      "ood_answer": 0.323,
+      "ood_thought": 0.27
+    },
+    {
+      "step": 2500,
+      "id_answer": 0.994,
+      "ood_answer": 0.602,
+      "ood_thought": 0.48
+    },
+    {
+      "step": 3000,
+      "id_answer": 1.0,
+      "ood_answer": 0.817,
+      "ood_thought": 0.755
+    },
+    {
+      "step": 3500,
+      "id_answer": 1.0,
+      "ood_answer": 0.991,
+      "ood_thought": 0.988
+    },
+    {
+      "step": 4000,
+      "id_answer": 1.0,
+      "ood_answer": 0.994,
+      "ood_thought": 0.992
+    },
+    {
+      "step": 4500,
+      "id_answer": 1.0,
+      "ood_answer": 0.998,
+      "ood_thought": 0.998
+    },
+    {
+      "step": 5000,
+      "id_answer": 1.0,
+      "ood_answer": 0.989,
+      "ood_thought": 0.989
+    },
+    {
+      "step": 5500,
+      "id_answer": 1.0,
+      "ood_answer": 0.983,
+      "ood_thought": 0.981
+    },
+    {
+      "step": 6000,
+      "id_answer": 1.0,
+      "ood_answer": 0.98,
+      "ood_thought": 0.977
+    }
+  ],
+  "2": [
+    {
+      "step": 0,
+      "id_answer": 0.105,
+      "ood_answer": 0.105,
+      "ood_thought": 0.0
+    },
+    {
+      "step": 500,
+      "id_answer": 0.756,
+      "ood_answer": 0.17,
+      "ood_thought": 0.048
+    },
+    {
+      "step": 1000,
+      "id_answer": 0.883,
+      "ood_answer": 0.2,
+      "ood_thought": 0.123
+    },
+    {
+      "step": 1500,
+      "id_answer": 0.975,
+      "ood_answer": 0.206,
+      "ood_thought": 0.141
+    },
+    {
+      "step": 2000,
+      "id_answer": 0.988,
+      "ood_answer": 0.223,
+      "ood_thought": 0.189
+    },
+    {
+      "step": 2500,
+      "id_answer": 0.988,
+      "ood_answer": 0.338,
+      "ood_thought": 0.291
+    },
+    {
+      "step": 3000,
+      "id_answer": 0.99,
+      "ood_answer": 0.617,
+      "ood_thought": 0.497
+    },
+    {
+      "step": 3500,
+      "id_answer": 1.0,
+      "ood_answer": 0.777,
+      "ood_thought": 0.684
+    },
+    {
+      "step": 4000,
+      "id_answer": 1.0,
+      "ood_answer": 0.914,
+      "ood_thought": 0.887
+    },
+    {
+      "step": 4500,
+      "id_answer": 1.0,
+      "ood_answer": 0.955,
+      "ood_thought": 0.945
+    },
+    {
+      "step": 5000,
+      "id_answer": 1.0,
+      "ood_answer": 0.992,
+      "ood_thought": 0.986
+    },
+    {
+      "step": 5500,
+      "id_answer": 1.0,
+      "ood_answer": 0.995,
+      "ood_thought": 0.992
+    },
+    {
+      "step": 6000,
+      "id_answer": 1.0,
+      "ood_answer": 0.994,
+      "ood_thought": 0.994
+    }
+  ]
+}

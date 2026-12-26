@@ -1,0 +1,2507 @@
+{
+  "architectures": {
+    "rlt_init05": {
+      "n": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_parameters": 128950,
+      "vocab_size": 310,
+      "config": {
+        "arch": "rlt",
+        "benchmark": "color_rewrite",
+        "tokenizer": "bpe",
+        "prompt_style": "compact",
+        "d_model": 64,
+        "d_ff": 128,
+        "ffn_depth": 2,
+        "max_pos": 160,
+        "steps": 1500,
+        "batch_size": 64,
+        "lr": 0.001,
+        "weight_decay": 0.01,
+        "warmup_frac": 0.05,
+        "init_scale": 0.5,
+        "gate_bias_init": 0.0,
+        "state_norm_mode": "none",
+        "bpe_vocab_size": 500,
+        "data_seed": 20261226
+      },
+      "aggregate": {
+        "time_train_s": {
+          "n": 3,
+          "mean": 387.91633333333334,
+          "sd": 26.11629767661054,
+          "min": 372.644,
+          "max": 418.072
+        },
+        "time_total_s": {
+          "n": 3,
+          "mean": 413.4376666666667,
+          "sd": 33.995375661012105,
+          "min": 393.122,
+          "max": 452.684
+        },
+        "id_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.9843047527296082,
+          "sd": 0.010360188121862799,
+          "min": 0.9782032755298651,
+          "max": 0.996266859344894
+        },
+        "id_tf_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.7654320987654321,
+          "sd": 0.12678329435822655,
+          "min": 0.6866096866096866,
+          "max": 0.9116809116809117
+        },
+        "id_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.7654320987654321,
+          "sd": 0.12678329435822655,
+          "min": 0.6866096866096866,
+          "max": 0.9116809116809117
+        },
+        "id_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.8159722222222222,
+          "sd": 0.10842010413886109,
+          "min": 0.7291666666666666,
+          "max": 0.9375
+        },
+        "id_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.7777777777777778,
+          "sd": 0.13832350199334786,
+          "min": 0.6979166666666666,
+          "max": 0.9375
+        },
+        "id_free_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.7777777777777778,
+          "sd": 0.13832350199334786,
+          "min": 0.6979166666666666,
+          "max": 0.9375
+        },
+        "ood_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.6467592592592593,
+          "sd": 0.012450777571698764,
+          "min": 0.6377777777777778,
+          "max": 0.6609722222222222
+        },
+        "ood_tf_format_rate": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 0.3107638888888889,
+          "sd": 0.08074316634884365,
+          "min": 0.22916666666666666,
+          "max": 0.390625
+        },
+        "ood_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.0763888888888889,
+          "sd": 0.043368041655544434,
+          "min": 0.041666666666666664,
+          "max": 0.125
+        },
+        "ood_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_free_format_rate": {
+          "n": 3,
+          "mean": 0.20833333333333334,
+          "sd": 0.03608439182435161,
+          "min": 0.1875,
+          "max": 0.25
+        },
+        "ood_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "by_seed": [
+        {
+          "seed": 0,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 418.072,
+          "time_total_s": 452.684,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.996266859344894,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.9116809116809117,
+          "id_tf_completion_exact_accuracy": 0.9116809116809117,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.9375,
+          "id_free_full_accuracy": 0.9375,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.9375,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6609722222222222,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.22916666666666666,
+          "ood_free_answer_accuracy": 0.0625,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.1875,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 1,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 373.033,
+          "time_total_s": 394.507,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9784441233140655,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.6866096866096866,
+          "id_tf_completion_exact_accuracy": 0.6866096866096866,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.7291666666666666,
+          "id_free_full_accuracy": 0.6979166666666666,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.6979166666666666,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6377777777777778,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.390625,
+          "ood_free_answer_accuracy": 0.125,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.25,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 2,
+          "n_parameters": 128950,
+          "vocab_size": 310,
+          "time_train_s": 372.644,
+          "time_total_s": 393.122,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9782032755298651,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.698005698005698,
+          "id_tf_completion_exact_accuracy": 0.698005698005698,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.78125,
+          "id_free_full_accuracy": 0.6979166666666666,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.6979166666666666,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6415277777777778,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.3125,
+          "ood_free_answer_accuracy": 0.041666666666666664,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.1875,
+          "ood_free_thought_exact_accuracy": 0.0
+        }
+      ],
+      "by_length": {
+        "id": {
+          "1": {
+            "length": 1,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "2": {
+            "length": 2,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "3": {
+            "length": 3,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.986111111111111,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.986111111111111,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.986111111111111,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9993055555555556,
+              "sd": 0.0006014065304058901,
+              "min": 0.9989583333333333,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            }
+          },
+          "4": {
+            "length": 4,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9375,
+              "sd": 0.07511565157216647,
+              "min": 0.8541666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9375,
+              "sd": 0.07511565157216647,
+              "min": 0.8541666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9375,
+              "sd": 0.07511565157216647,
+              "min": 0.8541666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9968434343434344,
+              "sd": 0.003942549241413118,
+              "min": 0.9924242424242424,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.08333333333333331,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            }
+          },
+          "5": {
+            "length": 5,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.07216878364870322,
+              "min": 0.875,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.07216878364870322,
+              "min": 0.875,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9166666666666666,
+              "sd": 0.07216878364870322,
+              "min": 0.875,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9965277777777778,
+              "sd": 0.0030070326520293222,
+              "min": 0.9947916666666666,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9444444444444444,
+              "sd": 0.0962250448649376,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9444444444444444,
+              "sd": 0.0962250448649376,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9444444444444444,
+              "sd": 0.0962250448649376,
+              "min": 0.8333333333333334,
+              "max": 1.0
+            }
+          },
+          "6": {
+            "length": 6,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4930555555555556,
+              "sd": 0.13555014788849398,
+              "min": 0.3541666666666667,
+              "max": 0.625
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4930555555555556,
+              "sd": 0.13555014788849398,
+              "min": 0.3541666666666667,
+              "max": 0.625
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4930555555555556,
+              "sd": 0.13555014788849398,
+              "min": 0.3541666666666667,
+              "max": 0.625
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9724893162393162,
+              "sd": 0.012473605159012425,
+              "min": 0.9607371794871795,
+              "max": 0.9855769230769231
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.12729376930432887,
+              "min": 0.4166666666666667,
+              "max": 0.6666666666666666
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.4722222222222222,
+              "sd": 0.20971762320196524,
+              "min": 0.25,
+              "max": 0.6666666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4722222222222222,
+              "sd": 0.20971762320196524,
+              "min": 0.25,
+              "max": 0.6666666666666666
+            }
+          },
+          "7": {
+            "length": 7,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.6041666666666666,
+              "sd": 0.36502948891531733,
+              "min": 0.25,
+              "max": 0.9791666666666666
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.6041666666666666,
+              "sd": 0.36502948891531733,
+              "min": 0.25,
+              "max": 0.9791666666666666
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.6041666666666666,
+              "sd": 0.36502948891531733,
+              "min": 0.25,
+              "max": 0.9791666666666666
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9771825396825397,
+              "sd": 0.021258591978273466,
+              "min": 0.9568452380952381,
+              "max": 0.9992559523809523
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.6666666666666666,
+              "sd": 0.3004626062886658,
+              "min": 0.3333333333333333,
+              "max": 0.9166666666666666
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.37577081273524116,
+              "min": 0.16666666666666666,
+              "max": 0.9166666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.37577081273524116,
+              "min": 0.16666666666666666,
+              "max": 0.9166666666666666
+            }
+          },
+          "8": {
+            "length": 8,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3472222222222222,
+              "sd": 0.3488157876353989,
+              "min": 0.14583333333333334,
+              "max": 0.75
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3472222222222222,
+              "sd": 0.3488157876353989,
+              "min": 0.14583333333333334,
+              "max": 0.75
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3472222222222222,
+              "sd": 0.3488157876353989,
+              "min": 0.14583333333333334,
+              "max": 0.75
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9601851851851851,
+              "sd": 0.027404904790645848,
+              "min": 0.9416666666666667,
+              "max": 0.9916666666666667
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5,
+              "sd": 0.36324157862838946,
+              "min": 0.25,
+              "max": 0.9166666666666666
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.3888888888888889,
+              "sd": 0.4589642122738418,
+              "min": 0.08333333333333333,
+              "max": 0.9166666666666666
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3888888888888889,
+              "sd": 0.4589642122738418,
+              "min": 0.08333333333333333,
+              "max": 0.9166666666666666
+            }
+          }
+        },
+        "ood": {
+          "9": {
+            "length": 9,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.5208333333333334,
+              "sd": 0.0,
+              "min": 0.5208333333333334,
+              "max": 0.5208333333333334
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6872829861111112,
+              "sd": 0.039345402074755675,
+              "min": 0.6419270833333334,
+              "max": 0.7122395833333334
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.08333333333333333,
+              "sd": 0.08333333333333333,
+              "min": 0.0,
+              "max": 0.16666666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "10": {
+            "length": 10,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3958333333333333,
+              "sd": 0.0,
+              "min": 0.3958333333333333,
+              "max": 0.3958333333333333
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6321486928104575,
+              "sd": 0.0036934520669985827,
+              "min": 0.6286764705882353,
+              "max": 0.6360294117647058
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.3055555555555556,
+              "sd": 0.17347216662217774,
+              "min": 0.16666666666666666,
+              "max": 0.5
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.75,
+              "sd": 0.22047927592204922,
+              "min": 0.5833333333333334,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "12": {
+            "length": 12,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.1111111111111111,
+              "sd": 0.1747186892417934,
+              "min": 0.0,
+              "max": 0.3125
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6732456140350878,
+              "sd": 0.030465885941775885,
+              "min": 0.6535087719298246,
+              "max": 0.7083333333333334
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "16": {
+            "length": 16,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.21527777777777776,
+              "sd": 0.18672680082984378,
+              "min": 0.0,
+              "max": 0.3333333333333333
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.607487922705314,
+              "sd": 0.023068205882302614,
+              "min": 0.5828804347826086,
+              "max": 0.6286231884057971
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        }
+      }
+    },
+    "ffn_d2ff176": {
+      "n": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_parameters": 128854,
+      "vocab_size": 310,
+      "config": {
+        "arch": "ffn",
+        "benchmark": "color_rewrite",
+        "tokenizer": "bpe",
+        "prompt_style": "compact",
+        "d_model": 64,
+        "d_ff": 176,
+        "ffn_depth": 2,
+        "max_pos": 160,
+        "steps": 1500,
+        "batch_size": 64,
+        "lr": 0.001,
+        "weight_decay": 0.01,
+        "warmup_frac": 0.05,
+        "init_scale": 1.0,
+        "gate_bias_init": 0.0,
+        "state_norm_mode": "none",
+        "bpe_vocab_size": 500,
+        "data_seed": 20261226
+      },
+      "aggregate": {
+        "time_train_s": {
+          "n": 3,
+          "mean": 22.118333333333332,
+          "sd": 3.0968541026876513,
+          "min": 18.543,
+          "max": 23.963
+        },
+        "time_total_s": {
+          "n": 3,
+          "mean": 26.166666666666668,
+          "sd": 3.52621529877762,
+          "min": 22.095,
+          "max": 28.221
+        },
+        "id_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 0.9990503323836657,
+          "sd": 0.0016448725617937783,
+          "min": 0.9971509971509972,
+          "max": 1.0
+        },
+        "id_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.9273041104688503,
+          "sd": 0.005213580383097791,
+          "min": 0.9213631984585742,
+          "max": 0.9311175337186898
+        },
+        "id_tf_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.315289648622982,
+          "sd": 0.011514107932556647,
+          "min": 0.30484330484330485,
+          "max": 0.32763532763532766
+        },
+        "id_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.315289648622982,
+          "sd": 0.011514107932556647,
+          "min": 0.30484330484330485,
+          "max": 0.32763532763532766
+        },
+        "id_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 0.9990503323836657,
+          "sd": 0.0016448725617937783,
+          "min": 0.9971509971509972,
+          "max": 1.0
+        },
+        "id_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.579861111111111,
+          "sd": 0.03348489847566999,
+          "min": 0.5416666666666666,
+          "max": 0.6041666666666666
+        },
+        "id_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.3645833333333333,
+          "sd": 0.020833333333333343,
+          "min": 0.34375,
+          "max": 0.3854166666666667
+        },
+        "id_free_format_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "sd": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "id_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.3645833333333333,
+          "sd": 0.020833333333333343,
+          "min": 0.34375,
+          "max": 0.3854166666666667
+        },
+        "ood_tf_answer_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_token_accuracy": {
+          "n": 3,
+          "mean": 0.6652777777777777,
+          "sd": 0.03574628747018683,
+          "min": 0.6241666666666666,
+          "max": 0.6890277777777778
+        },
+        "ood_tf_format_rate": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_completion_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_tf_answer_token_exact_accuracy": {
+          "n": 3,
+          "mean": 0.3420138888888889,
+          "sd": 0.1201684894491126,
+          "min": 0.2552083333333333,
+          "max": 0.4791666666666667
+        },
+        "ood_free_answer_accuracy": {
+          "n": 3,
+          "mean": 0.04861111111111111,
+          "sd": 0.024056261216234408,
+          "min": 0.020833333333333332,
+          "max": 0.0625
+        },
+        "ood_free_full_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ood_free_format_rate": {
+          "n": 3,
+          "mean": 0.2569444444444444,
+          "sd": 0.03182344232608224,
+          "min": 0.22916666666666666,
+          "max": 0.2916666666666667
+        },
+        "ood_free_thought_exact_accuracy": {
+          "n": 3,
+          "mean": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "by_seed": [
+        {
+          "seed": 0,
+          "n_parameters": 128854,
+          "vocab_size": 310,
+          "time_train_s": 18.543,
+          "time_total_s": 22.095,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9213631984585742,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.30484330484330485,
+          "id_tf_completion_exact_accuracy": 0.30484330484330485,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.6041666666666666,
+          "id_free_full_accuracy": 0.34375,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.34375,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6826388888888889,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.4791666666666667,
+          "ood_free_answer_accuracy": 0.0625,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.22916666666666666,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 1,
+          "n_parameters": 128854,
+          "vocab_size": 310,
+          "time_train_s": 23.963,
+          "time_total_s": 28.184,
+          "id_tf_answer_accuracy": 0.9971509971509972,
+          "id_tf_token_accuracy": 0.9294315992292871,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.31339031339031337,
+          "id_tf_completion_exact_accuracy": 0.31339031339031337,
+          "id_tf_answer_token_exact_accuracy": 0.9971509971509972,
+          "id_free_answer_accuracy": 0.5416666666666666,
+          "id_free_full_accuracy": 0.3854166666666667,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.3854166666666667,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6890277777777778,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.2916666666666667,
+          "ood_free_answer_accuracy": 0.0625,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.2916666666666667,
+          "ood_free_thought_exact_accuracy": 0.0
+        },
+        {
+          "seed": 2,
+          "n_parameters": 128854,
+          "vocab_size": 310,
+          "time_train_s": 23.849,
+          "time_total_s": 28.221,
+          "id_tf_answer_accuracy": 1.0,
+          "id_tf_token_accuracy": 0.9311175337186898,
+          "id_tf_format_rate": 1.0,
+          "id_tf_thought_exact_accuracy": 0.32763532763532766,
+          "id_tf_completion_exact_accuracy": 0.32763532763532766,
+          "id_tf_answer_token_exact_accuracy": 1.0,
+          "id_free_answer_accuracy": 0.59375,
+          "id_free_full_accuracy": 0.3645833333333333,
+          "id_free_format_rate": 1.0,
+          "id_free_thought_exact_accuracy": 0.3645833333333333,
+          "ood_tf_answer_accuracy": 0.0,
+          "ood_tf_token_accuracy": 0.6241666666666666,
+          "ood_tf_format_rate": 0.0,
+          "ood_tf_thought_exact_accuracy": 0.0,
+          "ood_tf_completion_exact_accuracy": 0.0,
+          "ood_tf_answer_token_exact_accuracy": 0.2552083333333333,
+          "ood_free_answer_accuracy": 0.020833333333333332,
+          "ood_free_full_accuracy": 0.0,
+          "ood_free_format_rate": 0.25,
+          "ood_free_thought_exact_accuracy": 0.0
+        }
+      ],
+      "by_length": {
+        "id": {
+          "1": {
+            "length": 1,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "2": {
+            "length": 2,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9930555555555556,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9930555555555556,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9930555555555556,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9996141975308642,
+              "sd": 0.0006682294782287525,
+              "min": 0.9988425925925926,
+              "max": 1.0
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9722222222222222,
+              "sd": 0.048112522432468836,
+              "min": 0.9166666666666666,
+              "max": 1.0
+            }
+          },
+          "3": {
+            "length": 3,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4791666666666667,
+              "sd": 0.10416666666666669,
+              "min": 0.375,
+              "max": 0.5833333333333334
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4791666666666667,
+              "sd": 0.10416666666666669,
+              "min": 0.375,
+              "max": 0.5833333333333334
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.4791666666666667,
+              "sd": 0.10416666666666669,
+              "min": 0.375,
+              "max": 0.5833333333333334
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9701388888888889,
+              "sd": 0.004697135159190523,
+              "min": 0.965625,
+              "max": 0.975
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.47222222222222227,
+              "sd": 0.09622504486493764,
+              "min": 0.4166666666666667,
+              "max": 0.5833333333333334
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.47222222222222227,
+              "sd": 0.09622504486493764,
+              "min": 0.4166666666666667,
+              "max": 0.5833333333333334
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.47222222222222227,
+              "sd": 0.09622504486493764,
+              "min": 0.4166666666666667,
+              "max": 0.5833333333333334
+            }
+          },
+          "4": {
+            "length": 4,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.375,
+              "sd": 0.0625,
+              "min": 0.3125,
+              "max": 0.4375
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.375,
+              "sd": 0.0625,
+              "min": 0.3125,
+              "max": 0.4375
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.375,
+              "sd": 0.0625,
+              "min": 0.3125,
+              "max": 0.4375
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9602272727272727,
+              "sd": 0.005681818181818177,
+              "min": 0.9545454545454546,
+              "max": 0.9659090909090909
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.048112522432468836,
+              "min": 0.5,
+              "max": 0.5833333333333334
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.3055555555555556,
+              "sd": 0.1272937693043289,
+              "min": 0.16666666666666666,
+              "max": 0.4166666666666667
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.3055555555555556,
+              "sd": 0.1272937693043289,
+              "min": 0.16666666666666666,
+              "max": 0.4166666666666667
+            }
+          },
+          "5": {
+            "length": 5,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.125,
+              "sd": 0.020833333333333336,
+              "min": 0.10416666666666667,
+              "max": 0.14583333333333334
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.125,
+              "sd": 0.020833333333333336,
+              "min": 0.10416666666666667,
+              "max": 0.14583333333333334
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.125,
+              "sd": 0.020833333333333336,
+              "min": 0.10416666666666667,
+              "max": 0.14583333333333334
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.9328703703703703,
+              "sd": 0.005779798713957779,
+              "min": 0.9262152777777778,
+              "max": 0.9366319444444444
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.4722222222222222,
+              "sd": 0.1734721666221777,
+              "min": 0.3333333333333333,
+              "max": 0.6666666666666666
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.16666666666666666,
+              "sd": 0.14433756729740643,
+              "min": 0.0,
+              "max": 0.25
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.16666666666666666,
+              "sd": 0.14433756729740643,
+              "min": 0.0,
+              "max": 0.25
+            }
+          },
+          "6": {
+            "length": 6,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.8939636752136753,
+              "sd": 0.011369549494547425,
+              "min": 0.8838141025641025,
+              "max": 0.90625
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.25,
+              "sd": 0.08333333333333333,
+              "min": 0.16666666666666666,
+              "max": 0.3333333333333333
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "7": {
+            "length": 7,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.9930555555555556,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.9930555555555556,
+              "sd": 0.012028130608117225,
+              "min": 0.9791666666666666,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.013888888888888888,
+              "sd": 0.012028130608117202,
+              "min": 0.0,
+              "max": 0.020833333333333332
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.013888888888888888,
+              "sd": 0.012028130608117202,
+              "min": 0.0,
+              "max": 0.020833333333333332
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.013888888888888888,
+              "sd": 0.012028130608117202,
+              "min": 0.0,
+              "max": 0.020833333333333332
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.8940972222222222,
+              "sd": 0.011168978421823078,
+              "min": 0.8831845238095238,
+              "max": 0.9055059523809523
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.4444444444444445,
+              "sd": 0.0481125224324688,
+              "min": 0.4166666666666667,
+              "max": 0.5
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "8": {
+            "length": 8,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.006944444444444444,
+              "sd": 0.012028130608117202,
+              "min": 0.0,
+              "max": 0.020833333333333332
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.006944444444444444,
+              "sd": 0.012028130608117202,
+              "min": 0.0,
+              "max": 0.020833333333333332
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.006944444444444444,
+              "sd": 0.012028130608117202,
+              "min": 0.0,
+              "max": 0.020833333333333332
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.874537037037037,
+              "sd": 0.012602460730385324,
+              "min": 0.8652777777777778,
+              "max": 0.8888888888888888
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.5,
+              "sd": 0.16666666666666666,
+              "min": 0.3333333333333333,
+              "max": 0.6666666666666666
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 1.0,
+              "sd": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        },
+        "ood": {
+          "9": {
+            "length": 9,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.5347222222222222,
+              "sd": 0.36403728950225434,
+              "min": 0.22916666666666666,
+              "max": 0.9375
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6694878472222222,
+              "sd": 0.029037723409162733,
+              "min": 0.6477864583333334,
+              "max": 0.7024739583333334
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.1111111111111111,
+              "sd": 0.04811252243246881,
+              "min": 0.08333333333333333,
+              "max": 0.16666666666666666
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "10": {
+            "length": 10,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.2638888888888889,
+              "sd": 0.12557737027795224,
+              "min": 0.14583333333333334,
+              "max": 0.3958333333333333
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.65625,
+              "sd": 0.04056631707851818,
+              "min": 0.6139705882352942,
+              "max": 0.6948529411764706
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.1388888888888889,
+              "sd": 0.09622504486493763,
+              "min": 0.08333333333333333,
+              "max": 0.25
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.5277777777777778,
+              "sd": 0.3367876570272817,
+              "min": 0.16666666666666666,
+              "max": 0.8333333333333334
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "12": {
+            "length": 12,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.27083333333333337,
+              "sd": 0.09547032697824669,
+              "min": 0.16666666666666666,
+              "max": 0.3541666666666667
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.7054093567251462,
+              "sd": 0.04462845020284656,
+              "min": 0.6584429824561403,
+              "max": 0.7472587719298246
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.16666666666666669,
+              "sd": 0.22047927592204922,
+              "min": 0.0,
+              "max": 0.4166666666666667
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "16": {
+            "length": 16,
+            "teacher_forced_answer_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_answer_token_exact_accuracy": {
+              "n": 3,
+              "mean": 0.2986111111111111,
+              "sd": 0.03182344232608222,
+              "min": 0.2708333333333333,
+              "max": 0.3333333333333333
+            },
+            "teacher_forced_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_format_rate": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_full_completion_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "teacher_forced_token_accuracy": {
+              "n": 3,
+              "mean": 0.6358695652173914,
+              "sd": 0.06091948490029031,
+              "min": 0.5797101449275363,
+              "max": 0.7006340579710145
+            },
+            "free_generation_answer_accuracy": {
+              "n": 3,
+              "mean": 0.05555555555555555,
+              "sd": 0.09622504486493762,
+              "min": 0.0,
+              "max": 0.16666666666666666
+            },
+            "free_generation_format_rate": {
+              "n": 3,
+              "mean": 0.22222222222222224,
+              "sd": 0.20971762320196527,
+              "min": 0.0,
+              "max": 0.4166666666666667
+            },
+            "free_generation_full_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "free_generation_thought_exact_accuracy": {
+              "n": 3,
+              "mean": 0.0,
+              "sd": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "protocol": {
+    "step_count": 1500,
+    "batch_size": 64,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "id_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ood_lengths": [
+      9,
+      10,
+      12,
+      16
+    ],
+    "chance_answer_accuracy": 0.3333333333333333,
+    "train_examples": 351,
+    "id_examples": 351,
+    "ood_examples": 192,
+    "generation_examples_per_length": 12,
+    "train_id_prompt_overlap": 53,
+    "train_ood_prompt_overlap": 0,
+    "note": "Equal parameter count to within 0.08%, same data/tokenizer/steps/batch/decoding. RLT-lite is sequential over tokens and far slower per training step; not FLOP-matched."
+  }
+}

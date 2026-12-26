@@ -1,0 +1,21 @@
+{
+  "experiment": "hangul_core_e60_program_dialogue",
+  "n": 700,
+  "intent_counts": {
+    "program_abstain": 187,
+    "program_solved": 513
+  },
+  "promoted_count": 491,
+  "followup_checked": 40,
+  "followup_correct": 40,
+  "event_kind_counts": {
+    "program_query_proposal": 2066,
+    "program_promotion": 491,
+    "induced_rule_application": 40
+  },
+  "promoted_tools_before_reset": 491,
+  "active_after_solve": "program",
+  "after_reset_promoted_tools": 0,
+  "after_reset_tool_events": 0,
+  "after_reset_active": null
+}

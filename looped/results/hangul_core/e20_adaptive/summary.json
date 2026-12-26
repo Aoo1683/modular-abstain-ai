@@ -1,0 +1,525 @@
+{
+  "experiment": "hangul_core_e20_adaptive_test_time_reasoning",
+  "widths": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "policy": "verify top-1; if fails, widen beam 4→16→64→256 until verified; else abstain",
+  "n": 640,
+  "runs": {
+    "base:gru_seed0": {
+      "group": "base",
+      "checkpoint": "results/hangul_core/e12_bracket/gru_seed0.pt",
+      "n": 640,
+      "top1_verified": 0.9390625,
+      "answered_rate": 0.95625,
+      "answered_correct_rate": 0.95625,
+      "abstain_rate": 0.04375,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 12.284375,
+      "stop_width_counts": {
+        "1": 601,
+        "4": 5,
+        "16": 4,
+        "64": 2
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.921875,
+          "answered_rate": 0.96875,
+          "answered_correct_rate": 0.96875
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.7890625,
+          "answered_rate": 0.8203125,
+          "answered_correct_rate": 0.8203125
+        }
+      }
+    },
+    "base:gru_seed1": {
+      "group": "base",
+      "checkpoint": "results/hangul_core/e12_bracket/gru_seed1.pt",
+      "n": 640,
+      "top1_verified": 0.9671875,
+      "answered_rate": 0.9765625,
+      "answered_correct_rate": 0.9765625,
+      "abstain_rate": 0.0234375,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 7.05,
+      "stop_width_counts": {
+        "1": 619,
+        "16": 2,
+        "4": 3,
+        "64": 1
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.984375,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.9765625,
+          "answered_rate": 0.9765625,
+          "answered_correct_rate": 0.9765625
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.8828125,
+          "answered_rate": 0.9140625,
+          "answered_correct_rate": 0.9140625
+        }
+      }
+    },
+    "base:gru_seed2": {
+      "group": "base",
+      "checkpoint": "results/hangul_core/e12_bracket/gru_seed2.pt",
+      "n": 640,
+      "top1_verified": 0.9546875,
+      "answered_rate": 0.971875,
+      "answered_correct_rate": 0.971875,
+      "abstain_rate": 0.028125,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 8.2859375,
+      "stop_width_counts": {
+        "1": 611,
+        "64": 1,
+        "4": 6,
+        "16": 4
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.984375,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.953125,
+          "answered_rate": 0.96875,
+          "answered_correct_rate": 0.96875
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.8515625,
+          "answered_rate": 0.8984375,
+          "answered_correct_rate": 0.8984375
+        }
+      }
+    },
+    "base:rlt_seed0": {
+      "group": "base",
+      "checkpoint": "results/hangul_core/e12_bracket/rlt_seed0.pt",
+      "n": 640,
+      "top1_verified": 0.725,
+      "answered_rate": 0.8296875,
+      "answered_correct_rate": 0.8296875,
+      "abstain_rate": 0.1703125,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 47.675,
+      "stop_width_counts": {
+        "1": 464,
+        "4": 32,
+        "16": 20,
+        "64": 6,
+        "256": 9
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.9609375,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 0.9296875,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.796875,
+          "answered_rate": 0.9140625,
+          "answered_correct_rate": 0.9140625
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.5390625,
+          "answered_rate": 0.75,
+          "answered_correct_rate": 0.75
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.3984375,
+          "answered_rate": 0.484375,
+          "answered_correct_rate": 0.484375
+        }
+      }
+    },
+    "base:rlt_seed1": {
+      "group": "base",
+      "checkpoint": "results/hangul_core/e12_bracket/rlt_seed1.pt",
+      "n": 640,
+      "top1_verified": 0.70625,
+      "answered_rate": 0.7921875,
+      "answered_correct_rate": 0.7921875,
+      "abstain_rate": 0.2078125,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 55.2265625,
+      "stop_width_counts": {
+        "1": 452,
+        "4": 34,
+        "16": 11,
+        "64": 6,
+        "256": 4
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.9609375,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 0.90625,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.7578125,
+          "answered_rate": 0.9140625,
+          "answered_correct_rate": 0.9140625
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.5703125,
+          "answered_rate": 0.65625,
+          "answered_correct_rate": 0.65625
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.3359375,
+          "answered_rate": 0.390625,
+          "answered_correct_rate": 0.390625
+        }
+      }
+    },
+    "base:rlt_seed2": {
+      "group": "base",
+      "checkpoint": "results/hangul_core/e12_bracket/rlt_seed2.pt",
+      "n": 640,
+      "top1_verified": 0.7453125,
+      "answered_rate": 0.84375,
+      "answered_correct_rate": 0.84375,
+      "abstain_rate": 0.15625,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 43.165625,
+      "stop_width_counts": {
+        "1": 477,
+        "4": 32,
+        "16": 12,
+        "64": 13,
+        "256": 6
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.953125,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 0.8828125,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.8359375,
+          "answered_rate": 0.8984375,
+          "answered_correct_rate": 0.8984375
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.6015625,
+          "answered_rate": 0.8046875,
+          "answered_correct_rate": 0.8046875
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.453125,
+          "answered_rate": 0.515625,
+          "answered_correct_rate": 0.515625
+        }
+      }
+    },
+    "wide:gru_seed0": {
+      "group": "wide",
+      "checkpoint": "results/hangul_core/e15_core_wide/gru_seed0.pt",
+      "n": 640,
+      "top1_verified": 0.971875,
+      "answered_rate": 0.98125,
+      "answered_correct_rate": 0.98125,
+      "abstain_rate": 0.01875,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 5.83125,
+      "stop_width_counts": {
+        "1": 622,
+        "16": 2,
+        "4": 3,
+        "64": 1
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.9765625,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.890625,
+          "answered_rate": 0.921875,
+          "answered_correct_rate": 0.921875
+        }
+      }
+    },
+    "wide:gru_seed1": {
+      "group": "wide",
+      "checkpoint": "results/hangul_core/e15_core_wide/gru_seed1.pt",
+      "n": 640,
+      "top1_verified": 0.9875,
+      "answered_rate": 0.9890625,
+      "answered_correct_rate": 0.9890625,
+      "abstain_rate": 0.0109375,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 3.8078125,
+      "stop_width_counts": {
+        "1": 632,
+        "16": 1
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.9921875,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.984375,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.9609375,
+          "answered_rate": 0.9609375,
+          "answered_correct_rate": 0.9609375
+        }
+      }
+    },
+    "wide:rlt_seed0": {
+      "group": "wide",
+      "checkpoint": "results/hangul_core/e15_core_wide/rlt_seed0.pt",
+      "n": 640,
+      "top1_verified": 0.815625,
+      "answered_rate": 0.8875,
+      "answered_correct_rate": 0.8875,
+      "abstain_rate": 0.1125,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 33.075,
+      "stop_width_counts": {
+        "1": 522,
+        "4": 22,
+        "256": 12,
+        "16": 9,
+        "64": 3
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 0.96875,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 0.9453125,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.875,
+          "answered_rate": 0.9453125,
+          "answered_correct_rate": 0.9453125
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.6875,
+          "answered_rate": 0.8125,
+          "answered_correct_rate": 0.8125
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.6015625,
+          "answered_rate": 0.6796875,
+          "answered_correct_rate": 0.6796875
+        }
+      }
+    },
+    "wide:rlt_seed1": {
+      "group": "wide",
+      "checkpoint": "results/hangul_core/e15_core_wide/rlt_seed1.pt",
+      "n": 640,
+      "top1_verified": 0.9125,
+      "answered_rate": 0.94375,
+      "answered_correct_rate": 0.94375,
+      "abstain_rate": 0.05625,
+      "accuracy_on_answered": 1.0,
+      "mean_verified_candidates_per_prompt": 16.0375,
+      "stop_width_counts": {
+        "1": 584,
+        "16": 6,
+        "4": 11,
+        "64": 1,
+        "256": 2
+      },
+      "by_length": {
+        "9": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "10": {
+          "n": 128,
+          "top1_verified": 1.0,
+          "answered_rate": 1.0,
+          "answered_correct_rate": 1.0
+        },
+        "12": {
+          "n": 128,
+          "top1_verified": 0.96875,
+          "answered_rate": 0.9921875,
+          "answered_correct_rate": 0.9921875
+        },
+        "16": {
+          "n": 128,
+          "top1_verified": 0.875,
+          "answered_rate": 0.9296875,
+          "answered_correct_rate": 0.9296875
+        },
+        "24": {
+          "n": 128,
+          "top1_verified": 0.71875,
+          "answered_rate": 0.796875,
+          "answered_correct_rate": 0.796875
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "base": {
+      "n_checkpoints": 6,
+      "top1_verified": 0.8395833333333333,
+      "answered_rate": 0.8950520833333333,
+      "answered_correct_rate": 0.8950520833333333,
+      "abstain_rate": 0.10494791666666667,
+      "mean_verified_candidates_per_prompt": 28.947916666666664
+    },
+    "wide": {
+      "n_checkpoints": 4,
+      "top1_verified": 0.921875,
+      "answered_rate": 0.9503906249999999,
+      "answered_correct_rate": 0.9503906249999999,
+      "abstain_rate": 0.049609375,
+      "mean_verified_candidates_per_prompt": 14.687890625000001
+    }
+  }
+}

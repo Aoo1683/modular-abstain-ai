@@ -1,0 +1,36 @@
+{
+  "config": {
+    "model": "C:\\looped\\models\\Qwen3.5-4B",
+    "data": "research/qwen4_core/data/gsm8k_test60.json",
+    "start": 30,
+    "end": 31,
+    "mode": "greedy",
+    "k": 3,
+    "max_new_tokens": 160,
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "top_k": 20,
+    "no_thinking": true,
+    "brief": true,
+    "attn_implementation": "sdpa",
+    "seed": 0,
+    "limit": null,
+    "output": "results\\ecore4b\\greedy_q30_brief.json"
+  },
+  "n": 1,
+  "correct": 1,
+  "accuracy": 1.0,
+  "total_elapsed_s": 15.56943655014038,
+  "results": [
+    {
+      "text": "Let Darrell's age be $7x$ and Allen's age be $11x$.\nTheir total age is $7x + 11x = 18x$.\nGiven that their total age is 162, we have $18x = 162$.\nSolving for $x$: $x = 162 / 18 = 9$.\nAllen's current age is $11x = 11 * 9 = 99$.\nAllen's age 10 years from now is $99 + 10 = 109$.\n\nFinal answer: 109",
+      "answer": "109",
+      "generated": 1,
+      "new_tokens": 140,
+      "elapsed_s": 9.74941086769104,
+      "index": 30,
+      "gold": "109",
+      "correct": true
+    }
+  ]
+}

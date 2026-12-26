@@ -1,0 +1,20 @@
+{
+  "experiment": "hangul_core_e59_program_tool_promotion",
+  "unique_hypotheses": 491,
+  "promoted": 491,
+  "promotion_validation_calls": 3437,
+  "promotion_validation_correct": 3437,
+  "composition_reuse": {
+    "original_depth3_space": 1900,
+    "original_depth4_space": 13927,
+    "n_hard_composed_targets": 248,
+    "promoted_atom_depth2_reachable": 248,
+    "reachable_programs_using_promoted": 248,
+    "original_depth4_membership": 248,
+    "extended_depth2_mean_space_size": 258.3024193548387
+  },
+  "demotion": {
+    "demoted": true,
+    "call_after_ok": false
+  }
+}

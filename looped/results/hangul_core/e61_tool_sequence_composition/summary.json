@@ -1,0 +1,50 @@
+{
+  "experiment": "hangul_core_e61_tool_sequence_composition",
+  "n_targets": 74,
+  "tool_names": [
+    "seq_add1",
+    "seq_mul2",
+    "seq_sq",
+    "seq_mul6",
+    "seq_add4"
+  ],
+  "by_mode": {
+    "single_tool_depth1": {
+      "n": 74,
+      "success": 0,
+      "wrong": 0,
+      "abstain": 74,
+      "success_rate": 0.0,
+      "mean_calls": 15.0,
+      "total_calls": 1110
+    },
+    "naive_depth3": {
+      "n": 74,
+      "success": 62,
+      "wrong": 0,
+      "abstain": 12,
+      "success_rate": 0.8378378378378378,
+      "mean_calls": 1295.9324324324325,
+      "total_calls": 95899
+    },
+    "prefix_cache_depth3": {
+      "n": 74,
+      "success": 62,
+      "wrong": 0,
+      "abstain": 12,
+      "success_rate": 0.8378378378378378,
+      "mean_calls": 545.3243243243244,
+      "total_calls": 40354
+    },
+    "memo_cache_depth3": {
+      "n": 74,
+      "success": 62,
+      "wrong": 0,
+      "abstain": 12,
+      "success_rate": 0.8378378378378378,
+      "mean_calls": 105.58108108108108,
+      "total_calls": 7813
+    }
+  },
+  "answer_equivalence_audit_30": 30
+}

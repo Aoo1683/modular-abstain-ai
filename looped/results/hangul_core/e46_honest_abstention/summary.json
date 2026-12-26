@@ -1,0 +1,84 @@
+{
+  "experiment": "hangul_core_e46_honest_abstention_eval",
+  "by_task": {
+    "color_rewrite": {
+      "checked": 192,
+      "system_verified": 192,
+      "system_failed": 0,
+      "failed_to_verification_failed_intent": 0,
+      "failed_answer_is_none": 0,
+      "examples_failed": []
+    },
+    "box_move": {
+      "checked": 192,
+      "system_verified": 192,
+      "system_failed": 0,
+      "failed_to_verification_failed_intent": 0,
+      "failed_answer_is_none": 0,
+      "examples_failed": []
+    },
+    "color_branch": {
+      "checked": 512,
+      "system_verified": 512,
+      "system_failed": 0,
+      "failed_to_verification_failed_intent": 0,
+      "failed_answer_is_none": 0,
+      "examples_failed": []
+    },
+    "number_mod10": {
+      "checked": 640,
+      "system_verified": 640,
+      "system_failed": 0,
+      "failed_to_verification_failed_intent": 0,
+      "failed_answer_is_none": 0,
+      "examples_failed": []
+    },
+    "bracket_depth": {
+      "checked": 640,
+      "system_verified": 601,
+      "system_failed": 39,
+      "failed_to_verification_failed_intent": 39,
+      "failed_answer_is_none": 39,
+      "examples_failed": [
+        {
+          "prompt": "시작: 깊이8\n규칙: 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호\n마지막 깊이는?\n",
+          "intent": "verification_failed",
+          "answer": null,
+          "reply_start": "검증을 통과하지 못해서 답을 확정할 수 없습니다. 지금은 모르겠습니다.\n검토한 생각 시도: 깊이8→깊이9→깊이10→깊이11→깊이12→깊이13→깊이14→깊이15→깊이14→깊이14\n검증: 실패.\n검증 문제: state "
+        },
+        {
+          "prompt": "시작: 깊이8\n규칙: 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호\n마지막 깊이는?\n",
+          "intent": "verification_failed",
+          "answer": null,
+          "reply_start": "검증을 통과하지 못해서 답을 확정할 수 없습니다. 지금은 모르겠습니다.\n검토한 생각 시도: 깊이8→깊이9→깊이10→깊이11→깊이12→깊이13→깊이14→깊이15→깊이15→깊이14→깊이7→깊이7→깊이6\n검증: 실패.\n검"
+        },
+        {
+          "prompt": "시작: 깊이4\n규칙: 닫는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 닫는 괄호, 여는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 닫는 괄호\n마지막 깊이는?\n",
+          "intent": "verification_failed",
+          "answer": null,
+          "reply_start": "검증을 통과하지 못해서 답을 확정할 수 없습니다. 지금은 모르겠습니다.\n검토한 생각 시도: 깊이4→깊이3→깊이4→깊이5→깊이6→깊이7→깊이6→깊이5→깊이6→깊이5→깊이4→깊이3→깊이2→깊이3→깊이5→깊이3→깊이3\n검"
+        },
+        {
+          "prompt": "시작: 깊이2\n규칙: 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 닫는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호, 여는 괄호, 여는 괄호\n마지막 깊이는?\n",
+          "intent": "verification_failed",
+          "answer": null,
+          "reply_start": "검증을 통과하지 못해서 답을 확정할 수 없습니다. 지금은 모르겠습니다.\n검토한 생각 시도: 깊이2→깊이3→깊이4→깊이5→깊이6→깊이5→깊이4→깊이5→깊이4→깊이5→깊이6→깊이7→깊이8→깊이7→깊이8→깊이9→깊이14\n"
+        },
+        {
+          "prompt": "시작: 깊이7\n규칙: 여는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호, 닫는 괄호, 여는 괄호, 닫는 괄호, 여는 괄호\n마지막 깊이는?\n",
+          "intent": "verification_failed",
+          "answer": null,
+          "reply_start": "검증을 통과하지 못해서 답을 확정할 수 없습니다. 지금은 모르겠습니다.\n검토한 생각 시도: 깊이7→깊이8→깊이9→깊이10→깊이9→깊이10→깊이11→깊이10→깊이11→깊이10→깊이9→깊이8→깊이7→깊이오류→깊이오류→깊"
+        }
+      ]
+    }
+  },
+  "totals": {
+    "checked": 2176,
+    "system_verified": 2137,
+    "system_failed": 39,
+    "failed_to_verification_failed_intent": 39,
+    "failed_answer_is_none": 39
+  },
+  "abstention_policy": "A failed verifier result returns intent verification_failed, ok=False, answer=None, and a Korean reply that explicitly says it cannot confirm and does not know. Quiz generation now samples only verifier-passing examples."
+}

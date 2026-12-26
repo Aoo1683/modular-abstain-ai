@@ -1,0 +1,39 @@
+{
+  "experiment": "hangul_core_e33_partial_permutation_evidence",
+  "by_n": {
+    "5": {
+      "n": 2000,
+      "initial_status_ambiguous": 1.0,
+      "mean_initial_candidate_answers": 2.0,
+      "resolved_after_probes_accuracy": 1.0,
+      "mean_probes_needed": 1.0,
+      "query_observed_partial_decided_rate": 1.0,
+      "query_observed_partial_accuracy": 1.0,
+      "collision_inconsistent_rate": 1.0,
+      "sample_conversation": {
+        "prompt_example": "n=5, query=보라, demos=빨강→파랑, 파랑→초록, 노랑→노랑",
+        "ambiguous_reply": "예시만으로는 질문의 답을 하나로 정할 수 없습니다. 가능한 답은 빨강 / 보라입니다. 예를 들어 '초록 다음에는 무엇이 되는지'를 알려주세요.",
+        "probe_state": "초록",
+        "after_probe_reply": "주어진 예시로 질문의 답은 '보라' 하나로 정해집니다.",
+        "gold_answer": "보라"
+      }
+    },
+    "6": {
+      "n": 2000,
+      "initial_status_ambiguous": 1.0,
+      "mean_initial_candidate_answers": 2.0,
+      "resolved_after_probes_accuracy": 1.0,
+      "mean_probes_needed": 1.0,
+      "query_observed_partial_decided_rate": 1.0,
+      "query_observed_partial_accuracy": 1.0,
+      "collision_inconsistent_rate": 1.0,
+      "sample_conversation": {
+        "prompt_example": "n=6, query=노랑, demos=빨강→하양, 파랑→초록, 초록→빨강, 보라→파랑",
+        "ambiguous_reply": "예시만으로는 질문의 답을 하나로 정할 수 없습니다. 가능한 답은 노랑 / 보라입니다. 예를 들어 '하양 다음에는 무엇이 되는지'를 알려주세요.",
+        "probe_state": "하양",
+        "after_probe_reply": "주어진 예시로 질문의 답은 '노랑' 하나로 정해집니다.",
+        "gold_answer": "노랑"
+      }
+    }
+  }
+}

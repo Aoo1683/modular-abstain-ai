@@ -1,0 +1,36 @@
+{
+  "experiment": "hangul_core_e45_affine_scale_methodbank",
+  "scale_ladder_official": {
+    "tiny_69063": {
+      "individual": [
+        0.30952380952380953,
+        0.30612244897959184,
+        0.32596371882086167
+      ],
+      "mean": 0.313869992441421
+    },
+    "wide_269191": {
+      "individual": [
+        0.2848639488220215,
+        0.2868480682373047,
+        0.283730149269104
+      ],
+      "mean": 0.2851473887761434
+    },
+    "exploratory_1M_seed0": {
+      "test_accuracy": 0.285,
+      "note": "d_model256, FFN512, 2 layers, 2500 steps, seed0 only; exploratory run, checkpoint not saved"
+    }
+  },
+  "method_bank": {
+    "exact_two_demo_solver_accuracy": 1.0,
+    "one_demo_active_probe": {
+      "n": 1000,
+      "mean_initial_candidate_answers": 6.232,
+      "query_already_observed": 128,
+      "probes_used": 872,
+      "resolved_correctly_rate": 1.0
+    },
+    "note": "exact candidate enumeration exploits the known affine family; it is a symbolic method, not a neural model. The active one-demo procedure can only ask once for affine because two distinct points determine a,b uniquely."
+  }
+}

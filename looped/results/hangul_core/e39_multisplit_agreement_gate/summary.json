@@ -1,0 +1,194 @@
+{
+  "experiment": "hangul_core_e39_multisplit_seed_agreement_gate",
+  "setup": "D7 train10/test4; 3 split seeds from E30; each split trains model seeds 0-2 for 1500 steps (dropout0); agreement gate is evaluated after training with all seeds' predictions.",
+  "by_split": {
+    "20261226": {
+      "n": 1176,
+      "n_models": 3,
+      "thresholds": {
+        "1": {
+          "accepted_n": 1176,
+          "coverage": 1.0,
+          "accuracy_on_accepted": 0.7372449040412903
+        },
+        "2": {
+          "accepted_n": 858,
+          "coverage": 0.7295918464660645,
+          "accuracy_on_accepted": 0.9055944085121155
+        },
+        "3": {
+          "accepted_n": 302,
+          "coverage": 0.2568027079105377,
+          "accuracy_on_accepted": 0.9768211841583252
+        }
+      },
+      "all_examples_majority_accuracy": 0.7372449040412903,
+      "individual_accuracy": [
+        0.8928571343421936,
+        0.38435372710227966,
+        0.579081654548645
+      ],
+      "all_disagree_n": 318,
+      "all_disagree_majority_accuracy": 0.2830188572406769,
+      "softmax_ensemble_accuracy": 0.8256802558898926,
+      "split_seed": 20261226,
+      "test_functions": [
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "20261227": {
+      "n": 1176,
+      "n_models": 3,
+      "thresholds": {
+        "1": {
+          "accepted_n": 1176,
+          "coverage": 1.0,
+          "accuracy_on_accepted": 0.7295918464660645
+        },
+        "2": {
+          "accepted_n": 916,
+          "coverage": 0.7789115905761719,
+          "accuracy_on_accepted": 0.8515284061431885
+        },
+        "3": {
+          "accepted_n": 227,
+          "coverage": 0.19302721321582794,
+          "accuracy_on_accepted": 0.9647576808929443
+        }
+      },
+      "all_examples_majority_accuracy": 0.7295918464660645,
+      "individual_accuracy": [
+        0.7551020383834839,
+        0.25850340723991394,
+        0.7823129296302795
+      ],
+      "all_disagree_n": 260,
+      "all_disagree_majority_accuracy": 0.30000001192092896,
+      "softmax_ensemble_accuracy": 0.7882652878761292,
+      "split_seed": 20261227,
+      "test_functions": [
+        [
+          6,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ]
+    },
+    "20261228": {
+      "n": 1176,
+      "n_models": 3,
+      "thresholds": {
+        "1": {
+          "accepted_n": 1176,
+          "coverage": 1.0,
+          "accuracy_on_accepted": 0.9753401279449463
+        },
+        "2": {
+          "accepted_n": 1140,
+          "coverage": 0.9693877696990967,
+          "accuracy_on_accepted": 0.9903509020805359
+        },
+        "3": {
+          "accepted_n": 773,
+          "coverage": 0.6573129296302795,
+          "accuracy_on_accepted": 1.0
+        }
+      },
+      "all_examples_majority_accuracy": 0.9753401279449463,
+      "individual_accuracy": [
+        0.9124149680137634,
+        0.9676870703697205,
+        0.7355442047119141
+      ],
+      "all_disagree_n": 36,
+      "all_disagree_majority_accuracy": 0.5,
+      "softmax_ensemble_accuracy": 0.9872449040412903,
+      "split_seed": 20261228,
+      "test_functions": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "aggregate": {
+    "1": {
+      "mean_coverage": 1.0,
+      "coverage_range": [
+        1.0,
+        1.0
+      ],
+      "mean_accuracy_on_accepted": 0.8140589594841003,
+      "accuracy_range": [
+        0.7295918464660645,
+        0.9753401279449463
+      ]
+    },
+    "2": {
+      "mean_coverage": 0.8259637355804443,
+      "coverage_range": [
+        0.7295918464660645,
+        0.9693877696990967
+      ],
+      "mean_accuracy_on_accepted": 0.9158245722452799,
+      "accuracy_range": [
+        0.8515284061431885,
+        0.9903509020805359
+      ]
+    },
+    "3": {
+      "mean_coverage": 0.3690476169188817,
+      "coverage_range": [
+        0.19302721321582794,
+        0.6573129296302795
+      ],
+      "mean_accuracy_on_accepted": 0.9805262883504232,
+      "accuracy_range": [
+        0.9647576808929443,
+        1.0
+      ]
+    },
+    "mean_individual_accuracy": 0.696428570482466,
+    "mean_softmax_ensemble_accuracy": 0.8670634826024374,
+    "mean_all_disagree_fraction": 0.17403628117913833
+  }
+}

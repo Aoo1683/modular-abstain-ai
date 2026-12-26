@@ -1,0 +1,18 @@
+{
+  "experiment": "hangul_core_e62_tool_sequence_dialogue",
+  "n": 74,
+  "initial_solved": 62,
+  "initial_correct": 62,
+  "final_counts": {
+    "tool_sequence_solved": 74
+  },
+  "final_solved": 74,
+  "probe_resolved": 12,
+  "probe_correct": 12,
+  "probes_total": 12,
+  "max_probes_per_target": 1,
+  "event_kind_counts": {
+    "tool_sequence_solve": 86,
+    "tool_sequence_probe_proposal": 12
+  }
+}

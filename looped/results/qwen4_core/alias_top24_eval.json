@@ -1,0 +1,269 @@
+{
+  "model": "ecore4b_qwen4core_top24+router_alias",
+  "alias_stats": {
+    "mean_alias_cosine": 0.6178684487938881,
+    "min_alias_cosine": 0.21374665200710297,
+    "per_layer": [
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5187554955482483,
+        "min_alias_cosine": 0.23914563655853271,
+        "layer": 0
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5663543939590454,
+        "min_alias_cosine": 0.3469635844230652,
+        "layer": 1
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.575692355632782,
+        "min_alias_cosine": 0.4448471665382385,
+        "layer": 2
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5659992694854736,
+        "min_alias_cosine": 0.36382293701171875,
+        "layer": 3
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.544610857963562,
+        "min_alias_cosine": 0.42081478238105774,
+        "layer": 4
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5626880526542664,
+        "min_alias_cosine": 0.4280785918235779,
+        "layer": 5
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5374776721000671,
+        "min_alias_cosine": 0.4213619828224182,
+        "layer": 6
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5257778167724609,
+        "min_alias_cosine": 0.4069861173629761,
+        "layer": 7
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5753702521324158,
+        "min_alias_cosine": 0.47002774477005005,
+        "layer": 8
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6052442193031311,
+        "min_alias_cosine": 0.4837374985218048,
+        "layer": 9
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5999578237533569,
+        "min_alias_cosine": 0.4333818554878235,
+        "layer": 10
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6513931751251221,
+        "min_alias_cosine": 0.5043460726737976,
+        "layer": 11
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6343543529510498,
+        "min_alias_cosine": 0.5269272923469543,
+        "layer": 12
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6556150317192078,
+        "min_alias_cosine": 0.5136908888816833,
+        "layer": 13
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6138685941696167,
+        "min_alias_cosine": 0.4758320748806,
+        "layer": 14
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6363593339920044,
+        "min_alias_cosine": 0.4407925009727478,
+        "layer": 15
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6301624774932861,
+        "min_alias_cosine": 0.4925401508808136,
+        "layer": 16
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.7029710412025452,
+        "min_alias_cosine": 0.5014499425888062,
+        "layer": 17
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5986998081207275,
+        "min_alias_cosine": 0.25585269927978516,
+        "layer": 18
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.7155932188034058,
+        "min_alias_cosine": 0.4202927052974701,
+        "layer": 19
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.7158166766166687,
+        "min_alias_cosine": 0.4699975848197937,
+        "layer": 20
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.7042655944824219,
+        "min_alias_cosine": 0.49385786056518555,
+        "layer": 21
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.7078273296356201,
+        "min_alias_cosine": 0.3654235899448395,
+        "layer": 22
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.7052724361419678,
+        "min_alias_cosine": 0.4811314344406128,
+        "layer": 23
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6991486549377441,
+        "min_alias_cosine": 0.49753299355506897,
+        "layer": 24
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6540597677230835,
+        "min_alias_cosine": 0.33663466572761536,
+        "layer": 25
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6577056050300598,
+        "min_alias_cosine": 0.32704344391822815,
+        "layer": 26
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6308421492576599,
+        "min_alias_cosine": 0.42281609773635864,
+        "layer": 27
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5865324139595032,
+        "min_alias_cosine": 0.4236401915550232,
+        "layer": 28
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5729504227638245,
+        "min_alias_cosine": 0.40652984380722046,
+        "layer": 29
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5630927085876465,
+        "min_alias_cosine": 0.2639070749282837,
+        "layer": 30
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6208826303482056,
+        "min_alias_cosine": 0.4289126992225647,
+        "layer": 31
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6265933513641357,
+        "min_alias_cosine": 0.4110536277294159,
+        "layer": 32
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6329821348190308,
+        "min_alias_cosine": 0.41412803530693054,
+        "layer": 33
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6321468949317932,
+        "min_alias_cosine": 0.43172621726989746,
+        "layer": 34
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6084081530570984,
+        "min_alias_cosine": 0.39557161927223206,
+        "layer": 35
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.6518628597259521,
+        "min_alias_cosine": 0.29683351516723633,
+        "layer": 36
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.591102123260498,
+        "min_alias_cosine": 0.2836001217365265,
+        "layer": 37
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5613787770271301,
+        "min_alias_cosine": 0.39719265699386597,
+        "layer": 38
+      },
+      {
+        "n_dropped_aliased": 232,
+        "mean_alias_cosine": 0.5749220252037048,
+        "min_alias_cosine": 0.21374665200710297,
+        "layer": 39
+      }
+    ]
+  },
+  "generations": [
+    {
+      "prompt": "What is 17*19? Answer briefly.",
+      "text": "You can have 17\u00d719 f55 Ltr55 Ltr158 Tr0px60(T8 ix9038 TrTrPixR\u00d7 IC\ufffd9 Ltr158 TrL",
+      "new_tokens": 48,
+      "elapsed_s": 22.061331510543823
+    },
+    {
+      "prompt": "Write one short sentence about the sea.",
+      "text": "One short sentence about the sea is a great piffment, that is __shfiles\u2014List Tr_Le1://x_3sk Good Waku_Hining=SK Micro\u00b2 Pro:: SmartPel Kit",
+      "new_tokens": 48,
+      "elapsed_s": 16.120500564575195
+    }
+  ],
+  "teacher_forced": {
+    "tokens": 256,
+    "loss": 5.566014766693115,
+    "perplexity": 261.39031936174246,
+    "next_token_accuracy": 0.24705883860588074
+  }
+}

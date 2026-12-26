@@ -1,0 +1,138 @@
+{
+  "experiment": "hangul_core_e26_affine_function_induction_negative_probe",
+  "task": "f(x)=a*x+b mod 7 with a=0..6,b=0..6; two distinct demos and a query (length 5 token sequence); held-out functions are 12 whole (a,b) pairs not in training",
+  "n_functions_train": 37,
+  "n_functions_test": 12,
+  "n_episodes_train": 10878,
+  "n_episodes_test": 3528,
+  "train_a_distribution": {
+    "0": 5,
+    "1": 4,
+    "2": 6,
+    "3": 5,
+    "4": 6,
+    "5": 6,
+    "6": 5
+  },
+  "test_a_distribution": {
+    "0": 2,
+    "1": 3,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 2
+  },
+  "test_constant_function_count": 2,
+  "chance_accuracy": 0.14285714285714285,
+  "exact_affine_solver_accuracy": 1.0,
+  "runs": [
+    {
+      "seed": 0,
+      "n_parameters": 69063,
+      "train_accuracy": 0.5523074094502666,
+      "test_accuracy": 0.30952380952380953,
+      "test_constant_accuracy": 0.2857142857142857,
+      "test_nonconstant_accuracy": 0.3142857142857143,
+      "history": [
+        {
+          "step": 500,
+          "loss": 1.0842283964157104,
+          "test_accuracy": 0.34552154195011336
+        },
+        {
+          "step": 1000,
+          "loss": 1.0319693088531494,
+          "test_accuracy": 0.3217120181405896
+        },
+        {
+          "step": 1500,
+          "loss": 0.9768328070640564,
+          "test_accuracy": 0.31519274376417233
+        },
+        {
+          "step": 2000,
+          "loss": 1.058559775352478,
+          "test_accuracy": 0.3171768707482993
+        },
+        {
+          "step": 2500,
+          "loss": 0.8814857006072998,
+          "test_accuracy": 0.30952380952380953
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "n_parameters": 69063,
+      "train_accuracy": 0.5448611877183306,
+      "test_accuracy": 0.30612244897959184,
+      "test_constant_accuracy": 0.2857142857142857,
+      "test_nonconstant_accuracy": 0.31020408163265306,
+      "history": [
+        {
+          "step": 500,
+          "loss": 1.0123560428619385,
+          "test_accuracy": 0.3543083900226757
+        },
+        {
+          "step": 1000,
+          "loss": 0.9353728294372559,
+          "test_accuracy": 0.36054421768707484
+        },
+        {
+          "step": 1500,
+          "loss": 0.9911296963691711,
+          "test_accuracy": 0.33985260770975056
+        },
+        {
+          "step": 2000,
+          "loss": 0.9677113890647888,
+          "test_accuracy": 0.3228458049886621
+        },
+        {
+          "step": 2500,
+          "loss": 1.0790894031524658,
+          "test_accuracy": 0.30612244897959184
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "n_parameters": 69063,
+      "train_accuracy": 0.5324508181651039,
+      "test_accuracy": 0.32596371882086167,
+      "test_constant_accuracy": 0.2857142857142857,
+      "test_nonconstant_accuracy": 0.3340136054421769,
+      "history": [
+        {
+          "step": 500,
+          "loss": 1.209644079208374,
+          "test_accuracy": 0.34750566893424034
+        },
+        {
+          "step": 1000,
+          "loss": 0.9599139094352722,
+          "test_accuracy": 0.32794784580498865
+        },
+        {
+          "step": 1500,
+          "loss": 0.9551829099655151,
+          "test_accuracy": 0.336734693877551
+        },
+        {
+          "step": 2000,
+          "loss": 0.9784356355667114,
+          "test_accuracy": 0.3194444444444444
+        },
+        {
+          "step": 2500,
+          "loss": 1.0399513244628906,
+          "test_accuracy": 0.32596371882086167
+        }
+      ]
+    }
+  ],
+  "mean_test_accuracy": 0.313869992441421,
+  "conclusion": "current tiny Transformer does not learn the mod-7 affine rule family from two demos; held-out function accuracy is near chance while exact candidate enumeration solves 100%."
+}

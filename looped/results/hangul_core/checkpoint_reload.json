@@ -1,0 +1,14 @@
+{
+  "gru": {
+    "checkpoint": "results\\hangul_core\\e1_modular\\gru_seed0.pt",
+    "reload_ood_verified_rate": 1.0,
+    "stored_ood_verified_rate": 1.0,
+    "match": true
+  },
+  "rlt": {
+    "checkpoint": "results\\hangul_core\\e1_modular\\rlt_seed0.pt",
+    "reload_ood_verified_rate": 0.9010416666666666,
+    "stored_ood_verified_rate": 0.9010416666666666,
+    "match": true
+  }
+}

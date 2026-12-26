@@ -1,0 +1,306 @@
+{
+  "experiment": "hangul_core_e22_unseen_permutation_in_context_induction",
+  "split": {
+    "n_states": 4,
+    "train_permutations": [
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "test_permutations": [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "train_episodes": 1536,
+    "test_episodes": 768,
+    "query_seen_fraction_test": 0.75
+  },
+  "task": "each episode gives 3 state→state demonstration pairs and a query state; target is the unknown permutation's output on the query.  Test uses 8 permutations never present during training; for the unseen-query subset the answer requires bijection/elimination from the demonstrated mappings.",
+  "config": {
+    "steps": 1000,
+    "batch_size": 128,
+    "lr": 0.001,
+    "threads": 1,
+    "out_dir": "results\\hangul_core\\e22_permutation_induction"
+  },
+  "seeds": {
+    "0": {
+      "seed": 0,
+      "n_parameters": 68420,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9973958333333334,
+      "test_unseen_query_accuracy": 0.9895833333333334,
+      "test_seen_query_accuracy": 1.0,
+      "first_loss_below_1e-4_step": 462,
+      "history": [
+        {
+          "step": 200,
+          "loss": 1.269476056098938,
+          "test_accuracy": 0.2799479166666667
+        },
+        {
+          "step": 400,
+          "loss": 0.00019619500380940735,
+          "test_accuracy": 0.9973958333333334
+        },
+        {
+          "step": 600,
+          "loss": 6.412754009943455e-05,
+          "test_accuracy": 0.9973958333333334
+        },
+        {
+          "step": 800,
+          "loss": 3.8932506868150085e-05,
+          "test_accuracy": 0.9973958333333334
+        },
+        {
+          "step": 1000,
+          "loss": 2.3267697542905807e-05,
+          "test_accuracy": 0.9973958333333334
+        }
+      ],
+      "heldout_permutation_accuracy": {
+        "(0, 2, 1, 3)": 1.0,
+        "(2, 0, 1, 3)": 1.0,
+        "(2, 3, 0, 1)": 1.0,
+        "(1, 2, 3, 0)": 1.0,
+        "(2, 0, 3, 1)": 1.0,
+        "(0, 2, 3, 1)": 0.9895833134651184,
+        "(3, 1, 0, 2)": 1.0,
+        "(0, 3, 2, 1)": 0.9895833134651184
+      }
+    },
+    "1": {
+      "seed": 1,
+      "n_parameters": 68420,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_unseen_query_accuracy": 1.0,
+      "test_seen_query_accuracy": 1.0,
+      "first_loss_below_1e-4_step": 426,
+      "history": [
+        {
+          "step": 200,
+          "loss": 1.3106714487075806,
+          "test_accuracy": 0.17708333333333334
+        },
+        {
+          "step": 400,
+          "loss": 0.0001527213753433898,
+          "test_accuracy": 1.0
+        },
+        {
+          "step": 600,
+          "loss": 7.059876952553168e-05,
+          "test_accuracy": 1.0
+        },
+        {
+          "step": 800,
+          "loss": 4.22638731834013e-05,
+          "test_accuracy": 1.0
+        },
+        {
+          "step": 1000,
+          "loss": 2.6710040401667356e-05,
+          "test_accuracy": 1.0
+        }
+      ],
+      "heldout_permutation_accuracy": {
+        "(0, 2, 1, 3)": 1.0,
+        "(2, 0, 1, 3)": 1.0,
+        "(2, 3, 0, 1)": 1.0,
+        "(1, 2, 3, 0)": 1.0,
+        "(2, 0, 3, 1)": 1.0,
+        "(0, 2, 3, 1)": 1.0,
+        "(3, 1, 0, 2)": 1.0,
+        "(0, 3, 2, 1)": 1.0
+      }
+    },
+    "2": {
+      "seed": 2,
+      "n_parameters": 68420,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "test_unseen_query_accuracy": 1.0,
+      "test_seen_query_accuracy": 1.0,
+      "first_loss_below_1e-4_step": 570,
+      "history": [
+        {
+          "step": 200,
+          "loss": 1.3796679973602295,
+          "test_accuracy": 0.13411458333333334
+        },
+        {
+          "step": 400,
+          "loss": 0.0009930698433890939,
+          "test_accuracy": 0.9986979166666666
+        },
+        {
+          "step": 600,
+          "loss": 0.00017013036995194852,
+          "test_accuracy": 0.9986979166666666
+        },
+        {
+          "step": 800,
+          "loss": 8.514747605659068e-05,
+          "test_accuracy": 1.0
+        },
+        {
+          "step": 1000,
+          "loss": 5.053215500083752e-05,
+          "test_accuracy": 1.0
+        }
+      ],
+      "heldout_permutation_accuracy": {
+        "(0, 2, 1, 3)": 1.0,
+        "(2, 0, 1, 3)": 1.0,
+        "(2, 3, 0, 1)": 1.0,
+        "(1, 2, 3, 0)": 1.0,
+        "(2, 0, 3, 1)": 1.0,
+        "(0, 2, 3, 1)": 1.0,
+        "(3, 1, 0, 2)": 1.0,
+        "(0, 3, 2, 1)": 1.0
+      }
+    }
+  },
+  "chance_accuracy": 0.25
+}

@@ -1,0 +1,10 @@
+{
+  "individual_accuracy": [
+    0.9124149680137634,
+    0.3886054456233978,
+    0.5918367505073547
+  ],
+  "mean_logits_accuracy": 0.8418367505073547,
+  "hard_majority_accuracy": 0.7551020383834839,
+  "method": "softmax average of 3 seeds vs majority of argmax; evaluated on E27 held-out functions"
+}

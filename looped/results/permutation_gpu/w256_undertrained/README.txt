@@ -1,0 +1,1 @@
+﻿Exploratory only. Width 256, batch 128, 2500 steps, lr 1e-3, one seed each (ffn=0, rlt=0). Training fit did not converge (in-distribution means 0.950 FFN / 0.934 RLT), so this fixed-budget arm is NOT used for width-scaling conclusions. It is kept as an example of an under-trained larger-width protocol. The main scaling follow-up is width 128.

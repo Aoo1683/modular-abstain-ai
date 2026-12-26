@@ -1,0 +1,12 @@
+{
+  "experiment": "hangul_core_e73_paraphrase_ambiguity",
+  "negative_controls_n": 8,
+  "old_loose_false_positive": 5,
+  "new_phrase_false_positive": 0,
+  "ambiguous_prompts_n": 12,
+  "clarification_intents": {
+    "clarify_rule_family": 12
+  },
+  "clarification_answers_none": 12,
+  "single_family_routing_ok": 4
+}

@@ -1,0 +1,376 @@
+{
+  "config": {
+    "steps": 40,
+    "seq_len": 112,
+    "lr": 0.0002,
+    "seed": 123,
+    "samples": 4,
+    "entropy": 0.01,
+    "eval_every": 10,
+    "out": "results\\qwen4_core\\top24_rl40.json",
+    "save_adapters": "results\\qwen4_core\\top24_rl40_adapters.pt"
+  },
+  "history": [
+    {
+      "step": 1,
+      "item": 182,
+      "loss": 0.09367025643587112,
+      "mean_reward": 1.0,
+      "probs_correct": 0.8773102164268494,
+      "grad_norm": 6.09375,
+      "elapsed_s": 11.47610330581665
+    },
+    {
+      "step": 2,
+      "item": 189,
+      "loss": -0.02058035507798195,
+      "mean_reward": 0.0,
+      "probs_correct": 0.011465051211416721,
+      "grad_norm": 1.4765625,
+      "elapsed_s": 5.724506616592407
+    },
+    {
+      "step": 3,
+      "item": 102,
+      "loss": -0.0017077610827982426,
+      "mean_reward": 0.0,
+      "probs_correct": 0.002883672947064042,
+      "grad_norm": 0.099609375,
+      "elapsed_s": 5.545649528503418
+    },
+    {
+      "step": 4,
+      "item": 10,
+      "loss": -0.007007647771388292,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0019472228595986962,
+      "grad_norm": 0.54296875,
+      "elapsed_s": 5.550543308258057
+    },
+    {
+      "step": 5,
+      "item": 180,
+      "loss": 0.5496654510498047,
+      "mean_reward": 0.75,
+      "probs_correct": 0.3134341537952423,
+      "grad_norm": 24.875,
+      "elapsed_s": 5.514842748641968
+    },
+    {
+      "step": 6,
+      "item": 42,
+      "loss": -0.009889518842101097,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0019317714031785727,
+      "grad_norm": 0.93359375,
+      "elapsed_s": 5.442187547683716
+    },
+    {
+      "step": 7,
+      "item": 86,
+      "loss": 0.040303684771060944,
+      "mean_reward": 0.75,
+      "probs_correct": 0.6954290866851807,
+      "grad_norm": 12.375,
+      "elapsed_s": 5.5630481243133545
+    },
+    {
+      "step": 8,
+      "item": 57,
+      "loss": -0.19421209394931793,
+      "mean_reward": 0.5,
+      "probs_correct": 0.7912951707839966,
+      "grad_norm": 15.0,
+      "elapsed_s": 5.542374610900879
+    },
+    {
+      "step": 9,
+      "item": 99,
+      "loss": 0.06775293499231339,
+      "mean_reward": 1.0,
+      "probs_correct": 0.9041649103164673,
+      "grad_norm": 5.46875,
+      "elapsed_s": 5.6106719970703125
+    },
+    {
+      "step": 10,
+      "item": 154,
+      "loss": -0.23673637211322784,
+      "mean_reward": 0.0,
+      "probs_correct": 0.03267741948366165,
+      "grad_norm": 4.1875,
+      "elapsed_s": 5.6209635734558105
+    },
+    {
+      "step": 11,
+      "item": 11,
+      "loss": -0.20618964731693268,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0030141009483486414,
+      "grad_norm": 3.9375,
+      "elapsed_s": 5.796249151229858
+    },
+    {
+      "step": 12,
+      "item": 121,
+      "loss": -0.37261831760406494,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0007663663127459586,
+      "grad_norm": 12.5,
+      "elapsed_s": 5.551351547241211
+    },
+    {
+      "step": 13,
+      "item": 166,
+      "loss": -0.0015098484000191092,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0001627853198442608,
+      "grad_norm": 0.1416015625,
+      "elapsed_s": 5.6036927700042725
+    },
+    {
+      "step": 14,
+      "item": 121,
+      "loss": -0.0005323950899764895,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0001969102449947968,
+      "grad_norm": 0.0654296875,
+      "elapsed_s": 5.519709825515747
+    },
+    {
+      "step": 15,
+      "item": 112,
+      "loss": 0.006686162203550339,
+      "mean_reward": 1.0,
+      "probs_correct": 0.9903134107589722,
+      "grad_norm": 1.0390625,
+      "elapsed_s": 5.705955505371094
+    },
+    {
+      "step": 16,
+      "item": 49,
+      "loss": -0.0014192520175129175,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0014068714808672667,
+      "grad_norm": 0.2216796875,
+      "elapsed_s": 5.711054801940918
+    },
+    {
+      "step": 17,
+      "item": 14,
+      "loss": 1.0952894687652588,
+      "mean_reward": 0.25,
+      "probs_correct": 0.0023225320037454367,
+      "grad_norm": 26.625,
+      "elapsed_s": 5.6403844356536865
+    },
+    {
+      "step": 18,
+      "item": 151,
+      "loss": 0.010841744020581245,
+      "mean_reward": 1.0,
+      "probs_correct": 0.9838832020759583,
+      "grad_norm": 1.2734375,
+      "elapsed_s": 5.7484071254730225
+    },
+    {
+      "step": 19,
+      "item": 113,
+      "loss": -0.0005347711266949773,
+      "mean_reward": 0.0,
+      "probs_correct": 0.000457903603091836,
+      "grad_norm": 0.057373046875,
+      "elapsed_s": 5.7913641929626465
+    },
+    {
+      "step": 20,
+      "item": 80,
+      "loss": -0.01735847070813179,
+      "mean_reward": 0.0,
+      "probs_correct": 0.044433966279029846,
+      "grad_norm": 2.546875,
+      "elapsed_s": 5.58452296257019
+    },
+    {
+      "step": 21,
+      "item": 150,
+      "loss": -0.008055769838392735,
+      "mean_reward": 0.0,
+      "probs_correct": 0.014824056066572666,
+      "grad_norm": 0.85546875,
+      "elapsed_s": 5.908742904663086
+    },
+    {
+      "step": 22,
+      "item": 16,
+      "loss": -0.18841005861759186,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0007159319939091802,
+      "grad_norm": 4.875,
+      "elapsed_s": 5.678765296936035
+    },
+    {
+      "step": 23,
+      "item": 55,
+      "loss": -0.0028348099440336227,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0071084871888160706,
+      "grad_norm": 0.455078125,
+      "elapsed_s": 5.6814165115356445
+    },
+    {
+      "step": 24,
+      "item": 97,
+      "loss": -0.003694165963679552,
+      "mean_reward": 0.0,
+      "probs_correct": 1.7018966900650412e-05,
+      "grad_norm": 0.6015625,
+      "elapsed_s": 5.705836772918701
+    },
+    {
+      "step": 25,
+      "item": 59,
+      "loss": -9.343935380456969e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 3.119394023087807e-05,
+      "grad_norm": 0.01458740234375,
+      "elapsed_s": 5.34591269493103
+    },
+    {
+      "step": 26,
+      "item": 102,
+      "loss": 0.0010670589981600642,
+      "mean_reward": 1.0,
+      "probs_correct": 0.9984820485115051,
+      "grad_norm": 0.1640625,
+      "elapsed_s": 5.538161039352417
+    },
+    {
+      "step": 27,
+      "item": 21,
+      "loss": -0.0006330701871775091,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0003794110962189734,
+      "grad_norm": 0.08837890625,
+      "elapsed_s": 5.40324330329895
+    },
+    {
+      "step": 28,
+      "item": 156,
+      "loss": 0.061062559485435486,
+      "mean_reward": 1.0,
+      "probs_correct": 0.9186792373657227,
+      "grad_norm": 8.1875,
+      "elapsed_s": 5.499103546142578
+    },
+    {
+      "step": 29,
+      "item": 40,
+      "loss": -0.0005017220391891897,
+      "mean_reward": 0.0,
+      "probs_correct": 0.0009106285870075226,
+      "grad_norm": 0.072265625,
+      "elapsed_s": 5.494866847991943
+    },
+    {
+      "step": 30,
+      "item": 176,
+      "loss": -0.0004648156464099884,
+      "mean_reward": 0.0,
+      "probs_correct": 4.534003892331384e-05,
+      "grad_norm": 0.057861328125,
+      "elapsed_s": 5.431836843490601
+    },
+    {
+      "step": 31,
+      "item": 116,
+      "loss": -3.7788970075780526e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 3.0239743864513002e-05,
+      "grad_norm": 0.00555419921875,
+      "elapsed_s": 5.539714336395264
+    },
+    {
+      "step": 32,
+      "item": 65,
+      "loss": -1.3052036592853256e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 1.0129730071639642e-05,
+      "grad_norm": 0.00159454345703125,
+      "elapsed_s": 5.650252103805542
+    },
+    {
+      "step": 33,
+      "item": 23,
+      "loss": -6.133102579042315e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 2.7531414161785506e-05,
+      "grad_norm": 0.00762939453125,
+      "elapsed_s": 5.335851669311523
+    },
+    {
+      "step": 34,
+      "item": 179,
+      "loss": -1.091824105969863e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 2.753555600065738e-05,
+      "grad_norm": 0.001434326171875,
+      "elapsed_s": 5.461432933807373
+    },
+    {
+      "step": 35,
+      "item": 154,
+      "loss": 8.247272489825264e-06,
+      "mean_reward": 1.0,
+      "probs_correct": 0.9999874830245972,
+      "grad_norm": 0.0013580322265625,
+      "elapsed_s": 5.430654287338257
+    },
+    {
+      "step": 36,
+      "item": 116,
+      "loss": -2.255413392049377e-06,
+      "mean_reward": 0.0,
+      "probs_correct": 5.285487532091793e-07,
+      "grad_norm": 0.0003604888916015625,
+      "elapsed_s": 5.439049959182739
+    },
+    {
+      "step": 37,
+      "item": 151,
+      "loss": -2.8308619221206754e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 4.8324043746106327e-05,
+      "grad_norm": 0.00445556640625,
+      "elapsed_s": 5.525634288787842
+    },
+    {
+      "step": 38,
+      "item": 18,
+      "loss": -1.8523809558246285e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 2.2827269276604056e-05,
+      "grad_norm": 0.0025787353515625,
+      "elapsed_s": 5.383399486541748
+    },
+    {
+      "step": 39,
+      "item": 100,
+      "loss": -7.040332093311008e-06,
+      "mean_reward": 0.0,
+      "probs_correct": 9.22336221265141e-06,
+      "grad_norm": 0.00102996826171875,
+      "elapsed_s": 5.432212591171265
+    },
+    {
+      "step": 40,
+      "item": 95,
+      "loss": -5.873327609151602e-05,
+      "mean_reward": 0.0,
+      "probs_correct": 9.60932593443431e-05,
+      "grad_norm": 0.0076904296875,
+      "elapsed_s": 5.585492372512817
+    }
+  ],
+  "adapter_state": "results\\qwen4_core\\top24_rl40_adapters.pt"
+}

@@ -1,0 +1,199 @@
+{
+  "full35b_summary": {
+    "n": 20,
+    "accuracy": 0.8,
+    "p_correct": 0.7288065320579336
+  },
+  "full35b_results": [
+    {
+      "id": "blimp-anaphor_number_agreement-0",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9740425944328308,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-1",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9914224743843079,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-2",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.8807970285415649,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-anaphor_number_agreement-3",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.622459352016449,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-0",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.9924227595329285,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-1",
+      "category": "language",
+      "answer": "A",
+      "pred": "B",
+      "correct": false,
+      "p_correct": 0.053403329104185104,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-2",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9964063763618469,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-determiner_noun_agreement_1-3",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.9989677667617798,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-0",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.9890130758285522,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-1",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.999841570854187,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-2",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9840936064720154,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-regular_plural_subject_verb_agreement_1-3",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.9046505093574524,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-wh_island-0",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.7981867790222168,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-wh_island-1",
+      "category": "language",
+      "answer": "A",
+      "pred": "B",
+      "correct": false,
+      "p_correct": 0.13296423852443695,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-wh_island-2",
+      "category": "language",
+      "answer": "A",
+      "pred": "B",
+      "correct": false,
+      "p_correct": 0.06008664518594742,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-wh_island-3",
+      "category": "language",
+      "answer": "A",
+      "pred": "B",
+      "correct": false,
+      "p_correct": 0.0035936026833951473,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-principle_A_case_1-0",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.622459352016449,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-principle_A_case_1-1",
+      "category": "language",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "p_correct": 0.7057850360870361,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-principle_A_case_1-2",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.998498797416687,
+      "n_options": 2
+    },
+    {
+      "id": "blimp-principle_A_case_1-3",
+      "category": "language",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "p_correct": 0.8670357465744019,
+      "n_options": 2
+    }
+  ],
+  "top24_same_20_summary": {
+    "n": 20,
+    "accuracy": 0.7,
+    "p_correct": 0.6957128320538686
+  },
+  "batch_shape": [
+    20,
+    72
+  ],
+  "forward_seconds": 468.17980003356934
+}

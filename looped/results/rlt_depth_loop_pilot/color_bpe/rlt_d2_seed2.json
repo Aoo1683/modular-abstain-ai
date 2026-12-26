@@ -1,0 +1,2791 @@
+{
+  "experiment": "korean_rlt_lite_pilot_v1",
+  "config": {
+    "arch": "rlt",
+    "benchmark": "color_rewrite",
+    "tokenizer": "bpe",
+    "prompt_style": "compact",
+    "bpe_vocab_size": 500,
+    "data_seed": 20261226,
+    "train_per_length": 48,
+    "eval_per_answer": 16,
+    "steps": 1500,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "warmup_frac": 0.05,
+    "grad_clip": 1.0,
+    "seed": 2,
+    "d_model": 64,
+    "n_heads": 4,
+    "d_ff": 128,
+    "max_pos": 160,
+    "ffn_depth": 2,
+    "init_scale": 0.5,
+    "gate_bias_init": 0.0,
+    "state_norm_mode": "none",
+    "decoder_loops": 2,
+    "log_every": 100,
+    "eval_every": 500,
+    "eval_batch_size": 64,
+    "gen_examples_per_length": 12,
+    "gen_batch_size": 16,
+    "skip_generation": false,
+    "device": "cuda"
+  },
+  "n_parameters": 128950,
+  "vocab_size": 310,
+  "pad_token_id": 0,
+  "device": "cuda",
+  "device_name": "AMD Radeon RX 9070",
+  "torch_version": "2.9.1+rocm7.2.1",
+  "tokenizer": {
+    "name": "bpe-byte",
+    "kind": "bpe",
+    "description": "tokenizers ByteLevel BPE; 공백 바이트를 별도 토큰 청크로 분리",
+    "vocab_size": 310,
+    "n_special_tokens": 4,
+    "special_tokens": {
+      "<pad>": 0,
+      "<unk>": 1,
+      "<bos>": 2,
+      "<eos>": 3
+    },
+    "n_content_tokens": 306,
+    "n_seen_ids": 23,
+    "byte_level": true,
+    "isolate_whitespace": true,
+    "requested_vocab_size": 500,
+    "min_frequency": 2,
+    "n_training_texts": 351
+  },
+  "data": {
+    "benchmark": "color_rewrite",
+    "prompt_style": "compact",
+    "tokenizer_kind": "bpe",
+    "tokenizer": {
+      "name": "bpe-byte",
+      "kind": "bpe",
+      "description": "tokenizers ByteLevel BPE; 공백 바이트를 별도 토큰 청크로 분리",
+      "vocab_size": 310,
+      "n_special_tokens": 4,
+      "special_tokens": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<bos>": 2,
+        "<eos>": 3
+      },
+      "n_content_tokens": 306,
+      "n_seen_ids": 23,
+      "byte_level": true,
+      "isolate_whitespace": true,
+      "requested_vocab_size": 500,
+      "min_frequency": 2,
+      "n_training_texts": 351
+    },
+    "splits": {
+      "train": {
+        "n": 351,
+        "by_length": {
+          "1": {
+            "n": 15,
+            "prompt_tokens_mean": 17.0,
+            "completion_tokens_mean": 16.0,
+            "total_tokens_mean": 33.0,
+            "total_tokens_max": 33
+          },
+          "2": {
+            "n": 48,
+            "prompt_tokens_mean": 22.0,
+            "completion_tokens_mean": 18.0,
+            "total_tokens_mean": 40.0,
+            "total_tokens_max": 40
+          },
+          "3": {
+            "n": 48,
+            "prompt_tokens_mean": 27.0,
+            "completion_tokens_mean": 20.0,
+            "total_tokens_mean": 47.0,
+            "total_tokens_max": 47
+          },
+          "4": {
+            "n": 48,
+            "prompt_tokens_mean": 32.0,
+            "completion_tokens_mean": 22.0,
+            "total_tokens_mean": 54.0,
+            "total_tokens_max": 54
+          },
+          "5": {
+            "n": 48,
+            "prompt_tokens_mean": 37.0,
+            "completion_tokens_mean": 24.0,
+            "total_tokens_mean": 61.0,
+            "total_tokens_max": 61
+          },
+          "6": {
+            "n": 48,
+            "prompt_tokens_mean": 42.0,
+            "completion_tokens_mean": 26.0,
+            "total_tokens_mean": 68.0,
+            "total_tokens_max": 68
+          },
+          "7": {
+            "n": 48,
+            "prompt_tokens_mean": 47.0,
+            "completion_tokens_mean": 28.0,
+            "total_tokens_mean": 75.0,
+            "total_tokens_max": 75
+          },
+          "8": {
+            "n": 48,
+            "prompt_tokens_mean": 52.0,
+            "completion_tokens_mean": 30.0,
+            "total_tokens_mean": 82.0,
+            "total_tokens_max": 82
+          }
+        },
+        "total_tokens_max": 82,
+        "total_tokens_mean": 59.8034188034188,
+        "prompt_tokens_mean": 36.14529914529915,
+        "completion_tokens_mean": 23.65811965811966,
+        "answer_distribution": {
+          "노랑": 114,
+          "빨강": 113,
+          "파랑": 124
+        }
+      },
+      "id_eval": {
+        "n": 351,
+        "by_length": {
+          "1": {
+            "n": 15,
+            "prompt_tokens_mean": 17.0,
+            "completion_tokens_mean": 16.0,
+            "total_tokens_mean": 33.0,
+            "total_tokens_max": 33
+          },
+          "2": {
+            "n": 48,
+            "prompt_tokens_mean": 22.0,
+            "completion_tokens_mean": 18.0,
+            "total_tokens_mean": 40.0,
+            "total_tokens_max": 40
+          },
+          "3": {
+            "n": 48,
+            "prompt_tokens_mean": 27.0,
+            "completion_tokens_mean": 20.0,
+            "total_tokens_mean": 47.0,
+            "total_tokens_max": 47
+          },
+          "4": {
+            "n": 48,
+            "prompt_tokens_mean": 32.0,
+            "completion_tokens_mean": 22.0,
+            "total_tokens_mean": 54.0,
+            "total_tokens_max": 54
+          },
+          "5": {
+            "n": 48,
+            "prompt_tokens_mean": 37.0,
+            "completion_tokens_mean": 24.0,
+            "total_tokens_mean": 61.0,
+            "total_tokens_max": 61
+          },
+          "6": {
+            "n": 48,
+            "prompt_tokens_mean": 42.0,
+            "completion_tokens_mean": 26.0,
+            "total_tokens_mean": 68.0,
+            "total_tokens_max": 68
+          },
+          "7": {
+            "n": 48,
+            "prompt_tokens_mean": 47.0,
+            "completion_tokens_mean": 28.0,
+            "total_tokens_mean": 75.0,
+            "total_tokens_max": 75
+          },
+          "8": {
+            "n": 48,
+            "prompt_tokens_mean": 52.0,
+            "completion_tokens_mean": 30.0,
+            "total_tokens_mean": 82.0,
+            "total_tokens_max": 82
+          }
+        },
+        "total_tokens_max": 82,
+        "total_tokens_mean": 59.8034188034188,
+        "prompt_tokens_mean": 36.14529914529915,
+        "completion_tokens_mean": 23.65811965811966,
+        "answer_distribution": {
+          "노랑": 117,
+          "빨강": 117,
+          "파랑": 117
+        }
+      },
+      "ood_eval": {
+        "n": 192,
+        "by_length": {
+          "9": {
+            "n": 48,
+            "prompt_tokens_mean": 57.0,
+            "completion_tokens_mean": 32.0,
+            "total_tokens_mean": 89.0,
+            "total_tokens_max": 89
+          },
+          "10": {
+            "n": 48,
+            "prompt_tokens_mean": 62.0,
+            "completion_tokens_mean": 34.0,
+            "total_tokens_mean": 96.0,
+            "total_tokens_max": 96
+          },
+          "12": {
+            "n": 48,
+            "prompt_tokens_mean": 72.0,
+            "completion_tokens_mean": 38.0,
+            "total_tokens_mean": 110.0,
+            "total_tokens_max": 110
+          },
+          "16": {
+            "n": 48,
+            "prompt_tokens_mean": 92.0,
+            "completion_tokens_mean": 46.0,
+            "total_tokens_mean": 138.0,
+            "total_tokens_max": 138
+          }
+        },
+        "total_tokens_max": 138,
+        "total_tokens_mean": 108.25,
+        "prompt_tokens_mean": 70.75,
+        "completion_tokens_mean": 37.5,
+        "answer_distribution": {
+          "노랑": 64,
+          "빨강": 64,
+          "파랑": 64
+        }
+      }
+    },
+    "prompt_overlap": {
+      "train_id": 53,
+      "train_ood": 0,
+      "id_ood": 0,
+      "train_id_by_length": {
+        "1": 15,
+        "2": 32,
+        "3": 4,
+        "4": 2,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      },
+      "note": "ID eval is freshly sampled; exact prompt collisions are possible in small length-1/2 prompt spaces. OOD prompt overlap is zero by design."
+    },
+    "train_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ood_lengths": [
+      9,
+      10,
+      12,
+      16
+    ],
+    "eval_seed": 20262235
+  },
+  "timing": {
+    "train_s": 578.789,
+    "eval_s": 5.553,
+    "generation_s": 30.109,
+    "total_s": 615.973
+  },
+  "history": [
+    {
+      "step": 100,
+      "loss": 0.5520995259284973,
+      "lr": 0.0009993002688846913,
+      "train_completion_token_accuracy": 0.8238341808319092,
+      "grad_norm_before_clip": 0.5816213488578796,
+      "elapsed_s": 43.77
+    },
+    {
+      "step": 200,
+      "loss": 0.2094644159078598,
+      "lr": 0.0009814327739099229,
+      "train_completion_token_accuracy": 0.8932507038116455,
+      "grad_norm_before_clip": 0.30016234517097473,
+      "elapsed_s": 81.94
+    },
+    {
+      "step": 300,
+      "loss": 0.16387468576431274,
+      "lr": 0.0009402604496344984,
+      "train_completion_token_accuracy": 0.9265092015266418,
+      "grad_norm_before_clip": 1.1615229845046997,
+      "elapsed_s": 120.05
+    },
+    {
+      "step": 400,
+      "loss": 0.0843721404671669,
+      "lr": 0.0008777763344246211,
+      "train_completion_token_accuracy": 0.9700399041175842,
+      "grad_norm_before_clip": 1.5882824659347534,
+      "elapsed_s": 158.24
+    },
+    {
+      "step": 500,
+      "loss": 0.060038208961486816,
+      "lr": 0.0007970051115130965,
+      "train_completion_token_accuracy": 0.9782034754753113,
+      "grad_norm_before_clip": 1.7327250242233276,
+      "elapsed_s": 196.79
+    },
+    {
+      "step": 600,
+      "loss": 0.01758899725973606,
+      "lr": 0.0007018566924480542,
+      "train_completion_token_accuracy": 0.9953208565711975,
+      "grad_norm_before_clip": 1.3544412851333618,
+      "elapsed_s": 236.51
+    },
+    {
+      "step": 700,
+      "loss": 0.0100426459684968,
+      "lr": 0.0005969369490868042,
+      "train_completion_token_accuracy": 0.9959239363670349,
+      "grad_norm_before_clip": 2.491813898086548,
+      "elapsed_s": 274.5
+    },
+    {
+      "step": 800,
+      "loss": 0.0062454938888549805,
+      "lr": 0.0004873247560756324,
+      "train_completion_token_accuracy": 0.9979701638221741,
+      "grad_norm_before_clip": 1.2278459072113037,
+      "elapsed_s": 312.67
+    },
+    {
+      "step": 900,
+      "loss": 0.00025953477597795427,
+      "lr": 0.0003783261365725592,
+      "train_completion_token_accuracy": 1.0,
+      "grad_norm_before_clip": 0.060748469084501266,
+      "elapsed_s": 350.78
+    },
+    {
+      "step": 1000,
+      "loss": 0.002537373686209321,
+      "lr": 0.000275217412338765,
+      "train_completion_token_accuracy": 0.9987097382545471,
+      "grad_norm_before_clip": 2.720756769180298,
+      "elapsed_s": 390.0
+    },
+    {
+      "step": 1100,
+      "loss": 6.753674824722111e-05,
+      "lr": 0.0001829897915925055,
+      "train_completion_token_accuracy": 1.0,
+      "grad_norm_before_clip": 0.00898770336061716,
+      "elapsed_s": 430.08
+    },
+    {
+      "step": 1200,
+      "loss": 1.767436151567381e-05,
+      "lr": 0.00010610775842122971,
+      "train_completion_token_accuracy": 1.0,
+      "grad_norm_before_clip": 0.0007042078650556505,
+      "elapsed_s": 468.1
+    },
+    {
+      "step": 1300,
+      "loss": 6.893557838338893e-06,
+      "lr": 4.829295945234258e-05,
+      "train_completion_token_accuracy": 1.0,
+      "grad_norm_before_clip": 0.00024035036040004343,
+      "elapsed_s": 506.52
+    },
+    {
+      "step": 1400,
+      "loss": 3.563112613846897e-06,
+      "lr": 1.2344049231273301e-05,
+      "train_completion_token_accuracy": 1.0,
+      "grad_norm_before_clip": 9.339750249637291e-05,
+      "elapsed_s": 544.75
+    },
+    {
+      "step": 1500,
+      "loss": 3.112860667897621e-06,
+      "lr": 1.2150939247002058e-09,
+      "train_completion_token_accuracy": 1.0,
+      "grad_norm_before_clip": 5.0754784751916304e-05,
+      "elapsed_s": 583.22
+    }
+  ],
+  "teacher_forced_probes": [
+    {
+      "step": 500,
+      "id_teacher_forced": {
+        "overall": {
+          "n": 351,
+          "token_accuracy": 0.927504816955684,
+          "completion_exact_accuracy": 0.3076923076923077,
+          "answer_token_exact_accuracy": 0.9971509971509972,
+          "answer_accuracy": 0.9943019943019943,
+          "format_rate": 0.9971509971509972,
+          "thought_exact_accuracy": 0.3076923076923077,
+          "full_completion_exact_accuracy": 0.3076923076923077
+        },
+        "by_length": {
+          "1": {
+            "n": 15,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 48,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 48,
+            "token_accuracy": 0.9697916666666667,
+            "completion_exact_accuracy": 0.4375,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.4375,
+            "full_completion_exact_accuracy": 0.4375
+          },
+          "4": {
+            "n": 48,
+            "token_accuracy": 0.9535984848484849,
+            "completion_exact_accuracy": 0.2708333333333333,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.2708333333333333,
+            "full_completion_exact_accuracy": 0.2708333333333333
+          },
+          "5": {
+            "n": 48,
+            "token_accuracy": 0.9409722222222222,
+            "completion_exact_accuracy": 0.16666666666666666,
+            "answer_token_exact_accuracy": 0.9791666666666666,
+            "answer_accuracy": 0.9583333333333334,
+            "format_rate": 0.9791666666666666,
+            "thought_exact_accuracy": 0.16666666666666666,
+            "full_completion_exact_accuracy": 0.16666666666666666
+          },
+          "6": {
+            "n": 48,
+            "token_accuracy": 0.8966346153846154,
+            "completion_exact_accuracy": 0.020833333333333332,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.020833333333333332,
+            "full_completion_exact_accuracy": 0.020833333333333332
+          },
+          "7": {
+            "n": 48,
+            "token_accuracy": 0.9129464285714286,
+            "completion_exact_accuracy": 0.041666666666666664,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.041666666666666664,
+            "full_completion_exact_accuracy": 0.041666666666666664
+          },
+          "8": {
+            "n": 48,
+            "token_accuracy": 0.8541666666666666,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      },
+      "ood_teacher_forced": {
+        "overall": {
+          "n": 192,
+          "token_accuracy": 0.6294444444444445,
+          "completion_exact_accuracy": 0.0,
+          "answer_token_exact_accuracy": 0.34375,
+          "answer_accuracy": 0.0,
+          "format_rate": 0.0,
+          "thought_exact_accuracy": 0.0,
+          "full_completion_exact_accuracy": 0.0
+        },
+        "by_length": {
+          "9": {
+            "n": 48,
+            "token_accuracy": 0.720703125,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.5208333333333334,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "10": {
+            "n": 48,
+            "token_accuracy": 0.6568627450980392,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.3958333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "12": {
+            "n": 48,
+            "token_accuracy": 0.6381578947368421,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.10416666666666667,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "16": {
+            "n": 48,
+            "token_accuracy": 0.5384963768115942,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.3541666666666667,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 1000,
+      "id_teacher_forced": {
+        "overall": {
+          "n": 351,
+          "token_accuracy": 0.9373795761078998,
+          "completion_exact_accuracy": 0.37606837606837606,
+          "answer_token_exact_accuracy": 1.0,
+          "answer_accuracy": 0.9971509971509972,
+          "format_rate": 0.9971509971509972,
+          "thought_exact_accuracy": 0.37606837606837606,
+          "full_completion_exact_accuracy": 0.37606837606837606
+        },
+        "by_length": {
+          "1": {
+            "n": 15,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 48,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 48,
+            "token_accuracy": 0.9802083333333333,
+            "completion_exact_accuracy": 0.6041666666666666,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.6041666666666666,
+            "full_completion_exact_accuracy": 0.6041666666666666
+          },
+          "4": {
+            "n": 48,
+            "token_accuracy": 0.9678030303030303,
+            "completion_exact_accuracy": 0.4375,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.4375,
+            "full_completion_exact_accuracy": 0.4375
+          },
+          "5": {
+            "n": 48,
+            "token_accuracy": 0.9557291666666666,
+            "completion_exact_accuracy": 0.2708333333333333,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.2708333333333333,
+            "full_completion_exact_accuracy": 0.2708333333333333
+          },
+          "6": {
+            "n": 48,
+            "token_accuracy": 0.9126602564102564,
+            "completion_exact_accuracy": 0.0625,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0625,
+            "full_completion_exact_accuracy": 0.0625
+          },
+          "7": {
+            "n": 48,
+            "token_accuracy": 0.9151785714285714,
+            "completion_exact_accuracy": 0.0625,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0625,
+            "full_completion_exact_accuracy": 0.0625
+          },
+          "8": {
+            "n": 48,
+            "token_accuracy": 0.8659722222222223,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 0.9791666666666666,
+            "format_rate": 0.9791666666666666,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      },
+      "ood_teacher_forced": {
+        "overall": {
+          "n": 192,
+          "token_accuracy": 0.6073611111111111,
+          "completion_exact_accuracy": 0.0,
+          "answer_token_exact_accuracy": 0.265625,
+          "answer_accuracy": 0.0,
+          "format_rate": 0.0,
+          "thought_exact_accuracy": 0.0,
+          "full_completion_exact_accuracy": 0.0
+        },
+        "by_length": {
+          "9": {
+            "n": 48,
+            "token_accuracy": 0.7194010416666666,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.4791666666666667,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "10": {
+            "n": 48,
+            "token_accuracy": 0.6292892156862745,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.3958333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "12": {
+            "n": 48,
+            "token_accuracy": 0.5816885964912281,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.0,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "16": {
+            "n": 48,
+            "token_accuracy": 0.5344202898550725,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.1875,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      }
+    },
+    {
+      "step": 1500,
+      "id_teacher_forced": {
+        "overall": {
+          "n": 351,
+          "token_accuracy": 0.9401493256262042,
+          "completion_exact_accuracy": 0.396011396011396,
+          "answer_token_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "format_rate": 1.0,
+          "thought_exact_accuracy": 0.396011396011396,
+          "full_completion_exact_accuracy": 0.396011396011396
+        },
+        "by_length": {
+          "1": {
+            "n": 15,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 48,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 48,
+            "token_accuracy": 0.98125,
+            "completion_exact_accuracy": 0.625,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.625,
+            "full_completion_exact_accuracy": 0.625
+          },
+          "4": {
+            "n": 48,
+            "token_accuracy": 0.9706439393939394,
+            "completion_exact_accuracy": 0.5,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.5,
+            "full_completion_exact_accuracy": 0.5
+          },
+          "5": {
+            "n": 48,
+            "token_accuracy": 0.9600694444444444,
+            "completion_exact_accuracy": 0.3125,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.3125,
+            "full_completion_exact_accuracy": 0.3125
+          },
+          "6": {
+            "n": 48,
+            "token_accuracy": 0.9190705128205128,
+            "completion_exact_accuracy": 0.08333333333333333,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.08333333333333333,
+            "full_completion_exact_accuracy": 0.08333333333333333
+          },
+          "7": {
+            "n": 48,
+            "token_accuracy": 0.9136904761904762,
+            "completion_exact_accuracy": 0.0625,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0625,
+            "full_completion_exact_accuracy": 0.0625
+          },
+          "8": {
+            "n": 48,
+            "token_accuracy": 0.8715277777777778,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      },
+      "ood_teacher_forced": {
+        "overall": {
+          "n": 192,
+          "token_accuracy": 0.6093055555555555,
+          "completion_exact_accuracy": 0.0,
+          "answer_token_exact_accuracy": 0.3229166666666667,
+          "answer_accuracy": 0.0,
+          "format_rate": 0.0,
+          "thought_exact_accuracy": 0.0,
+          "full_completion_exact_accuracy": 0.0
+        },
+        "by_length": {
+          "9": {
+            "n": 48,
+            "token_accuracy": 0.7076822916666666,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.5416666666666666,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "10": {
+            "n": 48,
+            "token_accuracy": 0.6323529411764706,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.3958333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "12": {
+            "n": 48,
+            "token_accuracy": 0.6008771929824561,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.08333333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "16": {
+            "n": 48,
+            "token_accuracy": 0.5307971014492754,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.2708333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "teacher_forced": {
+      "id": {
+        "overall": {
+          "n": 351,
+          "token_accuracy": 0.9401493256262042,
+          "completion_exact_accuracy": 0.396011396011396,
+          "answer_token_exact_accuracy": 1.0,
+          "answer_accuracy": 1.0,
+          "format_rate": 1.0,
+          "thought_exact_accuracy": 0.396011396011396,
+          "full_completion_exact_accuracy": 0.396011396011396
+        },
+        "by_length": {
+          "1": {
+            "n": 15,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "2": {
+            "n": 48,
+            "token_accuracy": 1.0,
+            "completion_exact_accuracy": 1.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_completion_exact_accuracy": 1.0
+          },
+          "3": {
+            "n": 48,
+            "token_accuracy": 0.98125,
+            "completion_exact_accuracy": 0.625,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.625,
+            "full_completion_exact_accuracy": 0.625
+          },
+          "4": {
+            "n": 48,
+            "token_accuracy": 0.9706439393939394,
+            "completion_exact_accuracy": 0.5,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.5,
+            "full_completion_exact_accuracy": 0.5
+          },
+          "5": {
+            "n": 48,
+            "token_accuracy": 0.9600694444444444,
+            "completion_exact_accuracy": 0.3125,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.3125,
+            "full_completion_exact_accuracy": 0.3125
+          },
+          "6": {
+            "n": 48,
+            "token_accuracy": 0.9190705128205128,
+            "completion_exact_accuracy": 0.08333333333333333,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.08333333333333333,
+            "full_completion_exact_accuracy": 0.08333333333333333
+          },
+          "7": {
+            "n": 48,
+            "token_accuracy": 0.9136904761904762,
+            "completion_exact_accuracy": 0.0625,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0625,
+            "full_completion_exact_accuracy": 0.0625
+          },
+          "8": {
+            "n": 48,
+            "token_accuracy": 0.8715277777777778,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 1.0,
+            "answer_accuracy": 1.0,
+            "format_rate": 1.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      },
+      "ood": {
+        "overall": {
+          "n": 192,
+          "token_accuracy": 0.6093055555555555,
+          "completion_exact_accuracy": 0.0,
+          "answer_token_exact_accuracy": 0.3229166666666667,
+          "answer_accuracy": 0.0,
+          "format_rate": 0.0,
+          "thought_exact_accuracy": 0.0,
+          "full_completion_exact_accuracy": 0.0
+        },
+        "by_length": {
+          "9": {
+            "n": 48,
+            "token_accuracy": 0.7076822916666666,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.5416666666666666,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "10": {
+            "n": 48,
+            "token_accuracy": 0.6323529411764706,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.3958333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "12": {
+            "n": 48,
+            "token_accuracy": 0.6008771929824561,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.08333333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          },
+          "16": {
+            "n": 48,
+            "token_accuracy": 0.5307971014492754,
+            "completion_exact_accuracy": 0.0,
+            "answer_token_exact_accuracy": 0.2708333333333333,
+            "answer_accuracy": 0.0,
+            "format_rate": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_completion_exact_accuracy": 0.0
+          }
+        }
+      }
+    },
+    "free_generation": {
+      "id": {
+        "overall": {
+          "n": 96,
+          "format_rate": 1.0,
+          "answer_accuracy": 0.5625,
+          "thought_exact_accuracy": 0.4375,
+          "full_accuracy": 0.4375
+        },
+        "by_length": {
+          "1": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_accuracy": 1.0
+          },
+          "2": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 1.0,
+            "thought_exact_accuracy": 1.0,
+            "full_accuracy": 1.0
+          },
+          "3": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.75,
+            "thought_exact_accuracy": 0.75,
+            "full_accuracy": 0.75
+          },
+          "4": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.3333333333333333,
+            "thought_exact_accuracy": 0.25,
+            "full_accuracy": 0.25
+          },
+          "5": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.4166666666666667,
+            "thought_exact_accuracy": 0.3333333333333333,
+            "full_accuracy": 0.3333333333333333
+          },
+          "6": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.25,
+            "thought_exact_accuracy": 0.08333333333333333,
+            "full_accuracy": 0.08333333333333333
+          },
+          "7": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.4166666666666667,
+            "thought_exact_accuracy": 0.08333333333333333,
+            "full_accuracy": 0.08333333333333333
+          },
+          "8": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.3333333333333333,
+            "thought_exact_accuracy": 0.0,
+            "full_accuracy": 0.0
+          }
+        },
+        "rows": [
+          {
+            "id": "id/color_rewrite/L01/000",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/001",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/002",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/003",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/004",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/005",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/006",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/007",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/008",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/009",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/010",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L01/011",
+            "length": 1,
+            "n_generated_tokens": 16,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/000",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/001",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/002",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/003",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/004",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/005",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/006",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/007",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/008",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/009",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/010",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L02/011",
+            "length": 2,
+            "n_generated_tokens": 18,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/000",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→파랑→빨강→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/001",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→노랑→빨강→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/002",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→파랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/003",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/004",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→빨강→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/005",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→빨강→빨강→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/006",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→빨강→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/007",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→빨강→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/008",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→노랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/009",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/010",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→파랑→노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L03/011",
+            "length": 3,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→파랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/000",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→빨강→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/001",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→빨강→빨강→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/002",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑→파랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/003",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑→파랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/004",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→노랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/005",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→노랑→파랑→빨강→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/006",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→노랑→파랑→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/007",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→노랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/008",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→파랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/009",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→노랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/010",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→노랑→파랑→노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L04/011",
+            "length": 4,
+            "n_generated_tokens": 22,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→빨강→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/000",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→노랑→노랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/001",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→빨강→파랑→노랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/002",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→파랑→파랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/003",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→노랑→노랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/004",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→빨강→노랑→빨강→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/005",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→파랑→노랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/006",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→노랑→노랑→빨강→노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/007",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑→빨강→노랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/008",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→노랑→빨강→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/009",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→노랑→노랑→노랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/010",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑→파랑→노랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L05/011",
+            "length": 5,
+            "n_generated_tokens": 24,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→빨강→빨강→노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/000",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→빨강→노랑→빨강→노랑→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/001",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→파랑→노랑→노랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/002",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→파랑→파랑→파랑→빨강→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/003",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→노랑→파랑→빨강→노랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/004",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→빨강→파랑→빨강→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/005",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→노랑→빨강→노랑→빨강→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/006",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→노랑→빨강→노랑→빨강→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/007",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→파랑→노랑→빨강→노랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/008",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→노랑→빨강→노랑→빨강→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/009",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→빨강→파랑→노랑→노랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/010",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→노랑→빨강→빨강→빨강→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L06/011",
+            "length": 6,
+            "n_generated_tokens": 26,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→노랑→파랑→노랑→파랑→빨강→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/000",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→파랑→노랑→파랑→빨강→노랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/001",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→노랑→파랑→노랑→빨강→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/002",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→빨강→파랑→노랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/003",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→노랑→빨강→파랑→빨강→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/004",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→빨강→노랑→빨강→빨강→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/005",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→노랑→파랑→빨강→파랑→빨강→파랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/006",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→노랑→노랑→노랑→노랑→빨강→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/007",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→빨강→노랑→빨강→파랑→파랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/008",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→파랑→노랑→파랑→파랑→빨강→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/009",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→노랑→빨강→빨강→파랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/010",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": true,
+            "answer_ok": true,
+            "full_ok": true,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→파랑→빨강→파랑→빨강→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L07/011",
+            "length": 7,
+            "n_generated_tokens": 28,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→빨강→노랑→파랑→파랑→빨강→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/000",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑→파랑→노랑→파랑→파랑→파랑→노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/001",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→빨강→파랑→노랑→빨강→파랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/002",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>빨강→빨강→파랑→노랑→파랑→노랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/003",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→노랑→파랑→파랑→빨강→노랑→파랑→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/004",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→노랑→파랑→빨강→노랑→파랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/005",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→노랑→파랑→빨강→노랑→파랑→노랑→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/006",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→파랑→노랑→파랑→노랑→빨강→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/007",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→노랑→빨강→파랑→노랑→빨강→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/008",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>노랑→노랑→파랑→빨강→파랑→노랑→파랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/009",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→파랑→노랑→노랑→빨강→노랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/010",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→노랑→노랑→노랑→빨강→파랑→파랑→빨강→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "id/color_rewrite/L08/011",
+            "length": 8,
+            "n_generated_tokens": 30,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→빨강→파랑→빨강→파랑→노랑→빨강→노랑→빨강</생각><답>빨강</답>"
+          }
+        ]
+      },
+      "ood": {
+        "overall": {
+          "n": 48,
+          "format_rate": 0.3125,
+          "answer_accuracy": 0.125,
+          "thought_exact_accuracy": 0.0,
+          "full_accuracy": 0.0
+        },
+        "by_length": {
+          "9": {
+            "n": 12,
+            "format_rate": 0.25,
+            "answer_accuracy": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_accuracy": 0.0
+          },
+          "10": {
+            "n": 12,
+            "format_rate": 1.0,
+            "answer_accuracy": 0.5,
+            "thought_exact_accuracy": 0.0,
+            "full_accuracy": 0.0
+          },
+          "12": {
+            "n": 12,
+            "format_rate": 0.0,
+            "answer_accuracy": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_accuracy": 0.0
+          },
+          "16": {
+            "n": 12,
+            "format_rate": 0.0,
+            "answer_accuracy": 0.0,
+            "thought_exact_accuracy": 0.0,
+            "full_accuracy": 0.0
+          }
+        },
+        "rows": [
+          {
+            "id": "ood/color_rewrite/L09/000",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→노랑→노랑→노랑→빨강→빨강→노랑→빨강→노랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/001",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑→노랑→노랑→빨강→",
+            "generated_text": "<생각>파랑→빨강→파랑</생각><답>파랑→노랑→노랑→빨강→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/002",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→노랑→파랑→파랑→파랑→파랑→파랑→파랑→노랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/003",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→빨강→빨강→노랑→빨강→노랑→파랑→빨강→노랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/004",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑→노랑→파랑→노랑→파랑→노랑→파랑→노랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/005",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→빨강→빨강→노랑→빨강→빨강→노랑→빨강→파랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/006",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑→노랑→빨강→노랑→",
+            "generated_text": "<생각>빨강→노랑→파랑</생각><답>파랑→노랑→빨강→노랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/007",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→노랑→파랑→파랑→파랑→파랑→노랑→빨강→파랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/008",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑→파랑→빨강→노랑→",
+            "generated_text": "<생각>빨강→노랑→파랑</생각><답>파랑→파랑→빨강→노랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/009",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑→빨강→파랑→노랑→파랑→노랑→빨강→파랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/010",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→노랑→파랑→파랑→파랑→파랑→노랑→노랑→파랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L09/011",
+            "length": 9,
+            "n_generated_tokens": 25,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑→노랑→파랑→빨강→빨강→파랑→빨강→파랑→</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/000",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>노랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/001",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→빨강→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/002",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→빨강→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/003",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>빨강→파랑→파랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/004",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>노랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/005",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→빨강→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/006",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "파랑",
+            "generated_text": "<생각>파랑→파랑→노랑→파랑</생각><답>파랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/007",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→빨강→노랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/008",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→파랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/009",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": true,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>빨강→노랑→파랑→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/010",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "노랑",
+            "generated_text": "<생각>파랑→노랑→빨강→노랑</생각><답>노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L10/011",
+            "length": 10,
+            "n_generated_tokens": 20,
+            "format_ok": true,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": "빨강",
+            "generated_text": "<생각>파랑→파랑→노랑→빨강</생각><답>빨강</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/000",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑→노랑→"
+          },
+          {
+            "id": "ood/color_rewrite/L12/001",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑→답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/002",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/003",
+            "length": 12,
+            "n_generated_tokens": 27,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>>파랑→노랑→노랑→빨강→빨강→파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/004",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/005",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑→노랑→"
+          },
+          {
+            "id": "ood/color_rewrite/L12/006",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/007",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→노랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/008",
+            "length": 12,
+            "n_generated_tokens": 29,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>→파랑→노랑→노랑→빨강→노랑→노랑→노랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/009",
+            "length": 12,
+            "n_generated_tokens": 23,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>→파랑→노랑→파랑→파랑→파랑</생각>노랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/010",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑</답>"
+          },
+          {
+            "id": "ood/color_rewrite/L12/011",
+            "length": 12,
+            "n_generated_tokens": 10,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑→노랑→"
+          },
+          {
+            "id": "ood/color_rewrite/L16/000",
+            "length": 16,
+            "n_generated_tokens": 40,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→파랑→파랑→노랑→파랑→파랑→파랑</생각><답>파랑</생각><답>파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/001",
+            "length": 16,
+            "n_generated_tokens": 28,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑→파랑→빨강→파랑→빨강→파랑</생각><답>빨강</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/002",
+            "length": 16,
+            "n_generated_tokens": 28,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→노랑→노랑→노랑→빨강→노랑→파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/003",
+            "length": 16,
+            "n_generated_tokens": 28,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→빨강→빨강→파랑→파랑</생각>파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/004",
+            "length": 16,
+            "n_generated_tokens": 34,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→노랑→파랑→노랑→파랑→파랑→파랑</생각><답>빨강</생각><답>빨강</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/005",
+            "length": 16,
+            "n_generated_tokens": 34,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→빨강→빨강→빨강→빨강→파랑→파랑</생각><답>파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/006",
+            "length": 16,
+            "n_generated_tokens": 28,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑→노랑→빨강→파랑→파랑→파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/007",
+            "length": 16,
+            "n_generated_tokens": 28,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→빨강→빨강→빨강→파랑→파랑→파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/008",
+            "length": 16,
+            "n_generated_tokens": 28,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→파랑→파랑→빨강→빨강→빨강→파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/009",
+            "length": 16,
+            "n_generated_tokens": 40,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>파랑→빨강→노랑→파랑→파랑→파랑→파랑</생각><답>파랑</생각><답>파랑</생각><답>파랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/010",
+            "length": 16,
+            "n_generated_tokens": 30,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>노랑→파랑→노랑→파랑→빨강→파랑→파랑</생각><답>노랑→노랑</생각><답>"
+          },
+          {
+            "id": "ood/color_rewrite/L16/011",
+            "length": 16,
+            "n_generated_tokens": 30,
+            "format_ok": false,
+            "thought_ok": false,
+            "answer_ok": false,
+            "full_ok": false,
+            "parsed_answer": null,
+            "generated_text": "<생각>빨강→파랑→노랑→파랑→노랑→파랑→노랑→파랑</생각><답>빨강</생각><답>"
+          }
+        ]
+      }
+    },
+    "final_id_answer_accuracy_tf": 1.0,
+    "final_ood_answer_accuracy_tf": 0.0,
+    "final_id_free_answer_accuracy": 0.5625,
+    "final_ood_free_answer_accuracy": 0.125,
+    "final_id_free_full_accuracy": 0.4375,
+    "final_ood_free_full_accuracy": 0.0
+  },
+  "generation_samples": [
+    {
+      "split": "id",
+      "id": "id/color_rewrite/L01/000",
+      "length": 1,
+      "n_generated_tokens": 16,
+      "format_ok": true,
+      "thought_ok": true,
+      "answer_ok": true,
+      "full_ok": true,
+      "parsed_answer": "노랑",
+      "generated_text": "<생각>빨강→노랑</생각><답>노랑</답>"
+    },
+    {
+      "split": "id",
+      "id": "id/color_rewrite/L01/001",
+      "length": 1,
+      "n_generated_tokens": 16,
+      "format_ok": true,
+      "thought_ok": true,
+      "answer_ok": true,
+      "full_ok": true,
+      "parsed_answer": "노랑",
+      "generated_text": "<생각>빨강→노랑</생각><답>노랑</답>"
+    },
+    {
+      "split": "ood",
+      "id": "ood/color_rewrite/L09/000",
+      "length": 9,
+      "n_generated_tokens": 25,
+      "format_ok": false,
+      "thought_ok": false,
+      "answer_ok": false,
+      "full_ok": false,
+      "parsed_answer": null,
+      "generated_text": "<생각>파랑→노랑→노랑→노랑→빨강→빨강→노랑→빨강→노랑→</답>"
+    },
+    {
+      "split": "ood",
+      "id": "ood/color_rewrite/L09/001",
+      "length": 9,
+      "n_generated_tokens": 25,
+      "format_ok": true,
+      "thought_ok": false,
+      "answer_ok": false,
+      "full_ok": false,
+      "parsed_answer": "파랑→노랑→노랑→빨강→",
+      "generated_text": "<생각>파랑→빨강→파랑</생각><답>파랑→노랑→노랑→빨강→</답>"
+    }
+  ]
+}

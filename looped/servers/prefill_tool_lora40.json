@@ -1,0 +1,32 @@
+{
+  "lora40": {
+    "open_only": {
+      "prompt": 203,
+      "new_tokens": 69,
+      "seconds": 24.9,
+      "raw_continuation": "{\"function-name\": \"web_search\", \"function-value\": \"2024\", \"description\": \"Search the web for current information and return search results.\", \"reasoning effort\": \"10\", \"final effort\": \"10\", \"total effort\": \"100\", \"reasoning effort is set to off.\",<|im_end|>",
+      "parsed": {
+        "parse_error": "ValueError('incomplete assistant block: missing </tool_call> control ID')"
+      }
+    },
+    "function_fixed": {
+      "prompt": 203,
+      "new_tokens": 38,
+      "seconds": 15.7,
+      "raw_continuation": "<parameter=function-name>\nweb_search\n</parameter>\n<parameter=function-value>\n2024\n</parameter>\n<function>\nweb_search\n<|im_end|>",
+      "parsed": {
+        "parse_error": "ValueError('incomplete assistant block: missing </tool_call> control ID')"
+      }
+    },
+    "query_field": {
+      "prompt": 203,
+      "new_tokens": 37,
+      "seconds": 15.3,
+      "raw_continuation": "Who won the 2024 Nobel Prize?\n</description>\n<parameter>\nSearch the web for current information and return search results.\n</function>\n<|im_end|>",
+      "parsed": {
+        "parse_error": "ValueError('incomplete assistant block: missing </tool_call> control ID')",
+        "closed_text": "<tool_call>\n<function=web_search>\n<parameter=query>\nWho won the 2024 Nobel Prize?\n</description>\n<parameter>\nSearch the web for current information and return search results.\n</function>\n<|im_end|>\n</parameter>\n</function>\n</tool_call>"
+      }
+    }
+  }
+}

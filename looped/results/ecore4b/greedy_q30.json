@@ -1,0 +1,34 @@
+{
+  "config": {
+    "model": "C:\\looped\\models\\Qwen3.5-4B",
+    "data": "research/qwen4_core/data/gsm8k_test60.json",
+    "start": 30,
+    "end": 31,
+    "mode": "greedy",
+    "k": 3,
+    "max_new_tokens": 256,
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "top_k": 20,
+    "no_thinking": false,
+    "seed": 0,
+    "limit": null,
+    "output": "results\\ecore4b\\greedy_q30.json"
+  },
+  "n": 1,
+  "correct": 0,
+  "accuracy": 0.0,
+  "total_elapsed_s": 31.953250885009766,
+  "results": [
+    {
+      "text": "The user wants me to solve a word problem about the ages of two people, Darrell and Allen.\n\n**1. Understand the given information:**\n*   Ratio of Darrell's age to Allen's age = 7:11.\n*   Total of their current ages = 162.\n*   Goal: Calculate Allen's age 10 years from now.\n\n**2. Set up the variables:**\n*   Let $D$ be Darrell's current age.\n*   Let $A$ be Allen's current age.\n\n**3. Translate the information into equations:**\n*   Ratio: $\\frac{D}{A} = \\frac{7}{11}$\n    *   This implies $D = 7k$ and $A = 11k$ for some constant $k$.\n*   Total age: $D + A = 162$\n\n**4. Solve for the constant $k$:**\n*   Substitute the expressions in terms of $k$ into the sum equation:\n    $7k + 11k = 162$\n    $18k = 162$\n    $k = \\frac{",
+      "answer": "162",
+      "generated": 1,
+      "new_tokens": 256,
+      "elapsed_s": 25.991363286972046,
+      "index": 30,
+      "gold": "109",
+      "correct": false
+    }
+  ]
+}

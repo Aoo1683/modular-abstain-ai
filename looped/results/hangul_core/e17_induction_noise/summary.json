@@ -1,0 +1,207 @@
+{
+  "experiment": "hangul_core_e17_ambiguity_and_noisy_demonstrations",
+  "task": "color_rewrite",
+  "definitions": {
+    "one_demo": "one demonstration; 5 candidate operations; some mappings leave two candidates consistent",
+    "noisy_three_demo": "all three states observed once; exactly one outcome is replaced by the other state (2 alternatives per corrupt input)",
+    "plausible_set": "candidate ops whose top-1 simulated next state equals every observed outcome",
+    "top_vote_set": "candidate ops with the maximum number of exactly matched demo outcomes (error-tolerant set)",
+    "chance_top1": 0.2
+  },
+  "datasets": {
+    "one_demo": 15,
+    "noisy_three_demo": 30
+  },
+  "runs": {
+    "gru:gru_seed0": {
+      "one_demo": {
+        "label": "one_demo",
+        "n": 15,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 1.0,
+        "mean_plausible_set_size": 1.8,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.6,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.55451777434617
+      },
+      "noisy_three_demo": {
+        "label": "noisy_three_demo",
+        "n": 30,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 0.0,
+        "mean_plausible_set_size": 0.0,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.71631946961085,
+        "mean_true_posterior": 0.5999999950329463,
+        "mean_posterior_entropy": 0.504691063339624
+      }
+    },
+    "gru:gru_seed1": {
+      "one_demo": {
+        "label": "one_demo",
+        "n": 15,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 1.0,
+        "mean_plausible_set_size": 1.8,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.6,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.5545177665329372
+      },
+      "noisy_three_demo": {
+        "label": "noisy_three_demo",
+        "n": 30,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 0.0,
+        "mean_plausible_set_size": 0.0,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.734053087234497,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.49198605791588945
+      }
+    },
+    "gru:gru_seed2": {
+      "one_demo": {
+        "label": "one_demo",
+        "n": 15,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 1.0,
+        "mean_plausible_set_size": 1.8,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.6,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.554517774107602
+      },
+      "noisy_three_demo": {
+        "label": "noisy_three_demo",
+        "n": 30,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 0.0,
+        "mean_plausible_set_size": 0.0,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.7544450163841248,
+        "mean_true_posterior": 0.6000000019868215,
+        "mean_posterior_entropy": 0.46405616325698407
+      }
+    },
+    "rlt:rlt_seed0": {
+      "one_demo": {
+        "label": "one_demo",
+        "n": 15,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 1.0,
+        "mean_plausible_set_size": 1.8,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.6,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.554517902487271
+      },
+      "noisy_three_demo": {
+        "label": "noisy_three_demo",
+        "n": 30,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 0.0,
+        "mean_plausible_set_size": 0.0,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.7731521646181743,
+        "mean_true_posterior": 0.5999999940395355,
+        "mean_posterior_entropy": 0.45932833059137834
+      }
+    },
+    "rlt:rlt_seed1": {
+      "one_demo": {
+        "label": "one_demo",
+        "n": 15,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 1.0,
+        "mean_plausible_set_size": 1.8,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.6,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.5545179431506445
+      },
+      "noisy_three_demo": {
+        "label": "noisy_three_demo",
+        "n": 30,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 0.0,
+        "mean_plausible_set_size": 0.0,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.7335875113805135,
+        "mean_true_posterior": 0.6000000079472859,
+        "mean_posterior_entropy": 0.49065185626567026
+      }
+    },
+    "rlt:rlt_seed2": {
+      "one_demo": {
+        "label": "one_demo",
+        "n": 15,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 1.0,
+        "mean_plausible_set_size": 1.8,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.6,
+        "mean_true_posterior": 0.6,
+        "mean_posterior_entropy": 0.5545178657264481
+      },
+      "noisy_three_demo": {
+        "label": "noisy_three_demo",
+        "n": 30,
+        "top1_exact_accuracy": 0.6,
+        "plausible_set_coverage": 0.0,
+        "mean_plausible_set_size": 0.0,
+        "top_vote_set_coverage": 1.0,
+        "mean_top_vote_set_size": 1.8,
+        "top_vote_unique_fraction": 0.2,
+        "mean_confidence_of_argmax": 0.706244679292043,
+        "mean_true_posterior": 0.6000000069538752,
+        "mean_posterior_entropy": 0.5211822243141284
+      }
+    }
+  },
+  "aggregate": {
+    "one_demo": {
+      "top1_exact_accuracy": 0.6,
+      "plausible_set_coverage": 1.0,
+      "mean_plausible_set_size": 1.8,
+      "top_vote_set_coverage": 1.0,
+      "mean_top_vote_set_size": 1.8,
+      "mean_confidence_of_argmax": 0.6,
+      "mean_true_posterior": 0.6,
+      "mean_posterior_entropy": 0.5545178377251788
+    },
+    "noisy_three_demo": {
+      "top1_exact_accuracy": 0.6,
+      "plausible_set_coverage": 0.0,
+      "mean_plausible_set_size": 0.0,
+      "top_vote_set_coverage": 1.0,
+      "mean_top_vote_set_size": 1.8,
+      "mean_confidence_of_argmax": 0.7363003214200338,
+      "mean_true_posterior": 0.6000000009934108,
+      "mean_posterior_entropy": 0.48864928261394575
+    }
+  }
+}

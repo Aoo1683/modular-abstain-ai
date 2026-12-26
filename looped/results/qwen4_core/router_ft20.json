@@ -1,0 +1,209 @@
+{
+  "config": {
+    "steps": 20,
+    "seq_len": 64,
+    "lr": 0.0003,
+    "seed": 0,
+    "eval_every": 5,
+    "train_tokens": 8192,
+    "out": "results\\qwen4_core\\router_ft20.json",
+    "save_router": "results\\qwen4_core\\router_ft20_state.pt"
+  },
+  "before": {
+    "cal": {
+      "loss": 4.9454569816589355,
+      "perplexity": 140.5350581235558,
+      "accuracy": 0.27843138575553894
+    },
+    "val": {
+      "loss": 4.945624828338623,
+      "perplexity": 140.55864844616482,
+      "accuracy": 0.2705882489681244
+    }
+  },
+  "after": {
+    "cal": {
+      "loss": 3.794100522994995,
+      "perplexity": 44.43824724202144,
+      "accuracy": 0.3450980484485626
+    },
+    "val": {
+      "loss": 3.497899293899536,
+      "perplexity": 33.04595914428843,
+      "accuracy": 0.41568630933761597
+    }
+  },
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 4.890776634216309,
+      "grad_norm": 8.875,
+      "elapsed_s": 7.080901384353638
+    },
+    {
+      "step": 2,
+      "train_loss": 4.962904930114746,
+      "grad_norm": 8.5625,
+      "elapsed_s": 6.0527729988098145
+    },
+    {
+      "step": 3,
+      "train_loss": 4.806046485900879,
+      "grad_norm": 9.25,
+      "elapsed_s": 5.994980812072754
+    },
+    {
+      "step": 4,
+      "train_loss": 6.179963111877441,
+      "grad_norm": 20.875,
+      "elapsed_s": 6.134244680404663
+    },
+    {
+      "step": 5,
+      "train_loss": 4.695712566375732,
+      "grad_norm": 11.625,
+      "elapsed_s": 5.869003534317017,
+      "cal": {
+        "loss": 4.45291805267334,
+        "perplexity": 85.87717284797344,
+        "accuracy": 0.29411765933036804
+      },
+      "val": {
+        "loss": 4.409017086029053,
+        "perplexity": 82.18863942720544,
+        "accuracy": 0.30980393290519714
+      }
+    },
+    {
+      "step": 6,
+      "train_loss": 5.336803436279297,
+      "grad_norm": 13.625,
+      "elapsed_s": 6.159868240356445
+    },
+    {
+      "step": 7,
+      "train_loss": 5.406213760375977,
+      "grad_norm": 13.5625,
+      "elapsed_s": 6.275925874710083
+    },
+    {
+      "step": 8,
+      "train_loss": 4.56725549697876,
+      "grad_norm": 5.34375,
+      "elapsed_s": 6.104905843734741
+    },
+    {
+      "step": 9,
+      "train_loss": 4.393909454345703,
+      "grad_norm": 10.6875,
+      "elapsed_s": 6.128402948379517
+    },
+    {
+      "step": 10,
+      "train_loss": 3.956033945083618,
+      "grad_norm": 6.25,
+      "elapsed_s": 5.919537305831909,
+      "cal": {
+        "loss": 4.026339054107666,
+        "perplexity": 56.05531965466714,
+        "accuracy": 0.32549020648002625
+      },
+      "val": {
+        "loss": 3.9442152976989746,
+        "perplexity": 51.63580347657275,
+        "accuracy": 0.3490196168422699
+      }
+    },
+    {
+      "step": 11,
+      "train_loss": 5.784039497375488,
+      "grad_norm": 15.0,
+      "elapsed_s": 6.140169620513916
+    },
+    {
+      "step": 12,
+      "train_loss": 3.3651320934295654,
+      "grad_norm": 7.53125,
+      "elapsed_s": 6.066044330596924
+    },
+    {
+      "step": 13,
+      "train_loss": 4.308070182800293,
+      "grad_norm": 6.84375,
+      "elapsed_s": 5.821640729904175
+    },
+    {
+      "step": 14,
+      "train_loss": 4.703193187713623,
+      "grad_norm": 8.25,
+      "elapsed_s": 6.035627603530884
+    },
+    {
+      "step": 15,
+      "train_loss": 3.7458438873291016,
+      "grad_norm": 6.5,
+      "elapsed_s": 6.220626354217529,
+      "cal": {
+        "loss": 3.7847440242767334,
+        "perplexity": 44.024399938693215,
+        "accuracy": 0.34117648005485535
+      },
+      "val": {
+        "loss": 3.62226939201355,
+        "perplexity": 37.42239761990016,
+        "accuracy": 0.3686274588108063
+      }
+    },
+    {
+      "step": 16,
+      "train_loss": 4.613924503326416,
+      "grad_norm": 11.1875,
+      "elapsed_s": 5.998249053955078
+    },
+    {
+      "step": 17,
+      "train_loss": 2.9945623874664307,
+      "grad_norm": 6.8125,
+      "elapsed_s": 5.867746114730835
+    },
+    {
+      "step": 18,
+      "train_loss": 4.697123050689697,
+      "grad_norm": 9.75,
+      "elapsed_s": 6.101690053939819
+    },
+    {
+      "step": 19,
+      "train_loss": 3.637847661972046,
+      "grad_norm": 6.28125,
+      "elapsed_s": 6.099592685699463
+    },
+    {
+      "step": 20,
+      "train_loss": 3.514373302459717,
+      "grad_norm": 5.0625,
+      "elapsed_s": 5.88157057762146,
+      "cal": {
+        "loss": 3.794100522994995,
+        "perplexity": 44.43824724202144,
+        "accuracy": 0.3450980484485626
+      },
+      "val": {
+        "loss": 3.497899293899536,
+        "perplexity": 33.04595914428843,
+        "accuracy": 0.41568630933761597
+      }
+    }
+  ],
+  "generations": [
+    {
+      "prompt": "What is 17*19? Answer briefly.",
+      "text": "17 + 19 = 19. Answer briefly.\n\n17 + 19 = 19. Answer briefly.\n\n17 + 19 = 19. Answer briefly.\n\n17 +"
+    },
+    {
+      "prompt": "Write one short sentence about the sea.",
+      "text": "The sea is a symbol of the world.\n\nThe sea is a symbol of the world.\n\nThe sea is a symbol of the world.\n\nThe sea is a symbol of the world.\n\nThe sea is a symbol of the world"
+    }
+  ],
+  "router_state": "results\\qwen4_core\\router_ft20_state.pt"
+}

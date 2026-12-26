@@ -1,0 +1,70 @@
+{
+  "schema_version": "hangul_core.knowledge_pack.v1",
+  "pack_id": "ko_box_v1",
+  "language": "ko",
+  "task": "box_move",
+  "description": "한국어 세 자리 물건 이동 과제의 지식 팩. 상태는 왼쪽→가운데→오른쪽 세 자리의 물건 순서이며, 규칙은 회전 2종과 물건 위치 맞바꾸기 3종이다. 답은 최종 상태에서 질의한 자리의 물건이다.",
+  "states": [
+    {"id": 0, "name": "사과,공,열쇠"},
+    {"id": 1, "name": "사과,열쇠,공"},
+    {"id": 2, "name": "공,사과,열쇠"},
+    {"id": 3, "name": "공,열쇠,사과"},
+    {"id": 4, "name": "열쇠,사과,공"},
+    {"id": 5, "name": "열쇠,공,사과"}
+  ],
+  "operations": [
+    {
+      "id": 0,
+      "name": "모두 왼쪽으로 한 칸 밀어",
+      "aliases": ["모두 왼쪽으로 한 칸 밀어", "왼쪽밀기"],
+      "transition": [3, 5, 1, 4, 0, 2],
+      "meaning": "왼쪽→가운데→오른쪽 순서의 상태를 한 칸 왼쪽으로 순환 이동"
+    },
+    {
+      "id": 1,
+      "name": "모두 오른쪽으로 한 칸 밀어",
+      "aliases": ["모두 오른쪽으로 한 칸 밀어", "오른쪽밀기"],
+      "transition": [4, 2, 5, 0, 3, 1],
+      "meaning": "세 자리의 물건을 한 칸 오른쪽으로 순환 이동"
+    },
+    {
+      "id": 2,
+      "name": "사과와 공의 자리를 맞바꿔",
+      "aliases": ["사과와 공의 자리를 맞바꿔", "사과↔공"],
+      "transition": [2, 3, 0, 1, 5, 4],
+      "meaning": "사과와 공이 있는 두 자리를 맞바꾸고 열쇠는 유지"
+    },
+    {
+      "id": 3,
+      "name": "공과 열쇠의 자리를 맞바꿔",
+      "aliases": ["공과 열쇠의 자리를 맞바꿔", "공↔열쇠"],
+      "transition": [1, 0, 4, 5, 2, 3],
+      "meaning": "공과 열쇠가 있는 두 자리를 맞바꾸고 사과는 유지"
+    },
+    {
+      "id": 4,
+      "name": "사과와 열쇠의 자리를 맞바꿔",
+      "aliases": ["사과와 열쇠의 자리를 맞바꿔", "사과↔열쇠"],
+      "transition": [5, 4, 3, 2, 1, 0],
+      "meaning": "사과와 열쇠가 있는 두 자리를 맞바꾸고 공은 유지"
+    }
+  ],
+  "surface": {
+    "thought_open": "<생각>",
+    "thought_close": "</생각>",
+    "arrow": "→",
+    "answer_open": "<답>",
+    "answer_close": "</답>"
+  },
+  "answer_spec": {
+    "mode": "query_object",
+    "positions": ["왼쪽", "가운데", "오른쪽"],
+    "objects": ["사과", "공", "열쇠"],
+    "state_separator": ",",
+    "initial_state_order": "left_to_right_positions"
+  },
+  "provenance": {
+    "source": "hangul_core v0 author-written box-move rule pack; transitions cross-checked against ecore_lite.korean_task.apply_box_rule",
+    "note": "규칙 표는 합성 벤치마크의 의미를 사람이 읽을 수 있게 명시했으며 사전학습 지식이 아니다."
+  }
+}

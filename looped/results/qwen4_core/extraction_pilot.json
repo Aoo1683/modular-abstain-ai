@@ -1,0 +1,42 @@
+{
+  "title": "Usage-selected top-24 expert extraction from local Qwen4-35B-A3B core",
+  "selection": {
+    "criterion": "top-24 per layer by router usage count on 256 tokens of GSM8K question + gold rationale",
+    "calibration_tokens": 256,
+    "calibration_examples": 2,
+    "router_coverage_mean": 0.5901123046875,
+    "router_coverage_min": 0.38671875,
+    "router_coverage_max": 0.759765625,
+    "router_coverage_top16_mean": 0.48607177734375,
+    "router_coverage_top32_mean": 0.66668701171875
+  },
+  "model": {
+    "name": "ecore4b_qwen4core_top24",
+    "path": "C:\\looped\\models\\ecore4b_qwen4core_top24",
+    "params_approx": 5805216896,
+    "num_experts_per_layer": 24,
+    "num_experts_per_tok": 8,
+    "layers": 40,
+    "ple_enabled": false,
+    "dtype": "bfloat16",
+    "gpu_memory_allocated_gb": 11.61,
+    "load_time_s": 7.4,
+    "teacher_forced_calibration_loss": 4.945,
+    "teacher_forced_calibration_perplexity": 140.54,
+    "teacher_forced_next_token_accuracy": 0.278,
+    "comparison_full_35b_core_ple_off": {
+      "loss": 4.238,
+      "perplexity": 69.29,
+      "next_token_accuracy": 0.4,
+      "note": "same 256 calibration tokens, PLE disabled, full 256 experts; read out from saved final hidden state; no generation run"
+    },
+    "smoke_generation": {
+      "prompt": "What is 17*19? Answer briefly.",
+      "new_tokens": 32,
+      "seconds": 20.1,
+      "text": "The user's intent type is showing (17×19–35K one mon is is a Great one Mon is data located important for methods e",
+      "verdict": "incoherent; top-24 usage pruning and/or PLE-off collapse generation quality; not usable as a reasoning model"
+    }
+  },
+  "interpretation": "This is a negative result for the simple C1 recipe: usage top-K (K=24, 59% router coverage) does not cleanly separate a working reasoning core. PLE-off full-core next-token accuracy is 40%, so the failure is not solely from PLE removal, though PLE ablation is part of the intervention. More experts, expert merging, or adapter/recovery training need to be tested."
+}
